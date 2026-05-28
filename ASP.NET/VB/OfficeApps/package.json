@@ -1,0 +1,22 @@
+{
+  "name": "devexpress.office365.demo",
+  "version": "17.2.0",
+  "description": "",
+  "scripts": {
+    "scss": "gulp compileScss",
+    "watch:scss": "gulp watchScss",
+    "move_scripts": "gulp move_scripts"
+  },
+  "author": "DevExpress Inc. ",
+  "license": "ISC",
+  "dependencies": {
+    "jquery": "3.5.1"
+  },
+  "devDependencies": {
+    "gulp": "^5.0.1",
+    "gulp-sass": "^6.0.1",
+    "sass": "^1.77.0",
+    "gulp-plumber": "^1.1.0",
+    "gulp-sourcemaps": "^2.5.1"
+  }
+}
