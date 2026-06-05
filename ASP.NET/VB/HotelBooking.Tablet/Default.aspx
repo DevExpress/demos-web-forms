@@ -55,7 +55,7 @@
                                         Starts Here</h5>
                                     <div class="slogan">Create stunning iPad-ready ASP.NET apps with the award-winning DevExpress ASP.NET Subscription.</div>
                                     <a href="<%=AssemblyInfo.DXLinkTrial%>" target="_blank">Download your free 30-day trial</a>
-                                    <dx:ASPxHyperLink runat="server" ImageUrl="~/Content/Images/logo-w.png" Target="_blank" NavigateUrl="http://www.devexpress.com" CssClass="logo"></dx:ASPxHyperLink>
+                                    <dx:ASPxHyperLink runat="server" ImageUrl="~/Content/Images/logo-w.png" Target="_blank" NavigateUrl="https://www.devexpress.com" CssClass="logo"></dx:ASPxHyperLink>
                                 </div>
                             </dx:PanelContent>
                         </PanelCollection>
@@ -79,7 +79,7 @@
                                                     <br />
                             ASP.NET Controls and Libraries
                         </div>
-                        <dx:ASPxHyperLink runat="server" ImageUrl="~/Content/Images/DevExpressHeader.png" Target="_blank" NavigateUrl="http://www.devexpress.com" CssClass="devex-logo"></dx:ASPxHyperLink>
+                        <dx:ASPxHyperLink runat="server" ImageUrl="~/Content/Images/DevExpressHeader.png" Target="_blank" NavigateUrl="https://www.devexpress.com" CssClass="devex-logo"></dx:ASPxHyperLink>
                     </div>
                     <div class="content-pane" id="ContentPane" runat="server">
                         <dx:ASPxPopupControl runat="server" ID="AboutWindow" ClientInstanceName="AboutWindow" PopupAnimationType="Fade"
