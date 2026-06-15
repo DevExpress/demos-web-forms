@@ -8,7 +8,7 @@ Visit our website to learn more about our WebForms product suite, associated fea
 
 ### Component Demos
 
-To help you explore component features and common code, each interactive Web Forms demo includes source code  
+To help you explore component features and common code, each interactive Web Forms demo includes source code.  
 
 The following table lists solution location for each category:
 
@@ -47,6 +47,10 @@ DX Hotels - Hotel Booking: emulates a hotel booking system. | Desktop Version:<b
 Documents: allows users to manage files (view and edit documents). | **C#:** _ASP.NET\CS\Documents_<br>**VB:** _ASP.NET\VB\Documents_ 
 Office Apps: replicates Microsoft Office 365 functionality. | **C#:** _ASP.NET\CS\OfficeApps_<br>**VB:** _ASP.NET\VB\OfficeApps_ 
 
+### DevExpress Reports
+
+[DevExpress Reports](https://www.devexpress.com/subscriptions/reporting/) – our award-winning .NET reporting platform – allows you and your end users to build, view, print, and export fully formatted documents with ease. Refer to the following repository for additional information: [DevExpress Reports Demos](https://github.com/DevExpress/demos-reports).
+
 ## Prerequisites  
 
 Refer to the following DevExpress Web Forms help topic for information on system requirements (v26.1): [Prerequisites](https://docs.devexpress.com/AspNet/8093/prerequisites).  
@@ -83,3 +87,14 @@ Refer to the following DevExpress Web Forms help topic for information o
 * [Get Started](https://docs.devexpress.com/AspNet/119073/get-started)
 * [Examples](https://github.com/DevExpress-Examples?q=web+forms&type=all&language=&sort=)
 * [Support Center](https://supportcenter.devexpress.com/ask)
+
+## Related Products
+
+### DevExpress BI Dashboard
+ 
+[DevExpress Dashboard](https://www.devexpress.com/products/net/dashboard/) allows you and your end users to create interactive, data-driven dashboards. Our Dashboards ship with a Dashboard Designer, Dashboard Viewer, and 15+ data visualization widgets — charts, grids, pivots, gauges, maps, and more. Refer to the following repository for additional information: [DevExpress BI Dashboard Demos](https://github.com/DevExpress/demos-dashboard).
+
+
+### Office & PDF File API
+
+[DevExpress Office & PDF File API](https://www.devexpress.com/products/net/office-file-api/) library allows you to generate, edit, and convert documents (DOCx, XLSx, PDF, PPTx) without Microsoft Office or Adobe Acrobat dependencies. Refer to the following repository for additional information: [DevExpress Office & PDF File API Demos](https://github.com/DevExpress/demos-office-and-pdf-file-api).
