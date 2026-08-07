@@ -33,16 +33,15 @@
             .container {
                 padding-bottom: 30px;
             }
-                .container > div {
-                    display: table-cell;
-                }
+            .container > div {
+                display: table-cell;
+            }
             .editor {
                 padding-right: 40px;
                 width: 230px;
             }
             .content {
                 vertical-align: top;
-                text-indent: each-line;
             }
         }
         .dxTheme-Office365Dark .cell {

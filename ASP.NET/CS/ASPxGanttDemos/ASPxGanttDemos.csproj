@@ -157,7 +157,7 @@
     <Content Include="Content\CodeFormatter.css" />
     <Content Include="Content\DemoIcons\Columns.png" />
     <Content Include="Content\DemoIcons\StripLines.png" />
-    <Content Include="Content\DemoIcons\TaskTemplate.png" />
+    <Content Include="Content\DemoIcons\TaskTemplate.jpg" />
     <Content Include="Content\DemoIcons\Validation.png" />
     <Content Include="Content\deviceViewer.css" />
     <Content Include="Content\feedback.css" />

@@ -19,10 +19,10 @@
             .container {
                 padding-bottom: 0;
             }
-                .container > div {
-                    display: table-cell;
-                    width: 170px;
-                }
+            .container > div {
+                display: table-cell;
+                width: 170px;
+            }
             .value {
                 width: 150px;
                 padding-left: 20px;

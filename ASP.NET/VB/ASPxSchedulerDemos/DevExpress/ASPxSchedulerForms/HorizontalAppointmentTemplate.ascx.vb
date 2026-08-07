@@ -103,7 +103,7 @@ Namespace DevExpress.Web.Demos
             End If
         End Sub
         Private Sub AssignBackgroundColor()
-            appointmentDiv.Style(HtmlTextWriterStyle.BackgroundColor) = String.Empty
+            appointmentDiv.Style.Remove(HtmlTextWriterStyle.BackgroundColor)
             appointmentBackground.Style(HtmlTextWriterStyle.BackgroundColor) = HtmlConvertor.ToHtml(Items.AppointmentStyle.BackColor)
         End Sub
         Private Sub AssignStatusStyle()

@@ -25,9 +25,9 @@
             .container {
                 padding-bottom: 30px;
             }
-                .container > div {
-                    display: table-cell;
-                }
+            .container > div {
+                display: table-cell;
+            }
             .editor {
                 padding-right: 100px;
                 width: 300px;

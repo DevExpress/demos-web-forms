@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" MasterPageFile="~/Site.master" Inherits="DevExpress.Web.Demos.Features_Caption" Codebehind="Caption.aspx.cs" %>
+<%@ Page Language="C#" AutoEventWireup="true" MasterPageFile="~/Site.master" Inherits="DevExpress.Web.Demos.Features_Caption" Codebehind="Caption.aspx.cs" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="CustomHeadHolder" runat="server">
     <script>
         function setCaption(s, e) {
@@ -25,9 +25,9 @@
             .container {
                 padding-bottom: 30px;
             }
-                .container > div {
-                    display: table-cell;
-                }
+            .container > div {
+                display: table-cell;
+            }
             .editor {
                 padding-right: 100px;
                 width: 300px;

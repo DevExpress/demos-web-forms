@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" MasterPageFile="~/Site.master" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.ASPxTrackBar_Range" Codebehind="Range.aspx.cs" %>
+<%@ Page Language="C#" MasterPageFile="~/Site.master" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.ASPxTrackBar_Range" Codebehind="Range.aspx.cs" %>
 <asp:Content runat="server" ContentPlaceHolderID="CustomHeadHolder">
     <style>
         .container {
@@ -19,10 +19,10 @@
             .container {
                 padding-bottom: 0;
             }
-                .container > div {
-                    display: table-cell;
-                    width: 170px;
-                }
+            .container > div {
+                display: table-cell;
+                width: 170px;
+            }
             .value {
                 width: 150px;
                 padding-left: 20px;

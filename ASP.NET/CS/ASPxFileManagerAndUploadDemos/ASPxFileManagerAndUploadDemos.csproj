@@ -149,12 +149,12 @@
     <Content Include="Content\del_VideoBanner.png" />
     <Content Include="Content\DemoIcons\Breadcrumbs.png" />
     <Content Include="Content\DemoIcons\CustomToolbar.png" />
-    <Content Include="Content\DemoIcons\DatabaseBinding.png" />
+    <Content Include="Content\DemoIcons\DatabaseBinding.jpg" />
     <Content Include="Content\DemoIcons\DragAndDrop.png" />
     <Content Include="Content\DemoIcons\FileManager.png" />
     <Content Include="Content\DemoIcons\FileManagerCloudSupport.png" />
-    <Content Include="Content\DemoIcons\Subfolder-Searching.png" />
-    <Content Include="Content\DemoIcons\Templates.png" />
+    <Content Include="Content\DemoIcons\Subfolder-Searching.jpg" />
+    <Content Include="Content\DemoIcons\Templates.jpg" />
     <Content Include="Content\DemoIcons\Upload.png" />
     <Content Include="Content\DemoIcons\VirtualScrolling.png" />
     <Content Include="Content\deviceViewer.css" />

@@ -196,7 +196,7 @@
     <Content Include="Content\DemoIcons\Chart.png" />
     <Content Include="Content\DemoIcons\DrillDown.png" />
     <Content Include="Content\DemoIcons\FieldsCustomization.png" />
-    <Content Include="Content\DemoIcons\FieldValueTemplates.png" />
+    <Content Include="Content\DemoIcons\FieldValueTemplates.jpg" />
     <Content Include="Content\DemoIcons\FilterPopup.png" />
     <Content Include="Content\DemoIcons\KPI.png" />
     <Content Include="Content\DemoIcons\ServerMode.png" />

@@ -91,7 +91,7 @@ namespace DevExpress.Web.Demos {
                 AssignStatusStyle();
         }
         void AssignBackgroundColor() {
-            appointmentDiv.Style[HtmlTextWriterStyle.BackgroundColor] = string.Empty;
+            appointmentDiv.Style.Remove(HtmlTextWriterStyle.BackgroundColor);
             appointmentBackground.Style[HtmlTextWriterStyle.BackgroundColor] = HtmlConvertor.ToHtml(Items.AppointmentStyle.BackColor);
         }
         void AssignStatusStyle() {

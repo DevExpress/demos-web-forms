@@ -192,8 +192,8 @@
     <Content Include="Content\DemoIcons\ImageSliderVideoGallery.png" />
     <Content Include="Content\DemoIcons\ImageZoomBindingToBinaryData.png" />
     <Content Include="Content\DemoIcons\ImageZoomNavigator.png" />
-    <Content Include="Content\DemoIcons\NewsControlDataBinding.png" />
-    <Content Include="Content\DemoIcons\Slide-Show.png" />
+    <Content Include="Content\DemoIcons\NewsControlDataBinding.jpg" />
+    <Content Include="Content\DemoIcons\Slide-Show.jpg" />
     <Content Include="Content\deviceViewer.css" />
     <Content Include="Content\FeatureIcons\Ajax.png" />
     <Content Include="Content\FeatureIcons\Appearance.png" />
