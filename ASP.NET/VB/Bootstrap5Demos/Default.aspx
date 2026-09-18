@@ -68,7 +68,7 @@
                             <span class="icon icon-1ic"></span>
                             <h4>Bootstrap-Enabled</h4>
                             <div class="desc">
-                                All controls natively integrate into Bootstrap-driven layouts thus contributing to the application’s adaptivity and consistent look across browsers and devices.
+                                All controls natively integrate into Bootstrap-driven layouts thus contributing to the application's adaptivity and consistent look across browsers and devices.
                             </div>
                         </div>
                     </div>
@@ -86,7 +86,7 @@
                             <span class="icon icon-3ic"></span>
                             <h4>Mobile-Friendly</h4>
                             <div class="desc">
-                                Extend your site’s audience reach and boost search rankings by leveraging lightweight render, responsive layout, and performance approaching native controls.
+                                Extend your site's audience reach and boost search rankings by leveraging lightweight render, responsive layout, and performance approaching native controls.
                             </div>
                         </div>
                     </div>
@@ -95,7 +95,7 @@
                             <span class="icon icon-4ic"></span>
                             <h4>Visually Consistent</h4>
                             <div class="desc">
-                                Leave it to Bootstrap’s myriad of available visual themes to guarantee consistent look and feel throughout your web application – from early prototype to production.
+                                Leave it to Bootstrap's myriad of available visual themes to guarantee consistent look and feel throughout your web application &ndash; from early prototype to production.
                             </div>
                         </div>
                     </div>
@@ -122,8 +122,8 @@
         </section>
         <section class="screen screen-3">
             <a id="Products"></a>
-            <h2>What’s in the Toolbox</h2>
-            <h3>From data entry forms to data shaping and visualization – a comprehensive control suite for your next business app.
+            <h2>What's in the Toolbox</h2>
+            <h3>From data entry forms to data shaping and visualization &ndash; a comprehensive control suite for your next business app.
             </h3>
             <div class="container products" data-trigger="product">
                 <div class="row">
@@ -201,14 +201,14 @@
                     <div class="col-xl-4 col-lg-6">
                         <a class="product regular invisible" href="<%=GetProductUrl("RichEdit")%>">
                             <h4>Rich Text Editor</h4>
-                            <div class="text">Microsoft Word® inspired UI, read/write DOCx, DOC, RTF and TXT files.</div>
+                            <div class="text">Microsoft Word&reg; inspired UI, read/write DOCx, DOC, RTF and TXT files.</div>
                             <div class="pic pic-richedit"></div>
                         </a>
                     </div>
                     <div class="col-xl-4 col-lg-6">
                         <a class="product regular invisible" href="<%=GetProductUrl("Spreadsheet")%>">
                             <h4>Spreadsheet</h4>
-                            <div class="text">Microsoft Excel® inspired UI, read/write XLSx, XLS, CSV and TXT files.</div>
+                            <div class="text">Microsoft Excel&reg; inspired UI, read/write XLSx, XLS, CSV and TXT files.</div>
                             <div class="pic pic-spreadsheet"></div>
                         </a>
                     </div>
@@ -218,7 +218,7 @@
         <footer>
             <div class="container">
                 <div class="text">
-                Copyright © <%=Date.Now.Year%> Developer Express Inc.<br />
+                Copyright &copy; <%=Date.Now.Year%> Developer Express Inc.<br />
                 All trademarks or registered trademarks are property of their respective owners.
             </div>
             <div class="img">

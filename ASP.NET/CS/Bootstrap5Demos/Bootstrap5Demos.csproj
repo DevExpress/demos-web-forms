@@ -345,6 +345,7 @@
     <Content Include="Content\bootswatch\vapor\bootstrap.min.css" />
     <Content Include="Content\bootswatch\yeti\bootstrap.min.css" />
     <Content Include="Content\bootswatch\zephyr\bootstrap.min.css" />
+    <Content Include="Content\bundle.*" Exclude="@(Content)" />
     <Content Include="Content\common.css" />
     <Content Include="Content\controls.css" />
     <Content Include="Content\CustomAppointments\CustomBizTrip.png" />
@@ -625,6 +626,7 @@
     <Content Include="Scripts\pages.js" />
     <Content Include="Scripts\search.js" />
     <Content Include="Scripts\URI.js" />
+    <Content Include="Scripts\bundle.*" Exclude="@(Content)" />
     <Content Include="Shared\CodeSampleEditor.ascx" />
     <Content Include="Shared\CreateDatabaseControl.ascx" />
     <Content Include="Shared\DefaultDataSources.ascx" />
@@ -2229,5 +2231,11 @@
     </ItemGroup>
     <Copy SourceFiles="@(NativeDlls_x64)" DestinationFolder="$(OutDir)x64\" SkipUnchangedFiles="true" />
     <Copy SourceFiles="@(NativeDlls_x86)" DestinationFolder="$(OutDir)x86\" SkipUnchangedFiles="true" />
+  </Target>
+  <Target Name="IncludeBundlerOutputInContent" AfterTargets="BundleMinify" BeforeTargets="PipelineCollectFilesPhase;_CopyWebApplication;CopyAllFilesToSingleFolderForPackage">
+    <ItemGroup>
+      <Content Include="Content\bundle.*" Exclude="@(Content)" />
+      <Content Include="Scripts\bundle.*" Exclude="@(Content)" />
+    </ItemGroup>
   </Target>
 </Project>

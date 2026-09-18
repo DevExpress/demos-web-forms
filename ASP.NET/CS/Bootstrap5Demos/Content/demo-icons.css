@@ -47,99 +47,99 @@
 	content: "\E006";
 }
 
-.icon-buy:before {
+.icon-Cancel:before {
 	content: "\E007";
 }
 
-.icon-Cancel:before {
+.icon-Delete:before {
 	content: "\E008";
 }
 
-.icon-card:before {
+.icon-Edit:before {
 	content: "\E009";
 }
 
-.icon-chart:before {
+.icon-Logo:before {
 	content: "\E00A";
 }
 
-.icon-coll:before {
+.icon-Save:before {
 	content: "\E00B";
 }
 
-.icon-day_v:before {
+.icon-buy:before {
 	content: "\E00C";
 }
 
-.icon-Delete:before {
+.icon-card:before {
 	content: "\E00D";
 }
 
-.icon-download:before {
+.icon-chart:before {
 	content: "\E00E";
 }
 
-.icon-Edit:before {
+.icon-coll:before {
 	content: "\E00F";
 }
 
-.icon-editors:before {
+.icon-day_v:before {
 	content: "\E010";
 }
 
-.icon-exp:before {
+.icon-download:before {
 	content: "\E011";
 }
 
-.icon-filemanager:before {
+.icon-editors:before {
 	content: "\E012";
 }
 
-.icon-form:before {
+.icon-exp:before {
 	content: "\E013";
 }
 
-.icon-gettingstarted:before {
+.icon-filemanager:before {
 	content: "\E014";
 }
 
-.icon-grid:before {
+.icon-form:before {
 	content: "\E015";
 }
 
-.icon-link:before {
+.icon-gettingstarted:before {
 	content: "\E016";
 }
 
-.icon-Logo:before {
+.icon-grid:before {
 	content: "\E017";
 }
 
-.icon-menu:before {
+.icon-link:before {
 	content: "\E018";
 }
 
-.icon-mo_v:before {
+.icon-menu:before {
 	content: "\E019";
 }
 
-.icon-nav:before {
+.icon-mo_v:before {
 	content: "\E01A";
 }
 
-.icon-rangeselector:before {
+.icon-nav:before {
 	content: "\E01B";
 }
 
-.icon-richedit:before {
+.icon-rangeselector:before {
 	content: "\E01C";
 }
 
-.icon-right_arr:before {
+.icon-richedit:before {
 	content: "\E01D";
 }
 
-.icon-Save:before {
+.icon-right_arr:before {
 	content: "\E01E";
 }
 
@@ -170,3 +170,4 @@
 .icon-x:before {
 	content: "\E025";
 }
+

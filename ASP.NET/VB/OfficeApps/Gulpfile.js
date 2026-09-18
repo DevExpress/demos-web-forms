@@ -2,7 +2,6 @@
 var gulp = require('gulp'),
     sass = require('gulp-sass')(require('sass')),
     plumber = require('gulp-plumber'),
-    sourcemaps = require('gulp-sourcemaps'),
     path = require('path');
 var scssPaths = [
     "./Content/**/*.scss",
@@ -27,9 +26,7 @@ gulp.task("compileScss", (callback) => {
     gulp.src(scssPaths)
     return gulp.src(scssPaths, { allowEmpty: true })
         .pipe(plumber())
-        .pipe(sourcemaps.init({ largeFile: true }))
         .pipe(sass().on("error", sass.logError))
-        .pipe(sourcemaps.write())
         .pipe(gulp.dest(file => file.base))
         .on('end', callback);
 });

@@ -1,15 +1,15 @@
-﻿[{
+[{
     "country": "USA",
     "apples": 4.21,
     "grapes": 6.22,
     "lemons": 0.8,
     "oranges": 7.47
 }, {
-    "country": "China",
-    "apples": 3.33,
-    "grapes": 8.65,
-    "lemons": 1.06,
-    "oranges": 5
+    "country": "Spain",
+    "apples": 0.54,
+    "grapes": 5.75,
+    "lemons": 1.1,
+    "oranges": 3.4
 }, {
     "country": "Turkey",
     "apples": 2.6,

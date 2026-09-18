@@ -1,4 +1,4 @@
-﻿[
+[
     {
         "country": "USA",
         "hydro": 59.8,
@@ -8,20 +8,20 @@
         "nuclear": 187.9
     },
     {
-        "country": "China",
-        "hydro": 74.2,
-        "oil": 308.6,
-        "gas": 35.1,
-        "coal": 956.9,
-        "nuclear": 11.3
+        "country": "Canada",
+        "hydro": 87.6,
+        "oil": 100.3,
+        "gas": 84.3,
+        "coal": 30.3,
+        "nuclear": 22.7
     },
     {
-        "country": "Russia",
-        "hydro": 40,
-        "oil": 128.5,
-        "gas": 361.8,
-        "coal": 105,
-        "nuclear": 32.4
+        "country": "France",
+        "hydro": 14.8,
+        "oil": 93.7,
+        "gas": 41.2,
+        "coal": 13.1,
+        "nuclear": 101.6
     },
     {
         "country": "Japan",

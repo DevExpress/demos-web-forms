@@ -1,13 +1,13 @@
-﻿[
+[
     {
         "Country": "Brazil",
         "Export": 243,
         "Import": 233
     },
     {
-        "Country": "Russia",
-        "Export": 529,
-        "Import": 335
+        "Country": "South Korea",
+        "Export": 559,
+        "Import": 515
     },
     {
         "Country": "India",
@@ -15,9 +15,9 @@
         "Import": 489
     },
     {
-        "Country": "China",
-        "Export": 2049,
-        "Import": 1818
+        "Country": "Netherlands",
+        "Export": 672,
+        "Import": 590
     },
     {
         "Country": "Japan",

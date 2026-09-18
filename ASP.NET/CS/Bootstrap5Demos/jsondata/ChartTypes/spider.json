@@ -1,4 +1,4 @@
-﻿[
+[
     {
         "arg": "USA",
         "apples": 4.21,
@@ -7,11 +7,11 @@
         "oranges": 7.47
     },
     {
-        "arg": "China",
-        "apples": 3.33,
-        "grapes": 8.65,
-        "lemons": 1.06,
-        "oranges": 5
+        "arg": "Spain",
+        "apples": 0.54,
+        "grapes": 5.75,
+        "lemons": 1.1,
+        "oranges": 3.4
     },
     {
         "arg": "Turkey",
