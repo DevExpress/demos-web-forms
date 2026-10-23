@@ -1,6 +1,6 @@
 {
   "name": "devexpress.office365.demo",
-  "version": "26.1.5",
+  "version": "26.1.6",
   "description": "",
   "scripts": {
     "scss": "gulp compileScss",
