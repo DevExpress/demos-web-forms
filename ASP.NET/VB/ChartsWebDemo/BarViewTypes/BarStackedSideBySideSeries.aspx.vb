@@ -39,11 +39,11 @@ Namespace DevExpress.Web.Demos
         Protected Sub WebChartControl1_BoundDataChanged(ByVal sender As Object, ByVal e As EventArgs)
             For Each series As Series In WebChartControl1.Series
                 Dim view As ISupportStackedGroup = TryCast(series.View, ISupportStackedGroup)
-                Dim genderAge As GenderAgeInfo = CType(series.Tag, GenderAgeInfo)
+                Dim genderAge As GenderAgeInfo = DirectCast(series.Tag, GenderAgeInfo)
                 If view IsNot Nothing Then
                     view.StackedGroup = If(rbGroupBy.SelectedIndex = 0, genderAge.Gender, genderAge.Age)
                 End If
-                If (CStr(view.StackedGroup)) = "65 years and older" Then
+                If (DirectCast(view.StackedGroup, String)) = "65 years and older" Then
                     view.StackedGroup = "65+ years"
                 End If
             Next series

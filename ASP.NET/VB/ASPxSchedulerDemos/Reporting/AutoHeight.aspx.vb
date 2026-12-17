@@ -13,15 +13,14 @@ Namespace DevExpress.Web.Demos
             DemoHelper.Instance.ControlAreaMaxWidth = Unit.Pixel(750)
             DemoHelper.Instance.PrepareControlOptions(OptionsFormLayout, New ControlOptionsSettings With {.ColumnMinWidth = 380, .RightBlockWidth = 400, .ColumnCountMode = RecalculateColumnCountMode.RootGroup})
         End Sub
-        Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
+        Protected Sub Page_LoadComplete(ByVal sender As Object, ByVal e As EventArgs)
             InitializeControlValues()
 
             Dim report As XtraSchedulerReport = CreateReport()
             report.SchedulerAdapter = ReportsDataSource1.SchedulerStorageAdapter
             report.SchedulerAdapter.TimeInterval = New TimeInterval(New Date(2016, 10, 10), TimeSpan.FromDays(14))
-            DocumentViewer.Report = report
             ApplyOptions(report)
-
+            SchedulerReportPreview.OpenReport(DocumentViewer, report)
         End Sub
         Private Sub InitializeControlValues()
             If Not IsPostBack Then

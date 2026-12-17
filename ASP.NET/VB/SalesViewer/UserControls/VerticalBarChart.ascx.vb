@@ -72,15 +72,13 @@ Namespace DevExpress.Web.Demos
         End Function
 
         Public Overrides Sub SetChartData(ByVal current As List(Of ChartData), ByVal previous As List(Of ChartData))
-            For Each item In current
-                item.SeriesName = CurrentSeriesName
-            Next item
-            For Each item In previous
-                item.SeriesName = PreviousSeriesName
-            Next item
-            WebChartControl.DataSource = previous.Union(current).ToList()
+            ' Items come from the SalesProvider cache and are shared between requests, so copy them instead of mutating
+            WebChartControl.DataSource = previous.Select(Function(item) CreateSeriesItem(item, PreviousSeriesName)).Concat(current.Select(Function(item) CreateSeriesItem(item, CurrentSeriesName))).ToList()
             WebChartControl.DataBind()
         End Sub
+        Private Shared Function CreateSeriesItem(ByVal item As ChartData, ByVal seriesName As String) As ChartData
+            Return New ChartData With {.PointName = item.PointName, .Value = item.Value, .SeriesName = seriesName}
+        End Function
 
         Protected Sub VerticalBarCallbackPanel_Callback(ByVal sender As Object, ByVal e As CallbackEventArgsBase)
             Dim delta As Integer = 0

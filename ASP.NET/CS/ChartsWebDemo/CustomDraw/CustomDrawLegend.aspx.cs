@@ -12,9 +12,10 @@ namespace DevExpress.Web.Demos {
         protected void Page_Load(object sender, EventArgs e) {
         }
         protected void WebChartControl1_CustomDrawSeries(object sender, CustomDrawSeriesEventArgs e) {
-            const string selectCommand = "SELECT Employees.Photo FROM Employees WHERE Employees.LastName = \"";
+            const string selectCommand = "SELECT Employees.Photo FROM Employees WHERE Employees.LastName = @LastName";
             DataView dataView;
-            using(AccessDataSource dataSource = new AccessDataSource(AccessDataSource1.DataFile, selectCommand + e.Series.Name + "\"")) {
+            using(SqlDataSource dataSource = new SqlDataSource(SqlDataSource1.ConnectionString, selectCommand)) {
+                dataSource.SelectParameters.Add("LastName", TypeCode.String, e.Series.Name);
                 dataSource.DataSourceMode = SqlDataSourceMode.DataSet;
                 dataView = (DataView)dataSource.Select(DataSourceSelectArguments.Empty);
             }

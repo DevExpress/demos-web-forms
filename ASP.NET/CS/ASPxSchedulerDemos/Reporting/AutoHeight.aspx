@@ -2,7 +2,16 @@
     Inherits="DevExpress.Web.Demos.Reporting_AutoHeight" Codebehind="AutoHeight.aspx.cs" %>
 <asp:content id="Content1" contentplaceholderid="ContentHolder" runat="server">
     <demo:ReportsDataSource runat="server" ID="ReportsDataSource1" />
-    <dx:ASPxDocumentViewer ID="DocumentViewer" runat="server" ClientInstanceName="ClientDocumentViewer"></dx:ASPxDocumentViewer>
+    <dx:ASPxCallbackPanel ID="ReportCallbackPanel" runat="server" ClientInstanceName="ClientReportCallbackPanel" Width="100%">
+        <ClientSideEvents BeginCallback="function(s, e) { if(window.ClientDocumentViewer) ClientDocumentViewer.Close(); }" />
+        <PanelCollection>
+            <dx:PanelContent runat="server">
+                <dx:ASPxWebDocumentViewer ID="DocumentViewer" runat="server" ClientInstanceName="ClientDocumentViewer" Width="100%" Height="600px">
+                    <ClientSideEvents CustomizeMenuActions="function(s, e) { DevExpress.Reporting.Viewer.Settings.EditablePreviewEnabled(false); }" />
+                </dx:ASPxWebDocumentViewer>
+            </dx:PanelContent>
+        </PanelCollection>
+    </dx:ASPxCallbackPanel>
 </asp:content>
 <asp:content id="ControlOptions" contentplaceholderid="ControlOptionsHolder" runat="server">
     <dx:ASPxFormLayout ID="OptionsFormLayout" runat="server">
@@ -14,7 +23,7 @@
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxSpinEdit ID="spinHeight" runat="server" MaxValue="300" MinValue="100"
                                     Number="100" ValueChangedDelay="100" Increment="10" NumberType="Integer">
-                                    <ClientSideEvents ValueChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents ValueChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                 </dx:ASPxSpinEdit>
                             </dx:LayoutItemNestedControlContainer>
                         </LayoutItemNestedControlCollection>
@@ -23,7 +32,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxCheckBox ID="chkCanShrink" runat="server">
-                                    <ClientSideEvents CheckedChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents CheckedChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                 </dx:ASPxCheckBox>
                             </dx:LayoutItemNestedControlContainer>
                         </LayoutItemNestedControlCollection>
@@ -32,7 +41,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxCheckBox ID="chkCanGrow" runat="server" Layout="Flow">
-                                    <ClientSideEvents CheckedChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents CheckedChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                 </dx:ASPxCheckBox>
                             </dx:LayoutItemNestedControlContainer>
                         </LayoutItemNestedControlCollection>
@@ -48,7 +57,7 @@
                                     ValueType="System.Int32" SelectedIndex="1" EnableClientSideAPI="True" Width="40px"
                                     ID="rbView">
                                     <Paddings Padding="0px"></Paddings>
-                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientDocumentViewer.Refresh(); }">
+                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }">
                                     </ClientSideEvents>
                                     <Items>
                                         <dx:ListEditItem Text="Month" Value="0" Selected="True"></dx:ListEditItem>

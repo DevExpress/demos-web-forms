@@ -2,7 +2,16 @@
     Inherits="DevExpress.Web.Demos.Reporting_DataValidation" Codebehind="DataValidation.aspx.vb" %>
 <asp:content id="Content1" contentplaceholderid="ContentHolder" runat="server">
    <demo:ReportsDataSource runat="server" ID="ReportsDataSource1" />
-   <dx:ASPxDocumentViewer ID="DocumentViewer" runat="server" ClientInstanceName="ClientDocumentViewer"></dx:ASPxDocumentViewer>
+   <dx:ASPxCallbackPanel ID="ReportCallbackPanel" runat="server" ClientInstanceName="ClientReportCallbackPanel" Width="100%">
+        <ClientSideEvents BeginCallback="function(s, e) { if(window.ClientDocumentViewer) ClientDocumentViewer.Close(); }" />
+        <PanelCollection>
+            <dx:PanelContent runat="server">
+                <dx:ASPxWebDocumentViewer ID="DocumentViewer" runat="server" ClientInstanceName="ClientDocumentViewer" Width="100%" Height="600px">
+                    <ClientSideEvents CustomizeMenuActions="function(s, e) { DevExpress.Reporting.Viewer.Settings.EditablePreviewEnabled(false); }" />
+                </dx:ASPxWebDocumentViewer>
+            </dx:PanelContent>
+        </PanelCollection>
+    </dx:ASPxCallbackPanel>
 </asp:content>
 <asp:Content ID="ControlOptions" ContentPlaceHolderID="ControlOptionsHolder" runat="server">
     <dx:ASPxFormLayout ID="OptionsFormLayout" runat="server">
@@ -13,7 +22,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxComboBox ID="cbResources" runat="server" ValueType="System.Int32" SelectedIndex="0">
-                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                     <Items>
                                         <dx:ListEditItem Text="All" Value="1"></dx:ListEditItem>
                                         <dx:ListEditItem Text="Top 3" Value="2"></dx:ListEditItem>
@@ -28,7 +37,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxComboBox ID="cbAppointments" runat="server" ValueType="System.Int32" SelectedIndex="0">
-                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                     <Items>
                                         <dx:ListEditItem Text="All" Value="4"></dx:ListEditItem>
                                         <dx:ListEditItem Text="Recurring" Value="1"></dx:ListEditItem>
@@ -42,7 +51,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxComboBox ID="cbDays" runat="server" ValueType="System.Int32" SelectedIndex="0">
-                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                     <Items>
                                         <dx:ListEditItem Text="Every day" Value="127"></dx:ListEditItem>
                                         <dx:ListEditItem Text="Work Days" Value="62"></dx:ListEditItem>

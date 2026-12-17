@@ -37,25 +37,21 @@ Namespace DataContext
 
                 Dim data_Renamed As List(Of T) = Nothing
                 lazyData = New Lazy(Of Task(Of List(Of T)))(Async Function()
+                            ' A new context per batch keeps the change tracker from holding every inserted entity
                     If data_Renamed Is Nothing Then
                         data_Renamed = Await getSeedFunc()
                         generator.AddTotalRows(data_Renamed.Count)
-                        Using context = New SalesContext()
-                            Dim table = getTable(context)
-                            context.Configuration.AutoDetectChangesEnabled = False
-                            context.Configuration.ValidateOnSaveEnabled = False
-                            context.Configuration.ProxyCreationEnabled = False
-                            Dim batch = New List(Of T)()
-                            Dim copyData = data_Renamed.ToList()
-                            batch = copyData.Take(BatchSize).ToList()
-                            Do While batch .Any()
-                                table.AddRange(batch)
+                        For i As Integer = 0 To data_Renamed.Count - 1 Step BatchSize
+                            Dim batch = data_Renamed.GetRange(i, Math.Min(BatchSize, data_Renamed.Count - i))
+                            Using context = New SalesContext()
+                                context.Configuration.AutoDetectChangesEnabled = False
+                                context.Configuration.ValidateOnSaveEnabled = False
+                                context.Configuration.ProxyCreationEnabled = False
+                                getTable(context).AddRange(batch)
                                 Await context.SaveChangesAsync()
-                                generator.AddInsertedRows(batch.Count)
-                                copyData = copyData.Skip(batch.Count).ToList()
-                                batch = copyData.Take(BatchSize).ToList()
-                            Loop
-                        End Using
+                            End Using
+                            generator.AddInsertedRows(batch.Count)
+                        Next i
                     End If
                     Return data_Renamed
                 End Function)

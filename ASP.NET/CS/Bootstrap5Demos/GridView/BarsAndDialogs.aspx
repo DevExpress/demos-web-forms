@@ -1,6 +1,6 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Shared/DemoLayout.master" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.Bootstrap.GridView_BarsAndDialogs" Codebehind="BarsAndDialogs.aspx.cs" %>
-<%@ Register assembly="DevExpress.Web.Bootstrap.v26.1" namespace="DevExpress.Web.Bootstrap" tagprefix="dx" %>
-<%@ Register assembly="DevExpress.Web.v26.1" namespace="DevExpress.Web" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.Bootstrap.v26.2" namespace="DevExpress.Web.Bootstrap" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.v26.2" namespace="DevExpress.Web" tagprefix="dx" %>
 <asp:Content ID="ContentHolder" ContentPlaceHolderID="Content" runat="server">
     <demo:BootstrapDemoItem runat="server" ID="Toolbar">
         <dx:BootstrapGridView ID="GridViewToolbar" runat="server" DataSourceID="GridViewToolbarDataSource" KeyFieldName="EmployeeID">

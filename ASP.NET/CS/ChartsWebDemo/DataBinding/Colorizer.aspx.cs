@@ -5,15 +5,16 @@ using System.Globalization;
 using System.IO;
 using System.Web;
 using System.Xml;
+using DevExpress.Utils;
 using DevExpress.XtraCharts;
 using DevExpress.XtraCharts.Web;
 
 namespace DevExpress.Web.Demos {
     public partial class ColorizerControl : ChartBasePage {
         List<HPIStatistics> GetHPIs() {
-            XmlDocument document = new XmlDocument();
+            XmlDocument document = null;
             using(Stream xmlStream = File.OpenRead(HttpContext.Current.Server.MapPath("~/App_Data/HPI.xml")))
-                document.Load(xmlStream);
+                document = SafeXml.CreateDocument(xmlStream);
             List<HPIStatistics> result = new List<HPIStatistics>();
             if(document != null) {
                 XmlNodeList elements = document.DocumentElement.GetElementsByTagName("CountryStatistics");

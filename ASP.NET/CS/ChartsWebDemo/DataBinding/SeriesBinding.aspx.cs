@@ -61,7 +61,7 @@ namespace DevExpress.Web.Demos {
         }
         DataView RetrieveDataView() {
             const string selectCommand = "SELECT * from CATEGORIES";
-            using(AccessDataSource dataSource = new AccessDataSource(AccessDataSource1.DataFile, selectCommand)) {
+            using(SqlDataSource dataSource = new SqlDataSource(SqlDataSource1.ConnectionString, selectCommand)) {
                 dataSource.DataSourceMode = SqlDataSourceMode.DataSet;
                 return (DataView)dataSource.Select(DataSourceSelectArguments.Empty);
             }

@@ -20,7 +20,7 @@ namespace DevExpress.Web.Demos {
                 throw new UnauthorizedAccessException("Path escapes App_Data directory");
             rpt.LoadLayout(pathToLayout);
             rpt.SchedulerAdapter = ControlAdapter.SchedulerAdapter;
-            DocumentViewer.Report = rpt;
+            SchedulerReportPreview.OpenReport(DocumentViewer, rpt);
         }
     }
 }

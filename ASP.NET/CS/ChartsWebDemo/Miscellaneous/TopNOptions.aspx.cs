@@ -26,6 +26,8 @@ namespace DevExpress.Web.Demos {
                 editValue.ClientVisible = false;
                 editPercent.ClientVisible = false;
             }
+            WebChartControl1.DataSource = XMLUtils.LoadDataTableFromXml("Countries.xml", "Countries").DefaultView;
+            WebChartControl1.DataBind();
         }
 
         protected void WebChartControl1_CustomCallback(object sender, CustomCallbackEventArgs e) {

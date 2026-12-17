@@ -1,7 +1,9 @@
 ﻿using System;
 using System.Text.RegularExpressions;
 using System.Web;
+using DevExpress.Security.Resources;
 using DevExpress.Web;
+using DevExpress.Web.ASPxRichEdit;
 using DevExpress.Web.Demos;
 using DevExpress.Web.Demos.Bootstrap;
 
@@ -19,6 +21,16 @@ namespace DevExpress.Web.Demos.Bootstrap
             Utils.EnsureRequestValidationMode();
             Utils.PrepareSecurityProtocol();
             DevExpress.Web.ASPxWebControl.CallbackError += new EventHandler(CallbackError);
+            AccessSettings.UriValidated += AccessSettings_UriValidated;
+        }
+
+        void AccessSettings_UriValidated(object sender, AccessSettings.UriValidatedEventArgs e)
+        {
+            if (e.ValidationContext is ASPxRichEditUriValidationContext && e.Uri != null)
+            {
+                var contentRoot = new Uri(HttpContext.Current.Request.Url, VirtualPathUtility.ToAbsolute("~/Content/"));
+                e.Valid |= contentRoot.IsBaseOf(e.Uri);
+            }
         }
 
         void CallbackError(object sender, EventArgs e)

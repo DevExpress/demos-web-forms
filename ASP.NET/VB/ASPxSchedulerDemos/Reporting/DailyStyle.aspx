@@ -2,7 +2,16 @@
     Inherits="DevExpress.Web.Demos.Reporting_DailyStyle" Codebehind="DailyStyle.aspx.vb" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentHolder" runat="server">
     <demo:ReportsDataSource runat="server" ID="ReportsDataSource1" />
-    <dx:ASPxDocumentViewer ID="DocumentViewer" runat="server" ClientInstanceName="ClientDocumentViewer"></dx:ASPxDocumentViewer>
+    <dx:ASPxCallbackPanel ID="ReportCallbackPanel" runat="server" ClientInstanceName="ClientReportCallbackPanel" Width="100%">
+        <ClientSideEvents BeginCallback="function(s, e) { if(window.ClientDocumentViewer) ClientDocumentViewer.Close(); }" />
+        <PanelCollection>
+            <dx:PanelContent runat="server">
+                <dx:ASPxWebDocumentViewer ID="DocumentViewer" runat="server" ClientInstanceName="ClientDocumentViewer" Width="100%" Height="600px">
+                    <ClientSideEvents CustomizeMenuActions="function(s, e) { DevExpress.Reporting.Viewer.Settings.EditablePreviewEnabled(false); }" />
+                </dx:ASPxWebDocumentViewer>
+            </dx:PanelContent>
+        </PanelCollection>
+    </dx:ASPxCallbackPanel>
     <script type="text/javascript">
         function ValidateDates() {
             var startDate = clientEdtStart.GetDate();
@@ -26,7 +35,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxDateEdit ID="edtStart" runat="server" ClientInstanceName="clientEdtStart">
-                                    <ClientSideEvents DateChanged="function(s, e) { ValidateDates(); ClientDocumentViewer.Refresh(); }"></ClientSideEvents>
+                                    <ClientSideEvents DateChanged="function(s, e) { ValidateDates(); ClientReportCallbackPanel.PerformCallback(); }"></ClientSideEvents>
                                 </dx:ASPxDateEdit>
                             </dx:LayoutItemNestedControlContainer>
                         </LayoutItemNestedControlCollection>
@@ -35,7 +44,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxDateEdit ID="edtEnd" runat="server" ClientInstanceName="clientEdtEnd">
-                                    <ClientSideEvents DateChanged="function(s, e) { ValidateDates(); ClientDocumentViewer.Refresh(); }"></ClientSideEvents>
+                                    <ClientSideEvents DateChanged="function(s, e) { ValidateDates(); ClientReportCallbackPanel.PerformCallback(); }"></ClientSideEvents>
                                 </dx:ASPxDateEdit>
                             </dx:LayoutItemNestedControlContainer>
                         </LayoutItemNestedControlCollection>
@@ -44,7 +53,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxComboBox ID="cbResourceCount" runat="server" ValueType="System.Int32" SelectedIndex="1">
-                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                     <Items>
                                         <dx:ListEditItem Text="1" Value="1"></dx:ListEditItem>
                                         <dx:ListEditItem Text="2" Value="2"></dx:ListEditItem>
@@ -59,7 +68,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxComboBox ID="cbDayCount" runat="server" ValueType="System.Int32" SelectedIndex="1">
-                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                     <Items>
                                         <dx:ListEditItem Text="1" Value="1"></dx:ListEditItem>
                                         <dx:ListEditItem Text="2" Value="2"></dx:ListEditItem>
@@ -74,7 +83,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxComboBox ID="cbTimeScale" runat="server" ValueType="System.Int32" SelectedIndex="3">
-                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                     <Items>
                                         <dx:ListEditItem Text="5 minutes" Value="5"></dx:ListEditItem>
                                         <dx:ListEditItem Text="10 minutes" Value="10"></dx:ListEditItem>
@@ -93,7 +102,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxCheckBox ID="chkPrintAllAppointments" runat="server" Checked="True">
-                                    <ClientSideEvents CheckedChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents CheckedChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                 </dx:ASPxCheckBox>
                             </dx:LayoutItemNestedControlContainer>
                         </LayoutItemNestedControlCollection>

@@ -361,6 +361,6 @@ Namespace DevExpress.Web.Demos
         ''' Auto-generated field.
         ''' To modify move field declaration from designer file to code-behind file.
         ''' </remarks>
-        Protected InvoiceDocumentViewer As Global.DevExpress.XtraReports.Web.ASPxDocumentViewer
+        Protected InvoiceDocumentViewer As Global.DevExpress.XtraReports.Web.ASPxWebDocumentViewer
     End Class
 End Namespace

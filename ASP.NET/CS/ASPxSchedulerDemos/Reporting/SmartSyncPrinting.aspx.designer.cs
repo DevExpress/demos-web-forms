@@ -22,13 +22,22 @@ namespace DevExpress.Web.Demos {
         protected global::DevExpress.Web.Demos.ReportsDataSource ReportsDataSource1;
 
         /// <summary>
+        /// ReportCallbackPanel control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::DevExpress.Web.ASPxCallbackPanel ReportCallbackPanel;
+
+        /// <summary>
         /// DocumentViewer control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::DevExpress.XtraReports.Web.ASPxDocumentViewer DocumentViewer;
+        protected global::DevExpress.XtraReports.Web.ASPxWebDocumentViewer DocumentViewer;
 
         /// <summary>
         /// OptionsFormLayout control.

@@ -33,13 +33,13 @@ Namespace DevExpress.Web.Demos
         Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
             If Not IsPostBack Then
                 cbShowLabels.Checked = Series.LabelsVisibility = DefaultBoolean.True
-                cbLabelPosition.SelectedIndex = CInt((Label.Position))
+                cbLabelPosition.SelectedIndex = CInt(Label.Position)
                 ComboBoxHelper.PrepareMarkerKindComboBox(cbMarkerKind, View.BubbleMarkerOptions.Kind, View.BubbleMarkerOptions.StarPointCount)
                 cbLabelPosition.ClientEnabled = False
             End If
         End Sub
         Protected Sub WebChartControl1_CustomDrawSeriesPoint(ByVal sender As Object, ByVal e As CustomDrawSeriesPointEventArgs)
-            e.LegendText = CType(e.SeriesPoint.Tag, BubbleDataItem).Title
+            e.LegendText = DirectCast(e.SeriesPoint.Tag, BubbleDataItem).Title
         End Sub
         Protected Sub WebChartControl1_CustomCallback(ByVal sender As Object, ByVal e As CustomCallbackEventArgs)
             Select Case e.Parameter

@@ -1,5 +1,5 @@
 ﻿<%@ Page Title="" Language="vb" MasterPageFile="~/Shared/DemoLayout.master" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.Bootstrap.Charts_Overview" Codebehind="Default.aspx.vb" %>
-<%@ Register assembly="DevExpress.Web.Bootstrap.v26.1" namespace="DevExpress.Web.Bootstrap" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.Bootstrap.v26.2" namespace="DevExpress.Web.Bootstrap" tagprefix="dx" %>
 <asp:Content ID="ContentHolder" ContentPlaceHolderID="Content" runat="server">
     <demo:BootstrapDemoOverviewItem runat="server" IECompatible="false">
         <div class="card overview-chart demo-chart">

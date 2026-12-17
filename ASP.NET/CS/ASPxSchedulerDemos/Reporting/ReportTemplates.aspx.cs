@@ -24,11 +24,11 @@ namespace DevExpress.Web.Demos {
                 ASPxDateEdit1.Date = interval.Start;
                 ASPxDateEdit2.Date = interval.End;
             }
-            PrepareReportPreview(PreviewPanel);
 
         }
         protected void ASPxCallbackPanel1_Callback(object sender, DevExpress.Web.CallbackEventArgsBase e) {
             PreviewPanel.Visible = true;
+            PrepareReportPreview(PreviewPanel);
         }
         void PrepareReportPreview(Control cp) {
             ASPxSchedulerControlPrintAdapter1.TimeInterval = GetPrintTimeInterval();

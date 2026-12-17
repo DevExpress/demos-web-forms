@@ -22,13 +22,13 @@ Namespace DevExpress.Web.Demos
             DemoHelper.Instance.ControlAreaMaxWidth = Unit.Pixel(750)
             DemoHelper.Instance.PrepareControlOptions(OptionsFormLayout, New ControlOptionsSettings With {.ColumnMinWidth = 380, .RightBlockWidth = 400, .ColumnCountMode = RecalculateColumnCountMode.RootGroup})
         End Sub
-        Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
+        Protected Sub Page_LoadComplete(ByVal sender As Object, ByVal e As EventArgs)
             Dim report As New TimelineStyleReport()
             report.SchedulerAdapter = ReportsDataSource1.SchedulerStorageAdapter
-            DocumentViewer.Report = report
 
             InitializeControlValues(report)
             ApplyOptions(report)
+            SchedulerReportPreview.OpenReport(DocumentViewer, report)
         End Sub
         Private Sub InitializeControlValues(ByVal report As TimelineStyleReport)
             InitializeTimeIntervalControls()

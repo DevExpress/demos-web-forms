@@ -26,9 +26,9 @@
             </dx:XYDiagram>
         </DiagramSerializable>
     </dx:WebChartControl>
-    <asp:AccessDataSource ID="AccessDataSource1" runat="server" DataFile="~/App_Data/nwind.mdb"
+    <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:NorthwindConnectionString %>"
         SelectCommand="SELECT [Freight], [OrderDate] FROM [Orders]">
-    </asp:AccessDataSource>
+    </asp:SqlDataSource>
 </asp:Content>
 <asp:Content ID="ControlOptions" ContentPlaceHolderID="ControlOptionsHolder" runat="server">
     <script type="text/javascript">

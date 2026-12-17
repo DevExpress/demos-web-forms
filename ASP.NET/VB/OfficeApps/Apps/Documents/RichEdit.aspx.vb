@@ -78,11 +78,11 @@ Namespace DevExpress.Web.Demos
 
         Private Function GetDocumentFormat(ByVal data() As Byte, ByVal fileName As String) As DocumentFormat
             Using ms = New MemoryStream(data)
-                Dim documentFormat As DocumentFormat = DocumentFormat.Undefined
+                Dim documentFormat As DocumentFormat = DevExpress.XtraRichEdit.DocumentFormat.Undefined
                 Using server As New RichEditDocumentServer()
                     documentFormat = server.GetService(Of IFormatDetectorService)().DetectFormat(ms)
                 End Using
-                If documentFormat.Equals(DocumentFormat.Undefined) Then
+                If documentFormat.Equals(DevExpress.XtraRichEdit.DocumentFormat.Undefined) Then
                     documentFormat = DocumentsUtils.GetRichEditDocumentFormatByExtension(fileName)
                 End If
                 Return documentFormat

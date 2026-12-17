@@ -8,7 +8,7 @@ Namespace DevExpress.Web.Demos
         Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
             Dim report = DemoUtils.CreateReport(Request.QueryString(LoadReportArgsKey))
             If report IsNot Nothing Then
-                DocumentViewerControl.Report = report
+                DocumentViewerControl.OpenReport(report)
             End If
         End Sub
     End Class

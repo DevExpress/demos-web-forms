@@ -14,7 +14,7 @@ namespace DevExpress.Web.Demos {
                 ColumnCountMode = RecalculateColumnCountMode.RootGroup
             });
         }
-        protected void Page_Load(object sender, EventArgs e) {
+        protected void Page_LoadComplete(object sender, EventArgs e) {
             SchedulerPrintAdapter adapter = ReportsDataSource1.SchedulerStorageAdapter;
             adapter.TimeInterval = new TimeInterval(SchedulerDemoUtils.BaseDate.AddDays(17), TimeSpan.FromDays(4));
             adapter.EnableSmartSync = true;
@@ -22,11 +22,11 @@ namespace DevExpress.Web.Demos {
 
             SmartSyncPrintingReport report = new SmartSyncPrintingReport();
             report.SchedulerAdapter = adapter;
-            DocumentViewer.Report = report;
 
             InitializeControlValues(adapter);
 
             ApplyOptions(adapter);
+            SchedulerReportPreview.OpenReport(DocumentViewer, report);
         }
         void InitializeControlValues(SchedulerPrintAdapter adapter) {
             if(!IsPostBack) {

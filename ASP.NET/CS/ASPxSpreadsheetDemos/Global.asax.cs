@@ -16,7 +16,7 @@ namespace DevExpress.Web.Demos {
 
             ASPxSpreadsheet.ASPxSpreadsheet.RegisterGlobalCustomFunction(new DiscountFunction());
 
-            System.Net.ServicePointManager.SecurityProtocol |= System.Net.SecurityProtocolType.Tls12;
+            System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.SystemDefault;
         }
 
         void CallbackError(object sender, EventArgs e) {

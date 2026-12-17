@@ -56,7 +56,7 @@ Namespace DevExpress.Web.Demos
                 spnPointsCount.MaxValue = DirectCast(chartDataSource.Select(), DataView).Table.Rows.Count
                 If MovingAverageIndicators.Count > 0 Then
                     If MovingAverageIndicators(0) IsNot Nothing Then
-                        cmbKind.SelectedIndex = CInt((MovingAverageIndicators(0).Kind))
+                        cmbKind.SelectedIndex = CInt(MovingAverageIndicators(0).Kind)
                         spnPointsCount.Value = MovingAverageIndicators(0).PointsCount
                         spnEnvelopePercent.Value = MovingAverageIndicators(0).EnvelopePercent
                     End If

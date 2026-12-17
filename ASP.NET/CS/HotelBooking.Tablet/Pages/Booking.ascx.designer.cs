@@ -361,6 +361,6 @@ namespace DevExpress.Web.Demos {
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::DevExpress.XtraReports.Web.ASPxDocumentViewer InvoiceDocumentViewer;
+        protected global::DevExpress.XtraReports.Web.ASPxWebDocumentViewer InvoiceDocumentViewer;
     }
 }

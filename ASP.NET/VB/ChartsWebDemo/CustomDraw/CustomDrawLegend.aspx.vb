@@ -14,9 +14,10 @@ Namespace DevExpress.Web.Demos
         Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
         End Sub
         Protected Sub WebChartControl1_CustomDrawSeries(ByVal sender As Object, ByVal e As CustomDrawSeriesEventArgs)
-            Const selectCommand As String = "SELECT Employees.Photo FROM Employees WHERE Employees.LastName = """
+            Const selectCommand As String = "SELECT Employees.Photo FROM Employees WHERE Employees.LastName = @LastName"
             Dim dataView As DataView
-            Using dataSource As New AccessDataSource(AccessDataSource1.DataFile, selectCommand & e.Series.Name & """")
+            Using dataSource As New SqlDataSource(SqlDataSource1.ConnectionString, selectCommand)
+                dataSource.SelectParameters.Add("LastName", TypeCode.String, e.Series.Name)
                 dataSource.DataSourceMode = SqlDataSourceMode.DataSet
                 dataView = DirectCast(dataSource.Select(DataSourceSelectArguments.Empty), DataView)
             End Using

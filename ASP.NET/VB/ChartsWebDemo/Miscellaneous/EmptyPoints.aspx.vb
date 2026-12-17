@@ -64,7 +64,7 @@ Namespace DevExpress.Web.Demos
                 Dim viewType As ViewType = viewTypes(i)
                 series.ChangeView(viewType)
                 If i = WebChartControl1.Series.Count - 1 Then
-                    If viewType.Equals(ViewType.RangeArea) OrElse viewType.Equals(ViewType.RangeBar) Then
+                    If viewType.Equals(DevExpress.XtraCharts.ViewType.RangeArea) OrElse viewType.Equals(DevExpress.XtraCharts.ViewType.RangeBar) Then
                         series.ValueDataMembers.Clear()
                         series.ValueDataMembers.AddRange("DayTemperature", "NightTemperature")
                         series.CrosshairLabelPattern = "{S}: Day {V1}°C, Night {V2}°C"

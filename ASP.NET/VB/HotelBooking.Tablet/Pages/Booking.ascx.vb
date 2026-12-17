@@ -7,6 +7,7 @@ Namespace DevExpress.Web.Demos
         Inherits System.Web.UI.UserControl
         Implements IPageUserControl
 
+        Private invoiceReportOpened As Boolean
         Public Property SearchState() As SearchState
 
         Public Sub LoadState(ByVal state As SearchState) Implements IPageUserControl.LoadState
@@ -18,6 +19,10 @@ Namespace DevExpress.Web.Demos
             BindPriceRepeater(state)
 
             InvoicePanel.Visible = state.Page IsNot Nothing AndAlso state.Page.ToString() = "PrintInvoice"
+            If InvoicePanel.Visible AndAlso (Not invoiceReportOpened) Then
+                InvoiceDocumentViewer.OpenReport(DataProvider.CreateReport(state))
+                invoiceReportOpened = True
+            End If
 
             If Not String.IsNullOrEmpty(AccountCaptchaEditor.Text) Then
                 AccountCaptchaEditor.IsValid = AccountCaptcha.Code = AccountCaptchaEditor.Text
@@ -41,15 +46,6 @@ Namespace DevExpress.Web.Demos
             End If
             PriceRepeater.DataSource = prices
             PriceRepeater.DataBind()
-        End Sub
-        Protected Sub PrintInvoicePopup_WindowCallback(ByVal source As Object, ByVal e As DevExpress.Web.PopupWindowCallbackArgs)
-            Dim report = DataProvider.CreateReport(SearchState)
-            InvoiceDocumentViewer.Report = report
-        End Sub
-        Protected Sub InvoiceDocumentViewer_Load(ByVal sender As Object, ByVal e As EventArgs)
-            If SearchState.Page = "PrintInvoice" Then
-                InvoiceDocumentViewer.Report = DataProvider.CreateReport(SearchState)
-            End If
         End Sub
         Protected Sub AccountCaptcha_Load(ByVal sender As Object, ByVal e As EventArgs)
             AccountCaptcha.ChallengeImage.BackgroundColor = Color.FromArgb(178, 178, 178)

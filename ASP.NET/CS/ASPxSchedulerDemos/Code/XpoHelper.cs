@@ -1,6 +1,6 @@
-﻿using System;
+﻿using System.Configuration;
 using System.Threading;
-using System.Web;
+using DevExpress.Internal;
 using DevExpress.Xpo;
 using DevExpress.Xpo.DB;
 using DevExpress.Xpo.Metadata;
@@ -43,7 +43,9 @@ namespace DevExpress.Web.Demos {
         }
 
         static string GetConnectionString() {
-            return AccessConnectionProviderMultiUserThreadSafe.GetConnectionString(HttpContext.Current.Server.MapPath("~\\App_Data\\XPOBoundMode.mdb"), String.Empty, String.Empty);
+            string sqlExpressString = ConfigurationManager.ConnectionStrings["XpoDataSourceConnectionString"].ConnectionString;
+            string connectionString = Utils.PatchConnectionStrings ? DbEngineDetector.PatchConnectionString(sqlExpressString) : sqlExpressString;
+            return connectionString + ";XpoProvider=MSSqlServer";
         }
     }
 }

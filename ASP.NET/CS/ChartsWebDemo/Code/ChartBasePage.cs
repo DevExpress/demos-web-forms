@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Web.UI;
 using System.Web.UI.WebControls;
+using DevExpress.Internal;
 using DevExpress.Web;
 using DevExpress.Web.Demos;
 using DevExpress.XtraCharts.Web;
@@ -23,6 +24,10 @@ namespace DevExpress.Web.Demos {
         }
         protected override void OnInit(EventArgs e) {
             base.OnInit(e);
+            Control contentHolder = GetContentHolder(ContentPlaceholderID);
+            SqlDataSource dataSource = contentHolder == null ? null : contentHolder.FindControl("SqlDataSource1") as SqlDataSource;
+            if(dataSource != null && Utils.PatchConnectionStrings)
+                dataSource.ConnectionString = DbEngineDetector.PatchConnectionString(dataSource.ConnectionString);
             if (FindWebChartControl() != null) {
                 Control demoToolbar = LoadControl("~/UserControls/ChartDemoToolbar.ascx");
                 if (demoToolbar != null) {

@@ -12,7 +12,7 @@
 </asp:Content>
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentHolder" runat="Server">
     <dx:ASPxPageControl ID="ASPxPageControl1" runat="server" Width="100%" Height="350px"
-        CssClass="dxtcFixed dxtcAligned horizontal-center-aligned" TabAlign="Justify" ActiveTabIndex="5" EnableTabScrolling="true">
+        CssClass="dxtcFixed dxtcAligned horizontal-center-aligned" TabAlign="Justify" ActiveTabIndex="4" EnableTabScrolling="true">
         <TabStyle Paddings-PaddingLeft="50px" Paddings-PaddingRight="50px"/>
         <ContentStyle>
             <Paddings PaddingLeft="20px"/>
@@ -22,13 +22,6 @@
                 <ContentCollection>
                     <dx:ContentControl ID="ContentControl1" runat="server">
                         <dx:ComponentView ID="ComponentView1" runat="server" ComponentGroupName="Scheduling" />
-                    </dx:ContentControl>
-                </ContentCollection>
-            </dx:TabPage>
-            <dx:TabPage Text="Reporting">
-                <ContentCollection>
-                    <dx:ContentControl ID="ContentControl2" runat="server">
-                        <dx:ComponentView ID="ComponentView2" runat="server" ComponentGroupName="Reporting" />
                     </dx:ContentControl>
                 </ContentCollection>
             </dx:TabPage>

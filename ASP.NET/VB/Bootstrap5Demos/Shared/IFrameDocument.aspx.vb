@@ -31,7 +31,7 @@ Namespace DevExpress.Web.Demos.Bootstrap
         End Sub
         Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
             body.Attributes("class") = String.Format("theme-{0}", DemoUtils.CurrentTheme.ToLower().Replace("/", "-"))
-            themeLink.Attributes("href") = String.Format("../Content/{0}bootstrap.min.css",If(DemoUtils.CurrentTheme.Equals(DemoUtils.DefaultTheme, StringComparison.InvariantCultureIgnoreCase), "", (DemoUtils.CurrentTheme & "/")))
+            themeLink.Attributes("href") = String.Format("../Content/{0}bootstrap.min.css",If(DemoUtils.CurrentTheme.ToLowerInvariant().Contains(DemoUtils.DefaultTheme), "", (DemoUtils.CurrentTheme & "/")))
         End Sub
         Public ReadOnly Property DemoUrl() As String
             Get

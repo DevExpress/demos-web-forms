@@ -40,24 +40,6 @@ Namespace DevExpress.Web.Demos
         Protected ComponentView1 As Global.System.Web.UI.UserControl
 
         ''' <summary>
-        ''' ContentControl2 control.
-        ''' </summary>
-        ''' <remarks>
-        ''' Auto-generated field.
-        ''' To modify move field declaration from designer file to code-behind file.
-        ''' </remarks>
-        Protected ContentControl2 As Global.DevExpress.Web.ContentControl
-
-        ''' <summary>
-        ''' ComponentView2 control.
-        ''' </summary>
-        ''' <remarks>
-        ''' Auto-generated field.
-        ''' To modify move field declaration from designer file to code-behind file.
-        ''' </remarks>
-        Protected ComponentView2 As Global.System.Web.UI.UserControl
-
-        ''' <summary>
         ''' ContentControl3 control.
         ''' </summary>
         ''' <remarks>

@@ -12,6 +12,7 @@ Namespace DevExpress.Web.Demos
         Private Sub Application_Start(ByVal sender As Object, ByVal e As EventArgs)
             Utils.EnsureRequestValidationMode()
             Utils.PrepareSecurityProtocol()
+            ConfigureReporting()
             AddHandler DevExpress.Web.ASPxWebControl.CallbackError, AddressOf CallbackError
         End Sub
 
@@ -56,6 +57,22 @@ Namespace DevExpress.Web.Demos
                     DevExpress.Web.ASPxWebControl.GlobalAccessibilityCompliant = True
                 End If
             End If
+        End Sub
+
+        Private Sub ConfigureReporting()
+            DevExpress.XtraReports.Web.WebDocumentViewer.Native.WebDocumentViewerBootstrapper.SessionState = System.Web.SessionState.SessionStateBehavior.Required
+
+            Dim cacheCleanerSettings = New DevExpress.XtraReports.Web.WebDocumentViewer.CacheCleanerSettings(TimeSpan.FromMinutes(1), TimeSpan.FromMinutes(1), TimeSpan.FromMinutes(1), TimeSpan.FromMinutes(10))
+            DevExpress.XtraReports.Web.WebDocumentViewer.DefaultWebDocumentViewerContainer.RegisterSingleton(cacheCleanerSettings)
+            Dim storageCleanerSettings = New DevExpress.XtraReports.Web.WebDocumentViewer.StorageCleanerSettings(TimeSpan.FromMinutes(1), TimeSpan.FromMinutes(2), TimeSpan.FromMinutes(1), TimeSpan.FromMinutes(10), TimeSpan.FromMinutes(1))
+            DevExpress.XtraReports.Web.WebDocumentViewer.DefaultWebDocumentViewerContainer.RegisterSingleton(storageCleanerSettings)
+            DevExpress.XtraReports.Web.WebDocumentViewer.DefaultWebDocumentViewerContainer.DisableCachedDocumentSource()
+
+            DevExpress.Security.Resources.AccessSettings.DataResources.SetRules(DevExpress.Security.Resources.DirectoryAccessRule.Allow(Server.MapPath("~/App_Data/")), DevExpress.Security.Resources.UrlAccessRule.Deny())
+            DevExpress.Security.Resources.AccessSettings.StaticResources.SetRules(DevExpress.Security.Resources.DirectoryAccessRule.Deny(), DevExpress.Security.Resources.UrlAccessRule.Deny())
+            DevExpress.Security.Resources.AccessSettings.ReportingSpecificResources.SetRules(DevExpress.Security.Resources.DirectoryAccessRule.Deny(), DevExpress.Security.Resources.UrlAccessRule.Deny())
+
+            DevExpress.XtraReports.Web.ASPxWebDocumentViewer.StaticInitialize()
         End Sub
 
         Private Shared ReadOnly Property CurrentPage() As Page

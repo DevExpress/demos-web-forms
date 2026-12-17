@@ -22,13 +22,13 @@ Namespace DevExpress.Web.Demos
         Protected WebChartControl1 As Global.DevExpress.XtraCharts.Web.WebChartControl
 
         ''' <summary>
-        ''' AccessDataSource1 control.
+        ''' SqlDataSource1 control.
         ''' </summary>
         ''' <remarks>
         ''' Auto-generated field.
         ''' To modify move field declaration from designer file to code-behind file.
         ''' </remarks>
-        Protected AccessDataSource1 As Global.System.Web.UI.WebControls.AccessDataSource
+        Protected SqlDataSource1 As Global.System.Web.UI.WebControls.SqlDataSource
 
         ''' <summary>
         ''' OptionsFormLayout control.

@@ -12,7 +12,7 @@ Namespace DevExpress.Web.Demos
             DemoHelper.Instance.ControlAreaMaxWidth = Unit.Pixel(1040)
             DemoHelper.Instance.PrepareControlOptions(OptionsFormLayout, New ControlOptionsSettings With {.ColumnMinWidth = 300, .RightBlockWidth = 360, .ColumnCountMode = RecalculateColumnCountMode.RootGroup})
         End Sub
-        Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
+        Protected Sub Page_LoadComplete(ByVal sender As Object, ByVal e As EventArgs)
 
             Dim adapter_Renamed As SchedulerPrintAdapter = ReportsDataSource1.SchedulerStorageAdapter
             adapter_Renamed.TimeInterval = New TimeInterval(SchedulerDemoUtils.BaseDate.AddDays(17), TimeSpan.FromDays(4))
@@ -21,11 +21,11 @@ Namespace DevExpress.Web.Demos
 
             Dim report As New SmartSyncPrintingReport()
             report.SchedulerAdapter = adapter_Renamed
-            DocumentViewer.Report = report
 
             InitializeControlValues(adapter_Renamed)
 
             ApplyOptions(adapter_Renamed)
+            SchedulerReportPreview.OpenReport(DocumentViewer, report)
         End Sub
         Private Sub InitializeControlValues(ByVal adapter As SchedulerPrintAdapter)
             If Not IsPostBack Then

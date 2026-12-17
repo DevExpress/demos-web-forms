@@ -17,14 +17,14 @@ Namespace DevExpress.Web.Demos
             DemoHelper.Instance.ControlAreaMaxWidth = Unit.Pixel(750)
             DemoHelper.Instance.PrepareControlOptions(OptionsFormLayout, New ControlOptionsSettings With {.ColumnMinWidth = 380, .RightBlockWidth = 400, .ColumnCountMode = RecalculateColumnCountMode.RootGroup})
         End Sub
-        Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
+        Protected Sub Page_LoadComplete(ByVal sender As Object, ByVal e As EventArgs)
             Dim report As New DateFormattingReport()
             report.SchedulerAdapter = ReportsDataSource1.SchedulerStorageAdapter
             report.SchedulerAdapter.TimeInterval = New TimeInterval(SchedulerDemoUtils.BaseDate, SchedulerDemoUtils.BaseDate.AddMonths(1))
-            DocumentViewer.Report = report
 
             InitializeControlValues()
             UpdateFormatServices(CType(report.SchedulerAdapter, SchedulerStorageBasePrintAdapter))
+            SchedulerReportPreview.OpenReport(DocumentViewer, report)
         End Sub
         Private Sub InitializeControlValues()
             If Not IsPostBack Then

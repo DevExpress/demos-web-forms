@@ -32,6 +32,7 @@ namespace DataContext {
             modelBuilder.Configurations.Add(new PlantsMap());
             modelBuilder.Configurations.Add(new ProductsMap());
             modelBuilder.Configurations.Add(new RegionsMap());
+            modelBuilder.Configurations.Add(new SalesMap());
             modelBuilder.Configurations.Add(new SectorsMap());
         }
     }
@@ -283,6 +284,7 @@ namespace DataContext {
         public SalesMap() {
             this.HasKey(t => t.Id);
             this.Property(t => t.Id).IsIdentity();
+            this.HasIndex(t => t.SaleDate).HasName("IX_Sales_SaleDate");
         }
     }
     public partial class SectorsMap : EntityTypeConfiguration<Sector> {

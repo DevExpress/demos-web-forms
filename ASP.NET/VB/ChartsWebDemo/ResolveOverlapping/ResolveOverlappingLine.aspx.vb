@@ -28,7 +28,7 @@ Namespace DevExpress.Web.Demos
                 spnIndent.Value = Label.ResolveOverlappingMinIndent
                 Dim strings() As String = {"None", "Default", "Hide Overlapped", "Justify Around Point", "Justify All Around Point"}
                 ComboBoxHelper.PrepareComboBox(cbMode, strings)
-                cbMode.SelectedIndex = CInt((Label.ResolveOverlappingMode))
+                cbMode.SelectedIndex = CInt(Label.ResolveOverlappingMode)
                 spnLineLength.MaxValue = 30
                 spnLineLength.MinValue = 0
                 spnLineLength.Value = Label.LineLength

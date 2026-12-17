@@ -73,7 +73,7 @@ Namespace DevExpress.Web.Demos
         End Function
         Private Function RetrieveDataView() As DataView
             Const selectCommand As String = "SELECT * from CATEGORIES"
-            Using dataSource As New AccessDataSource(AccessDataSource1.DataFile, selectCommand)
+            Using dataSource As New SqlDataSource(SqlDataSource1.ConnectionString, selectCommand)
                 dataSource.DataSourceMode = SqlDataSourceMode.DataSet
                 Return DirectCast(dataSource.Select(DataSourceSelectArguments.Empty), DataView)
             End Using
@@ -125,7 +125,7 @@ Namespace DevExpress.Web.Demos
                     Dim minValue As Double = Math.Round(CalcMinValue(Series), 2)
                     Dim maxValue As Double = Math.Round(CalcMaxValue(Series), 2)
                     Dim averageValue As Double = Math.Round(CalcAverageValue(Series), 2)
-                    dataInfoTitle.Text += ControlChars.Lf & "Min price: " & minValue.ToString() & ControlChars.Lf & "Max price: " & maxValue.ToString() & ControlChars.Lf & "Average price: " & averageValue.ToString()
+                    dataInfoTitle.Text &= ControlChars.Lf & "Min price: " & minValue.ToString() & ControlChars.Lf & "Max price: " & maxValue.ToString() & ControlChars.Lf & "Average price: " & averageValue.ToString()
                 End If
             Else
                 dataInfoTitle.Text = String.Empty

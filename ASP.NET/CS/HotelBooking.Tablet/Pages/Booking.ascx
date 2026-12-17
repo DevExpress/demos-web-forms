@@ -1,6 +1,6 @@
 ﻿<%@ Control Language="C#" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.UserControls_Booking" Codebehind="Booking.ascx.cs" %>
-<%@ Register Assembly="DevExpress.Web.v26.1" Namespace="DevExpress.Web" TagPrefix="dx" %>
-<%@ Register Assembly="DevExpress.XtraReports.v26.1.Web.WebForms" Namespace="DevExpress.XtraReports.Web" TagPrefix="dx" %>
+<%@ Register Assembly="DevExpress.Web.v26.2" Namespace="DevExpress.Web" TagPrefix="dx" %>
+<%@ Register Assembly="DevExpress.XtraReports.v26.2.Web.WebForms" Namespace="DevExpress.XtraReports.Web" TagPrefix="dx" %>
 <div class="wrapper-relative">
     <div class="booking-summary">
         <div class="hotel-info">
@@ -494,7 +494,8 @@
 <asp:ObjectDataSource ID="StatesDataSource" runat="server" SelectMethod="GetStates" TypeName="DevExpress.Web.Demos.DataProvider"></asp:ObjectDataSource>
 <div class="booking-invoice" id="InvoicePanel" runat="server">
     <div class="wrapper-scroll">
-        <dx:ASPxDocumentViewer ID="InvoiceDocumentViewer" runat="server" Width="100%" OnLoad="InvoiceDocumentViewer_Load">
-        </dx:ASPxDocumentViewer>
+        <dx:ASPxWebDocumentViewer ID="InvoiceDocumentViewer" ClientInstanceName="InvoiceDocumentViewer" runat="server" Width="100%" Height="100%" EnableViewState="false">
+            <ClientSideEvents CustomizeElements="HideDocumentViewerRightPanel" CustomizeMenuActions="CustomizeViewerMenuActions" CustomizeExportOptions="HideExportFormatsExceptPdf" />
+        </dx:ASPxWebDocumentViewer>
     </div>
 </div>

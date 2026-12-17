@@ -50,12 +50,14 @@ namespace DevExpress.Web.Demos {
         }
 
         public override void SetChartData(List<ChartData> current, List<ChartData> previous) {
-            foreach(var item in current)
-                item.SeriesName = CurrentSeriesName;
-            foreach(var item in previous)
-                item.SeriesName = PreviousSeriesName;
-            WebChartControl.DataSource = previous.Union(current).ToList();
+            // Items come from the SalesProvider cache and are shared between requests, so copy them instead of mutating
+            WebChartControl.DataSource = previous.Select(item => CreateSeriesItem(item, PreviousSeriesName))
+                .Concat(current.Select(item => CreateSeriesItem(item, CurrentSeriesName)))
+                .ToList();
             WebChartControl.DataBind();
+        }
+        static ChartData CreateSeriesItem(ChartData item, string seriesName) {
+            return new ChartData { PointName = item.PointName, Value = item.Value, SeriesName = seriesName };
         }
 
         protected void VerticalBarCallbackPanel_Callback(object sender, CallbackEventArgsBase e) {

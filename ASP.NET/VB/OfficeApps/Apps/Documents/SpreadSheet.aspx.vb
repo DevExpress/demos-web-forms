@@ -49,7 +49,7 @@ Namespace DevExpress.Web.Demos
             End If
             Dim data = item.Content.Data
             Dim documentFormat = (New FormatDetectorService()).DetectFormat(New MemoryStream(data))
-            If documentFormat.Equals(DocumentFormat.Undefined) Then
+            If documentFormat.Equals(DevExpress.Spreadsheet.DocumentFormat.Undefined) Then
                 documentFormat = DocumentsUtils.GetSpreadsheetDocumentFormatByExtension(item.Name)
             End If
             spreadSheet.Open(documentID & "&" & Guid.NewGuid().ToString(), documentFormat, Function() data)

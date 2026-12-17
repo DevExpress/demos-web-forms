@@ -18,6 +18,10 @@ namespace DevExpress.Web.Demos {
             BindPriceRepeater();
         }
 
+        protected void ReportPopupControl_WindowCallback(object sender, PopupWindowCallbackArgs e) {
+            InvoiceDocumentViewer.OpenReport(DataProvider.CreateReport(State));
+        }
+
         void BindPriceRepeater() {
             List<object> prices = new List<object>();
             if(State.NightsCount < 4) {
@@ -37,9 +41,6 @@ namespace DevExpress.Web.Demos {
             }
             PriceRepeater.DataSource = prices;
             PriceRepeater.DataBind();
-        }
-        protected void InvoiceDocumentViewer_Load(object sender, EventArgs e) {
-            InvoiceDocumentViewer.Report = DataProvider.CreateReport(State);
         }
         protected void CheckCaptchaButton_Click(object sender, EventArgs e) {
             AccountCaptchaEditor.IsValid = AccountCaptcha.Code == AccountCaptchaEditor.Text;

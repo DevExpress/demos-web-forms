@@ -12,6 +12,8 @@ namespace DevExpress.Web.Demos {
         protected void Page_Load(object sender, EventArgs e) {
             if (!IsPostBack)
                 cbShowLabels.Checked = Series.LabelsVisibility == DefaultBoolean.True;
+            WebChartControl1.DataSource = XMLUtils.LoadDataTableFromXml("Countries.xml", "Countries").DefaultView;
+            WebChartControl1.DataBind();
         }
         protected void WebChartControl1_CustomDrawSeriesPoint(object sender, CustomDrawSeriesPointEventArgs e) {
             e.LegendText = (string)((DataRowView)e.SeriesPoint.Tag)["OfficialName"];

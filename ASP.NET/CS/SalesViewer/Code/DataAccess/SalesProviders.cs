@@ -17,7 +17,7 @@ namespace DataAccess {
                             PointName = saleGroup.Key.PointName,
                             Value = saleGroup.Sum(x => x.TotalCost)
                         }).ToList();
-            });
+            }, useCache: true, keySuffix: string.Format("{0}.{1}.{2}", productId, minDate, maxDate));
         }
 
         public IEnumerable<ChartData> GetSalesGroupedByChannel(int productId, DateTime minDate, DateTime maxDate) {
@@ -32,8 +32,8 @@ namespace DataAccess {
                         select new ChartData {
                             PointName = saleGroup.Key.PointName,
                             Value = saleGroup.Sum(x => x.TotalCost)
-                        });
-            });
+                        }).ToList();
+            }, true, string.Format("{0}.{1}.{2}", productId, minDate, maxDate));
         }
         public IEnumerable<ChartData> GetSalesGroupedByChannel(DateTime minDate, DateTime maxDate) {
             return GetSalesGroupedByChannel(-1, minDate, maxDate);
@@ -51,8 +51,8 @@ namespace DataAccess {
                         select new ChartData {
                             PointName = saleGroup.Key.PointName,
                             Value = saleGroup.Sum(x => x.TotalCost)
-                        });
-            });
+                        }).ToList();
+            }, true, string.Format("{0}.{1}.{2}", productId, minDate, maxDate));
         }
         public IEnumerable<ChartData> GetSalesGroupedBySector(DateTime minDate, DateTime maxDate) {
             return GetSalesGroupedBySector(-1, minDate, maxDate);
@@ -68,7 +68,7 @@ namespace DataAccess {
                             PointName = saleGroup.Key.PointName,
                             Value = saleGroup.Sum(x => x.TotalCost)
                         }).ToList();
-            });
+            }, useCache: true, keySuffix: string.Format("{0}.{1}", minDate, maxDate));
         }
 
         public IEnumerable<ChartData> GetCustomerPurchasesGroupedByProduct(int customerId, DateTime minDate, DateTime maxDate) {
@@ -82,7 +82,7 @@ namespace DataAccess {
                             PointName = saleGroup.Key.PointName,
                             Value = saleGroup.Sum(x => x.TotalCost)
                         }).ToList();
-            });
+            }, useCache: true, keySuffix: string.Format("{0}.{1}.{2}", customerId, minDate, maxDate));
         }
 
         #region Revenue
@@ -96,7 +96,7 @@ namespace DataAccess {
                             PointName = saleGroup.Key.PointName,
                             Value = saleGroup.Count()
                         }).ToList();
-            });
+            }, useCache: true, keySuffix: string.Format("{0}.{1}", minDate, maxDate));
         }
 
         public IEnumerable<ChartData> GetSaleCountGroupedBySector(DateTime minDate, DateTime maxDate) {
@@ -109,7 +109,7 @@ namespace DataAccess {
                             PointName = saleGroup.Key.PointName,
                             Value = saleGroup.Count()
                         }).ToList();
-            });
+            }, useCache: true, keySuffix: string.Format("{0}.{1}", minDate, maxDate));
         }
         public int GetSaleCount(DateTime minDate, DateTime maxDate) {
             return TryGetResult<int>(() => {
@@ -146,8 +146,8 @@ namespace DataAccess {
                             Argument = new DateTime(s.Year, s.Month, s.Day, s.Hour, 0, 0, 0),
                             SeriesName = s.SeriesName,
                             Value = s.TotalCost
-                        });
-            });
+                        }).ToList();
+            }, true, day.Date);
         }
         #endregion
 

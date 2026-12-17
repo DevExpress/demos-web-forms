@@ -1,7 +1,7 @@
 ﻿<%@ Page Language="C#" MasterPageFile="~/Site.master" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.TopNOptions" Codebehind="TopNOptions.aspx.cs" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentHolder" runat="Server">
     <dx:WebChartControl ID="WebChartControl1" runat="server" Height="400px" Width="700px" OnCustomCallback="WebChartControl1_CustomCallback"
-        DataSourceID="AccessDataSource1" ClientInstanceName="chart">
+        ClientInstanceName="chart">
         <Titles>
             <dx:ChartTitle Text="Area of Countries"></dx:ChartTitle>
             <dx:ChartTitle Alignment="Far" Dock="Bottom" DXFont="Tahoma, 8pt" Text="From www.nationmaster.com" TextColor="Gray"></dx:ChartTitle>
@@ -24,9 +24,6 @@
         </DiagramSerializable>
         <BorderOptions Visibility="False" />
     </dx:WebChartControl>
-    <asp:AccessDataSource ID="AccessDataSource1" runat="server" DataFile="~/App_Data/countriesDB.mdb"
-        SelectCommand="SELECT [Country], [OfficialName], [Area] FROM [Countries]">
-    </asp:AccessDataSource>
 </asp:Content>
 <asp:Content ID="ControlOptions" ContentPlaceHolderID="ControlOptionsHolder" runat="server">
     <dx:ASPxFormLayout runat="server" ID="OptionsFormLayout" ClientInstanceName="optionsLayout">

@@ -1,7 +1,7 @@
 ﻿<%@ Page Language="vb" MasterPageFile="~/Site.master" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.TagBinding" Codebehind="TagBinding.aspx.vb" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentHolder" runat="Server">
     <dx:WebChartControl ID="WebChartControl1" runat="server" Height="400px" Width="704px" RenderFormat="Svg"
-        SaveStateOnCallbacks="False" DataSourceID="AccessDataSource1"
+        SaveStateOnCallbacks="False"
         OnCustomDrawSeriesPoint="WebChartControl1_CustomDrawSeriesPoint" ClientInstanceName="chart" OnCustomCallback="WebChartControl1_CustomCallback" CrosshairEnabled="True">
         <SeriesSerializable>
             <dx:Series Name="Area of Countries" ArgumentDataMember="Country" ValueDataMembersSerializable="Area" SeriesPointsSorting="Descending" SeriesPointsSortingKey="Value_1" FilterString="[Area] > 5000.0f">
@@ -24,9 +24,6 @@
             </dx:XYDiagram>
         </DiagramSerializable>
     </dx:WebChartControl>
-    <asp:AccessDataSource ID="AccessDataSource1" runat="server" DataFile="~/App_Data/countriesDB.mdb"
-        SelectCommand="SELECT [Country], [OfficialName], [Area] FROM [Countries]">
-    </asp:AccessDataSource>
 </asp:Content>
 <asp:Content ID="ControlOptions" ContentPlaceHolderID="ControlOptionsHolder" runat="server">
     <dx:ASPxFormLayout runat="server" ID="OptionsFormLayout">

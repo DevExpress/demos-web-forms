@@ -2,7 +2,7 @@
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentHolder" runat="Server">
     <dx:WebChartControl ID="WebChartControl1" runat="server" Height="480px"
         Width="700px" ClientInstanceName="chart" SeriesDataMember="LastName"
-        DataSourceID="AccessDataSource1"
+        DataSourceID="SqlDataSource1"
         OnCustomDrawSeries="WebChartControl1_CustomDrawSeries" CrosshairEnabled="False"
         ToolTipEnabled="False" RenderFormat="Png">
         <SeriesTemplate ArgumentDataMember="OrderDate" ArgumentScaleType="DateTime">
@@ -31,7 +31,7 @@
             </dx:XYDiagram>
         </DiagramSerializable>
     </dx:WebChartControl>
-    <asp:AccessDataSource ID="AccessDataSource1" runat="server" DataFile="~/App_Data/nwind.mdb"
+    <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:NorthwindConnectionString %>"
         SelectCommand="SELECT Orders.OrderDate, Orders.Freight, Employees.LastName, Employees.Photo FROM (Orders INNER JOIN Employees ON Orders.EmployeeID = Employees.EmployeeID)">
-    </asp:AccessDataSource>
+    </asp:SqlDataSource>
 </asp:Content>

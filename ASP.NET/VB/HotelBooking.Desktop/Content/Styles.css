@@ -1137,25 +1137,8 @@ body .editor {
     padding: 0;
 }
 
-.report-popup .dxsplControl_Metropolis {
-    background: transparent;
-}
-
-.dxXtraReports_PageBorder_t_Metropolis,
-.dxXtraReports_PageBorder_l_Metropolis,
-.dxXtraReports_PageBorder_b_Metropolis,
-.dxXtraReports_PageBorder_r_Metropolis {
-    background: transparent!important;
-}
-
-.report-popup .report-pane,
-.report-popup .report-pane .dxsplLCC {
-    background: White!important;
-}
-
 .invoice-viewer {
     margin: 0 auto;
-    width: 923px;
     margin-top: 20px;
 }
 

@@ -29,7 +29,7 @@ namespace DevExpress.Web.Demos.Bootstrap {
         }
         protected void Page_Load(object sender, EventArgs e) {
             body.Attributes["class"] = string.Format("theme-{0}", DemoUtils.CurrentTheme.ToLower().Replace("/", "-"));
-            themeLink.Attributes["href"] = string.Format("../Content/{0}bootstrap.min.css", DemoUtils.CurrentTheme.Equals(DemoUtils.DefaultTheme, StringComparison.InvariantCultureIgnoreCase) ? "" : (DemoUtils.CurrentTheme + "/"));
+            themeLink.Attributes["href"] = string.Format("../Content/{0}bootstrap.min.css", DemoUtils.CurrentTheme.ToLowerInvariant().Contains(DemoUtils.DefaultTheme) ? "" : (DemoUtils.CurrentTheme + "/"));
         }
         public string DemoUrl {
             get { return Request.QueryString["demoUrl"]; }

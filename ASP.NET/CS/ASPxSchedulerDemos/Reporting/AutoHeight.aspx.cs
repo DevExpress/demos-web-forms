@@ -15,15 +15,14 @@ namespace DevExpress.Web.Demos {
                 ColumnCountMode = RecalculateColumnCountMode.RootGroup
             });
         }
-        protected void Page_Load(object sender, EventArgs e) {
+        protected void Page_LoadComplete(object sender, EventArgs e) {
             InitializeControlValues();
 
             XtraSchedulerReport report = CreateReport();
             report.SchedulerAdapter = ReportsDataSource1.SchedulerStorageAdapter;
             report.SchedulerAdapter.TimeInterval = new TimeInterval(new DateTime(2016, 10, 10), TimeSpan.FromDays(14));
-            DocumentViewer.Report = report;
             ApplyOptions(report);
-
+            SchedulerReportPreview.OpenReport(DocumentViewer, report);
         }
         void InitializeControlValues() {
             if(!IsPostBack) {

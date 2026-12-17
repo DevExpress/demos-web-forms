@@ -18,7 +18,7 @@ Namespace DevExpress.Web.Demos
 
             ASPxSpreadsheet.ASPxSpreadsheet.RegisterGlobalCustomFunction(New DiscountFunction())
 
-            System.Net.ServicePointManager.SecurityProtocol = System.Net.ServicePointManager.SecurityProtocol Or System.Net.SecurityProtocolType.Tls12
+            System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.SystemDefault
         End Sub
 
         Private Sub CallbackError(ByVal sender As Object, ByVal e As EventArgs)

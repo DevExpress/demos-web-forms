@@ -1,6 +1,6 @@
 ﻿<%@ Page Language="vb" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.Bootstrap.Scheduler_DataBinding" MasterPageFile="~/Shared/DemoLayout.master" Codebehind="DataBinding.aspx.vb" %>
-<%@ Register assembly="DevExpress.Web.ASPxScheduler.v26.1" namespace="DevExpress.Web.ASPxScheduler" tagprefix="dxwschs" %>
-<%@ Register assembly="DevExpress.Web.Bootstrap.v26.1" namespace="DevExpress.Web.Bootstrap" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.ASPxScheduler.v26.2" namespace="DevExpress.Web.ASPxScheduler" tagprefix="dxwschs" %>
+<%@ Register assembly="DevExpress.Web.Bootstrap.v26.2" namespace="DevExpress.Web.Bootstrap" tagprefix="dx" %>
 <asp:Content ID="ContentHolder" ContentPlaceHolderID="Content" runat="server">
     <demo:BootstrapDemoItem runat="server" ID="AppointmentsDataBinding">
         <dx:BootstrapScheduler ID="SchedulerAppointmentsDataBinding" runat="server" ActiveViewType="Day"

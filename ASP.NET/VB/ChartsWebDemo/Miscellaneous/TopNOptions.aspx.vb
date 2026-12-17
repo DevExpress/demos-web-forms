@@ -40,6 +40,8 @@ Namespace DevExpress.Web.Demos
                 editValue.ClientVisible = False
                 editPercent.ClientVisible = False
             End If
+            WebChartControl1.DataSource = XMLUtils.LoadDataTableFromXml("Countries.xml", "Countries").DefaultView
+            WebChartControl1.DataBind()
         End Sub
 
         Protected Sub WebChartControl1_CustomCallback(ByVal sender As Object, ByVal e As CustomCallbackEventArgs)

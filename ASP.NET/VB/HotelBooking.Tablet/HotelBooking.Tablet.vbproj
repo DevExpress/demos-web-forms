@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Project ToolsVersion="17.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+﻿<?xml version="1.0" encoding="utf-8"?><Project ToolsVersion="18.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -53,43 +53,43 @@
     <Reference Include="System.Configuration"><Private>False</Private></Reference>
     <Reference Include="System.Web.Services"><Private>False</Private></Reference>
     <Reference Include="System.EnterpriseServices"><Private>False</Private></Reference>
-    <Reference Include="DevExpress.Data.v26.1">
+    <Reference Include="DevExpress.Data.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Data.Desktop.v26.1">
+    <Reference Include="DevExpress.Data.Desktop.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Web.v26.1">
+    <Reference Include="DevExpress.Web.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Web.ASPxThemes.v26.1">
+    <Reference Include="DevExpress.Web.ASPxThemes.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraReports.v26.1">
+    <Reference Include="DevExpress.XtraReports.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraReports.v26.1.Web">
+    <Reference Include="DevExpress.XtraReports.v26.2.Web">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraReports.v26.1.Web.WebForms">
+    <Reference Include="DevExpress.XtraReports.v26.2.Web.WebForms">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.PivotGrid.v26.1.Core">
+    <Reference Include="DevExpress.PivotGrid.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
@@ -545,6 +545,7 @@
     <PackageReference Include="Azure.Identity" />
     <PackageReference Include="System.Security.AccessControl" />
     <PackageReference Include="System.Text.Json" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="App_GlobalResources\InvoiceReport.resx">
@@ -572,8 +573,6 @@
           <IISUrl>http://localhost:61002/</IISUrl>
           <NTLMAuthentication>False</NTLMAuthentication>
           <UseCustomServer>False</UseCustomServer>
-          <CustomServerUrl>
-          </CustomServerUrl>
           <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
         </WebProjectProperties>
       </FlavorProperties>

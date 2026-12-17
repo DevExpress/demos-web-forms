@@ -1,7 +1,9 @@
 Imports System
 Imports System.Text.RegularExpressions
 Imports System.Web
+Imports DevExpress.Security.Resources
 Imports DevExpress.Web
+Imports DevExpress.Web.ASPxRichEdit
 Imports DevExpress.Web.Demos
 Imports DevExpress.Web.Demos.Bootstrap
 
@@ -19,6 +21,14 @@ Namespace DevExpress.Web.Demos.Bootstrap
             Utils.EnsureRequestValidationMode()
             Utils.PrepareSecurityProtocol()
             AddHandler DevExpress.Web.ASPxWebControl.CallbackError, AddressOf CallbackError
+            AddHandler AccessSettings.UriValidated, AddressOf AccessSettings_UriValidated
+        End Sub
+
+        Private Sub AccessSettings_UriValidated(ByVal sender As Object, ByVal e As AccessSettings.UriValidatedEventArgs)
+            If TypeOf e.ValidationContext Is ASPxRichEditUriValidationContext AndAlso e.Uri IsNot Nothing Then
+                Dim contentRoot = New Uri(HttpContext.Current.Request.Url, VirtualPathUtility.ToAbsolute("~/Content/"))
+                e.Valid = e.Valid Or contentRoot.IsBaseOf(e.Uri)
+            End If
         End Sub
 
         Private Sub CallbackError(ByVal sender As Object, ByVal e As EventArgs)

@@ -274,15 +274,6 @@ namespace DevExpress.Web.Demos {
         protected global::DevExpress.Web.ASPxDataView RoomFeaturesDataView;
 
         /// <summary>
-        /// RoomFeatureIcon control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::DevExpress.Web.ASPxImage RoomFeatureIcon;
-
-        /// <summary>
         /// PriceRepeater control.
         /// </summary>
         /// <remarks>
@@ -352,6 +343,6 @@ namespace DevExpress.Web.Demos {
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::DevExpress.XtraReports.Web.ASPxDocumentViewer InvoiceDocumentViewer;
+        protected global::DevExpress.XtraReports.Web.ASPxWebDocumentViewer InvoiceDocumentViewer;
     }
 }

@@ -4,6 +4,7 @@ using System.Drawing;
 
 namespace DevExpress.Web.Demos {
     public partial class UserControls_Booking : System.Web.UI.UserControl, IPageUserControl {
+        bool invoiceReportOpened;
         public SearchState SearchState { get; set; }
 
         public void LoadState(SearchState state) {
@@ -15,6 +16,10 @@ namespace DevExpress.Web.Demos {
             BindPriceRepeater(state);
 
             InvoicePanel.Visible = state.Page != null && state.Page.ToString() == "PrintInvoice";
+            if(InvoicePanel.Visible && !invoiceReportOpened) {
+                InvoiceDocumentViewer.OpenReport(DataProvider.CreateReport(state));
+                invoiceReportOpened = true;
+            }
 
             if(!string.IsNullOrEmpty(AccountCaptchaEditor.Text)) {
                 AccountCaptchaEditor.IsValid = AccountCaptcha.Code == AccountCaptchaEditor.Text;
@@ -42,14 +47,6 @@ namespace DevExpress.Web.Demos {
             }
             PriceRepeater.DataSource = prices;
             PriceRepeater.DataBind();
-        }
-        protected void PrintInvoicePopup_WindowCallback(object source, DevExpress.Web.PopupWindowCallbackArgs e) {
-            var report = DataProvider.CreateReport(SearchState);
-            InvoiceDocumentViewer.Report = report;
-        }
-        protected void InvoiceDocumentViewer_Load(object sender, EventArgs e) {
-            if(SearchState.Page == "PrintInvoice")
-                InvoiceDocumentViewer.Report = DataProvider.CreateReport(SearchState);
         }
         protected void AccountCaptcha_Load(object sender, EventArgs e) {
             AccountCaptcha.ChallengeImage.BackgroundColor = Color.FromArgb(178, 178, 178);

@@ -77,7 +77,7 @@ Namespace DevExpress.Web.Demos
             End Try
         End Sub
         Private Sub appointmentDataSource_OnInserted(ByVal sender As Object, ByVal e As XpoDataSourceInsertedEventArgs)
-            Me.lastInsertedId = CType(e.Value, XPObject).Oid
+            Me.lastInsertedId = DirectCast(e.Value, XPObject).Oid
         End Sub
         Protected Sub ASPxScheduler1_AppointmentRowInserted(ByVal sender As Object, ByVal e As ASPxSchedulerDataInsertedEventArgs)
             e.KeyFieldValue = Me.lastInsertedId

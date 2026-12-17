@@ -12,7 +12,7 @@ Namespace DataAccess
                 From s In DataTable
                 Where s.SaleDate >= minDate AndAlso s.SaleDate <= maxDate AndAlso s.ProductId = productId
                 Group s By GroupKey = New With {Key .PointName = s.Region.Name} Into saleGroup = Group
-                Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Sum(Function(x) x.TotalCost)}).ToList())
+                Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Sum(Function(x) x.TotalCost)}).ToList(), useCache:= True, keySuffix:= String.Format("{0}.{1}.{2}", productId, minDate, maxDate))
         End Function
 
         Public Function GetSalesGroupedByChannel(ByVal productId As Integer, ByVal minDate As Date, ByVal maxDate As Date) As IEnumerable(Of ChartData)
@@ -27,8 +27,8 @@ Namespace DataAccess
                 Return (
                     From s In query
                     Group s By GroupKey = New With {Key .PointName = s.Channel.Name} Into saleGroup = Group
-                    Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Sum(Function(x) x.TotalCost)})
-            End Function)
+                    Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Sum(Function(x) x.TotalCost)}).ToList()
+            End Function, True, String.Format("{0}.{1}.{2}", productId, minDate, maxDate))
         End Function
         Public Function GetSalesGroupedByChannel(ByVal minDate As Date, ByVal maxDate As Date) As IEnumerable(Of ChartData)
             Return GetSalesGroupedByChannel(-1, minDate, maxDate)
@@ -46,8 +46,8 @@ Namespace DataAccess
                 Return (
                     From s In query
                     Group s By GroupKey = New With {Key .PointName = s.Sector.Name} Into saleGroup = Group
-                    Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Sum(Function(x) x.TotalCost)})
-            End Function)
+                    Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Sum(Function(x) x.TotalCost)}).ToList()
+            End Function, True, String.Format("{0}.{1}.{2}", productId, minDate, maxDate))
         End Function
         Public Function GetSalesGroupedBySector(ByVal minDate As Date, ByVal maxDate As Date) As IEnumerable(Of ChartData)
             Return GetSalesGroupedBySector(-1, minDate, maxDate)
@@ -58,7 +58,7 @@ Namespace DataAccess
                 From s In DataTable
                 Where s.SaleDate >= minDate AndAlso s.SaleDate <= maxDate
                 Group s By GroupKey = New With {Key .PointName = s.Product.Name} Into saleGroup = Group
-                Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Sum(Function(x) x.TotalCost)}).ToList())
+                Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Sum(Function(x) x.TotalCost)}).ToList(), useCache:= True, keySuffix:= String.Format("{0}.{1}", minDate, maxDate))
         End Function
 
         Public Function GetCustomerPurchasesGroupedByProduct(ByVal customerId As Integer, ByVal minDate As Date, ByVal maxDate As Date) As IEnumerable(Of ChartData)
@@ -66,7 +66,7 @@ Namespace DataAccess
                 From s In DataTable
                 Where s.SaleDate >= minDate AndAlso s.SaleDate <= maxDate AndAlso s.CustomerId = customerId
                 Group s By GroupKey = New With {Key .PointName = s.Product.Name} Into saleGroup = Group
-                Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Sum(Function(x) x.TotalCost)}).ToList())
+                Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Sum(Function(x) x.TotalCost)}).ToList(), useCache:= True, keySuffix:= String.Format("{0}.{1}.{2}", customerId, minDate, maxDate))
         End Function
 
         #Region "Revenue"
@@ -75,7 +75,7 @@ Namespace DataAccess
                 From s In DataTable
                 Where s.SaleDate >= minDate AndAlso s.SaleDate <= maxDate
                 Group s By GroupKey = New With {Key .PointName = s.Product.Name} Into saleGroup = Group
-                Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Count()}).ToList())
+                Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Count()}).ToList(), useCache:= True, keySuffix:= String.Format("{0}.{1}", minDate, maxDate))
         End Function
 
         Public Function GetSaleCountGroupedBySector(ByVal minDate As Date, ByVal maxDate As Date) As IEnumerable(Of ChartData)
@@ -83,7 +83,7 @@ Namespace DataAccess
                 From s In DataTable
                 Where s.SaleDate >= minDate AndAlso s.SaleDate <= maxDate
                 Group s By GroupKey = New With {Key .PointName = s.Sector.Name} Into saleGroup = Group
-                Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Count()}).ToList())
+                Select New ChartData With {.PointName = GroupKey.PointName, .Value = saleGroup.Count()}).ToList(), useCache:= True, keySuffix:= String.Format("{0}.{1}", minDate, maxDate))
         End Function
         Public Function GetSaleCount(ByVal minDate As Date, ByVal maxDate As Date) As Integer
             Return TryGetResult(Of Integer)(Function() DataTable.Count(Function(s) s.SaleDate >= minDate AndAlso s.SaleDate <= maxDate), useCache:= True, keySuffix:= String.Format("{0}.{1}", minDate, maxDate))
@@ -99,8 +99,8 @@ Namespace DataAccess
                     From s In DataTable
                     Where s.SaleDate >= startDate AndAlso s.SaleDate <= endDate
                     Group s By GroupKey = New With {Key .SeriesName = s.Channel.Name, Key .Year = s.SaleDate.Year, Key .Month = s.SaleDate.Month, Key .Day = s.SaleDate.Day, Key .Hour = s.SaleDate.Hour} Into saleGroup = Group
-                    Select New With {Key .TotalCost = saleGroup.Sum(Function(x) x.TotalCost), Key .SeriesName = GroupKey.SeriesName, Key .Year = GroupKey.Year, Key .Month = GroupKey.Month, Key .Day = GroupKey.Day, Key .Hour = GroupKey.Hour}).ToList().Select(Function(s) New RangeChartData() With {.Argument = New Date(s.Year, s.Month, s.Day, s.Hour, 0, 0, 0), .SeriesName = s.SeriesName, .Value = s.TotalCost})
-            End Function)
+                    Select New With {Key .TotalCost = saleGroup.Sum(Function(x) x.TotalCost), Key .SeriesName = GroupKey.SeriesName, Key .Year = GroupKey.Year, Key .Month = GroupKey.Month, Key .Day = GroupKey.Day, Key .Hour = GroupKey.Hour}).ToList().Select(Function(s) New RangeChartData() With {.Argument = New Date(s.Year, s.Month, s.Day, s.Hour, 0, 0, 0), .SeriesName = s.SeriesName, .Value = s.TotalCost}).ToList()
+            End Function, True, day.Date)
         End Function
         #End Region
 

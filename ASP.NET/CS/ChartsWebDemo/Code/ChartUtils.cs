@@ -7,14 +7,25 @@ using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Web;
+using DevExpress.Security;
 using DevExpress.Web;
 using DevExpress.XtraCharts;
 
 namespace DevExpress.Web.Demos {
+    static class AppDataHelper {
+        public static string GetFilePath(string fileName) {
+            string root = HttpContext.Current.Server.MapPath("~/App_Data");
+            string path = Path.GetFullPath(Path.Combine(root, fileName));
+            if(!SafePath.IsRooted(root, path, SafePath.PathContainmentOptions.ExcludeRoot))
+                throw new UnauthorizedAccessException("Access to the specified path is denied.");
+            return path;
+        }
+    }
+
     public static class XMLUtils {
         public static DataTable LoadDataTableFromXml(string fileName, string tableName) {
             DataSet xmlDataSet = new DataSet();
-            using(Stream xmlStream = File.OpenRead(HttpContext.Current.Server.MapPath("~/App_Data/" + fileName))) {
+            using(Stream xmlStream = File.OpenRead(AppDataHelper.GetFilePath(fileName))) {
                 xmlDataSet.ReadXml(xmlStream);
                 xmlStream.Close();
             }
@@ -27,7 +38,7 @@ namespace DevExpress.Web.Demos {
             string longFileName = string.Empty;
             StreamReader reader;
             var dataSource = new List<FinancialPoint>();
-            using(Stream stream = File.OpenRead(HttpContext.Current.Server.MapPath("~/App_Data/" + fileName))) {
+            using(Stream stream = File.OpenRead(AppDataHelper.GetFilePath(fileName))) {
                 try {
                     reader = new StreamReader(stream);
                     while(!reader.EndOfStream) {

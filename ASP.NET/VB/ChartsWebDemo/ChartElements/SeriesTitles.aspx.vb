@@ -21,13 +21,13 @@ Namespace DevExpress.Web.Demos
             Dim viewType As ViewType
             Select Case cbViewType.SelectedItem.Text
                 Case "Pie 3D"
-                    viewType = ViewType.Pie3D
+                    viewType = DevExpress.XtraCharts.ViewType.Pie3D
                 Case "Doughnut"
-                    viewType = ViewType.Doughnut
+                    viewType = DevExpress.XtraCharts.ViewType.Doughnut
                 Case "Doughnut 3D"
-                    viewType = ViewType.Doughnut3D
+                    viewType = DevExpress.XtraCharts.ViewType.Doughnut3D
                 Case Else
-                    viewType = ViewType.Pie
+                    viewType = DevExpress.XtraCharts.ViewType.Pie
             End Select
             WebChartControl1.SeriesTemplate.ChangeView(viewType)
             Dim diagram As Diagram3D = TryCast(WebChartControl1.Diagram, Diagram3D)

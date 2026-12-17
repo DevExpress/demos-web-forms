@@ -39,7 +39,7 @@ Namespace DevExpress.Web.Demos
             End If
             rpt.LoadLayout(pathToLayout)
             rpt.SchedulerAdapter = ControlAdapter.SchedulerAdapter
-            DocumentViewer.Report = rpt
+            SchedulerReportPreview.OpenReport(DocumentViewer, rpt)
         End Sub
     End Class
 End Namespace

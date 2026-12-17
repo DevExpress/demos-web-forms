@@ -13,13 +13,13 @@ namespace DevExpress.Web.Demos {
                 ColumnCountMode = RecalculateColumnCountMode.RootGroup
             });
         }
-        protected void Page_Load(object sender, EventArgs e) {
+        protected void Page_LoadComplete(object sender, EventArgs e) {
             GroupTypeReport report = new GroupTypeReport();
             report.SchedulerAdapter = ReportsDataSource1.SchedulerStorageAdapter;
             report.SchedulerAdapter.TimeInterval = new TimeInterval(SchedulerDemoUtils.BaseDate, SchedulerDemoUtils.BaseDate.AddMonths(2));
 
-            DocumentViewer.Report = report;
             ApplyOptions(report);
+            SchedulerReportPreview.OpenReport(DocumentViewer, report);
         }
 
         void ApplyOptions(GroupTypeReport report) {

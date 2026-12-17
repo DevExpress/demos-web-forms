@@ -19,14 +19,14 @@ namespace DevExpress.Web.Demos {
                 ColumnCountMode = RecalculateColumnCountMode.RootGroup
             });
         }
-        protected void Page_Load(object sender, EventArgs e) {
+        protected void Page_LoadComplete(object sender, EventArgs e) {
             DateFormattingReport report = new DateFormattingReport();
             report.SchedulerAdapter = ReportsDataSource1.SchedulerStorageAdapter;
             report.SchedulerAdapter.TimeInterval = new TimeInterval(SchedulerDemoUtils.BaseDate, SchedulerDemoUtils.BaseDate.AddMonths(1));
-            DocumentViewer.Report = report;
 
             InitializeControlValues();
             UpdateFormatServices((SchedulerStorageBasePrintAdapter)report.SchedulerAdapter);
+            SchedulerReportPreview.OpenReport(DocumentViewer, report);
         }
         void InitializeControlValues() {
             if(!IsPostBack) {

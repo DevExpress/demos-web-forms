@@ -20,6 +20,10 @@ Namespace DevExpress.Web.Demos
             BindPriceRepeater()
         End Sub
 
+        Protected Sub ReportPopupControl_WindowCallback(ByVal sender As Object, ByVal e As PopupWindowCallbackArgs)
+            InvoiceDocumentViewer.OpenReport(DataProvider.CreateReport(State))
+        End Sub
+
         Private Sub BindPriceRepeater()
             Dim prices As New List(Of Object)()
             If State.NightsCount < 4 Then
@@ -35,9 +39,6 @@ Namespace DevExpress.Web.Demos
             End If
             PriceRepeater.DataSource = prices
             PriceRepeater.DataBind()
-        End Sub
-        Protected Sub InvoiceDocumentViewer_Load(ByVal sender As Object, ByVal e As EventArgs)
-            InvoiceDocumentViewer.Report = DataProvider.CreateReport(State)
         End Sub
         Protected Sub CheckCaptchaButton_Click(ByVal sender As Object, ByVal e As EventArgs)
             AccountCaptchaEditor.IsValid = AccountCaptcha.Code = AccountCaptchaEditor.Text

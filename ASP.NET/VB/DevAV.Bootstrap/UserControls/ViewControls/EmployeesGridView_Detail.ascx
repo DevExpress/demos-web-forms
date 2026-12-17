@@ -1,6 +1,6 @@
 ﻿<%@ Control Language="vb" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.Bootstrap.UserControls_ViewControls_EmployeesGridView_Detail" Codebehind="EmployeesGridView_Detail.ascx.vb" %>
-<%@ Register assembly="DevExpress.Web.Bootstrap.v26.1" namespace="DevExpress.Web.Bootstrap" tagprefix="dx" %>
-<%@ Register assembly="DevExpress.Web.v26.1" namespace="DevExpress.Web" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.Bootstrap.v26.2" namespace="DevExpress.Web.Bootstrap" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.v26.2" namespace="DevExpress.Web" tagprefix="dx" %>
 <div class="employees-details row">
     <div class="employees-details-info col-lg-4 col-md-5 mb-2">
         <div class="employees-details-info-title">

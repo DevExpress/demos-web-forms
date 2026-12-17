@@ -55,14 +55,8 @@
             toDate.SetDate(intervals[count - 1].GetEnd());
         }
         function btnShowPreview_Click(s, e) {
-            if(window.ClientDocumentViewer) {
-                scheduler.ShowLoadingPanel();
-                window.ClientDocumentViewer.Refresh();
-            }
-            else {
-                ASPxPopupControl1.Show();
-                ASPxCallbackPanel1.PerformCallback();
-            }
+            ASPxPopupControl1.Show();
+            ASPxCallbackPanel1.PerformCallback();
         }
         function ValidateDates() {
             var startDate = fromDate.GetDate();
@@ -86,6 +80,7 @@
             <dx:PopupControlContentControl runat="server" ID="PCC">
                 <dx:ASPxCallbackPanel ID="ASPxCallbackPanel1" runat="server" OnCallback="ASPxCallbackPanel1_Callback"
                     ClientInstanceName="ASPxCallbackPanel1">
+                    <ClientSideEvents BeginCallback="function(s, e) { if(window.ClientDocumentViewer) ClientDocumentViewer.Close(); }" />
                     <PanelCollection>
                         <dx:PanelContent runat="server">
                             <asp:Panel ID="PreviewPanel" runat="server" Visible="false">

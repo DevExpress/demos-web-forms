@@ -22,24 +22,6 @@ Namespace DevExpress.Web.Demos
         Protected ASPxPageControl1 As Global.DevExpress.Web.ASPxPageControl
 
         ''' <summary>
-        ''' ContentControl1 control.
-        ''' </summary>
-        ''' <remarks>
-        ''' Auto-generated field.
-        ''' To modify move field declaration from designer file to code-behind file.
-        ''' </remarks>
-        Protected ContentControl1 As Global.DevExpress.Web.ContentControl
-
-        ''' <summary>
-        ''' ComponentsView1 control.
-        ''' </summary>
-        ''' <remarks>
-        ''' Auto-generated field.
-        ''' To modify move field declaration from designer file to code-behind file.
-        ''' </remarks>
-        Protected ComponentsView1 As Global.System.Web.UI.UserControl
-
-        ''' <summary>
         ''' ContentControl2 control.
         ''' </summary>
         ''' <remarks>

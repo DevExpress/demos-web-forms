@@ -852,21 +852,6 @@ h5 + span{
 {
 	padding: 0;
 }
-.reportContainer .dxsplCC .dxsplP .dxsplLCC
-{
-    border: none;
-	background: #FFFFFF;
-}
-
-.reportContainer .dxmLiteReportToolbarPane
-{
-	border: none;
-}
-.reportContainer .dxsplP > tbody > tr > td
-{
-	border: none;
-}
-
 .reportContainer,
 .spreadsheetContainer
 {

@@ -1,7 +1,7 @@
 ﻿<%@ Page Language="vb" MasterPageFile="~/Site.master" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.SeriesBinding" Codebehind="SeriesBinding.aspx.vb" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentHolder" runat="Server">
     <dx:WebChartControl ID="WebChartControl1" runat="server" Height="400px" Width="700px" RenderFormat="Svg"
-        DataSourceID="AccessDataSource1" OnBoundDataChanged="WebChartControl1_BoundDataChanged" ClientInstanceName="chart"
+        DataSourceID="SqlDataSource1" OnBoundDataChanged="WebChartControl1_BoundDataChanged" ClientInstanceName="chart"
         OnCustomCallback="WebChartControl1_CustomCallback" AlternateText="The Northwind Traders chart showing Products series.">
         <SeriesSerializable>
             <dx:Series Name="Products" ArgumentDataMember="ProductName" ValueDataMembersSerializable="UnitPrice" SeriesPointsSorting="Ascending" SeriesPointsSortingKey="Value_1">
@@ -25,9 +25,9 @@
             </dx:XYDiagram>
         </DiagramSerializable>
     </dx:WebChartControl>
-    <asp:AccessDataSource ID="AccessDataSource1" runat="server" DataFile="~/App_Data/nwind.mdb"
+    <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:NorthwindConnectionString %>"
         SelectCommand="SELECT * FROM [Products]">
-    </asp:AccessDataSource>
+    </asp:SqlDataSource>
 </asp:Content>
 <asp:Content ID="ControlOptions" ContentPlaceHolderID="ControlOptionsHolder" runat="server">
     <dx:ASPxFormLayout runat="server" ID="OptionsFormLayout">

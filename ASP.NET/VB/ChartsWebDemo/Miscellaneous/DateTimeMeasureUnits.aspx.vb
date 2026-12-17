@@ -33,17 +33,17 @@ Partial Public Class DateTimeMeasureUnits
     End Property
     Private ReadOnly Property IsAutoScale() As Boolean
         Get
-            Return scaleMode.Equals(ScaleMode.Automatic)
+            Return scaleMode.Equals(DevExpress.XtraCharts.ScaleMode.Automatic)
         End Get
     End Property
     Private ReadOnly Property IsManualScale() As Boolean
         Get
-            Return scaleMode.Equals(ScaleMode.Manual)
+            Return scaleMode.Equals(DevExpress.XtraCharts.ScaleMode.Manual)
         End Get
     End Property
     Private ReadOnly Property IsContinuousScale() As Boolean
         Get
-            Return scaleMode.Equals(ScaleMode.Continuous)
+            Return scaleMode.Equals(DevExpress.XtraCharts.ScaleMode.Continuous)
         End Get
     End Property
     Private ReadOnly Property AllowGridAlignment() As Boolean
@@ -84,7 +84,7 @@ Partial Public Class DateTimeMeasureUnits
         PerformSelectAggregateFuntion()
     End Sub
     Private Sub UpdateMeasureUnitSelectedIndex(ByVal measureUnit As DateTimeMeasureUnit)
-        cbMeasureUnits.SelectedIndex = CInt((measureUnit)) - CInt((minMeasureUnit))
+        cbMeasureUnits.SelectedIndex = CInt(measureUnit) - CInt(minMeasureUnit)
     End Sub
     Private Sub FillDefaultGridAlignmentCombo(ByVal gridAlignment As DateTimeGridAlignment)
         cbGridAlignment.Items.Add(GetGridAlignmentItem(gridAlignment))
@@ -120,7 +120,7 @@ Partial Public Class DateTimeMeasureUnits
     End Sub
     Private Function GetScaleMode() As ScaleMode
         Dim scaleMode As Object = GetSelectedComboBoxValue(Of ScaleMode)(cbScaleMode)
-        Return If(scaleMode IsNot Nothing, DirectCast(scaleMode, ScaleMode), ScaleMode.Automatic)
+        Return If(scaleMode IsNot Nothing, DirectCast(scaleMode, ScaleMode), DevExpress.XtraCharts.ScaleMode.Automatic)
     End Function
     Private Sub UpdateScaleOptions()
         Options.ScaleMode = scaleMode
@@ -136,7 +136,7 @@ Partial Public Class DateTimeMeasureUnits
         chbAutoGrid.ClientEnabled = Not IsAutoScale
     End Sub
     Private Function GetDataTable() As DataTable
-        Using dataSource As New AccessDataSource(AccessDataSource1.DataFile, selectQuery)
+        Using dataSource As New SqlDataSource(SqlDataSource1.ConnectionString, selectQuery)
                 dataSource.DataSourceMode = SqlDataSourceMode.DataSet
                 Return DirectCast(dataSource.Select(DataSourceSelectArguments.Empty), DataView).ToTable()
         End Using

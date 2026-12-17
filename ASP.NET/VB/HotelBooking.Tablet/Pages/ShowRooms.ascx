@@ -1,5 +1,5 @@
 ﻿<%@ Control Language="vb" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.UserControls_ShowRooms" Codebehind="ShowRooms.ascx.vb" %>
-<%@ Register Assembly="DevExpress.Web.v26.1" Namespace="DevExpress.Web" TagPrefix="dx" %>
+<%@ Register Assembly="DevExpress.Web.v26.2" Namespace="DevExpress.Web" TagPrefix="dx" %>
 <%@ Register Src="~/UserControls/StartFilter.ascx" TagPrefix="uc1" TagName="StartFilter" %>
 <div class="wrapper-relative" id="content">
     <div class="details-header">

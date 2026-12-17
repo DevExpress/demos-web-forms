@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Project ToolsVersion="17.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+﻿<?xml version="1.0" encoding="utf-8"?><Project ToolsVersion="18.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -61,95 +61,95 @@
     <Reference Include="System.Configuration"><Private>False</Private></Reference>
     <Reference Include="System.Web.Services"><Private>False</Private></Reference>
     <Reference Include="System.EnterpriseServices"><Private>False</Private></Reference>
-    <Reference Include="DevExpress.Charts.v26.1.Core">
+    <Reference Include="DevExpress.Charts.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Data.v26.1">
+    <Reference Include="DevExpress.Data.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.DataAccess.v26.1">
+    <Reference Include="DevExpress.DataAccess.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.DataVisualization.v26.1.Core">
+    <Reference Include="DevExpress.DataVisualization.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Office.v26.1.Core">
+    <Reference Include="DevExpress.Office.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Pdf.v26.1.Core">
+    <Reference Include="DevExpress.Pdf.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.RichEdit.v26.1.Core">
+    <Reference Include="DevExpress.RichEdit.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Sparkline.v26.1.Core">
+    <Reference Include="DevExpress.Sparkline.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Spreadsheet.v26.1.Core">
+    <Reference Include="DevExpress.Spreadsheet.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.TreeMap.v26.1.Core">
+    <Reference Include="DevExpress.TreeMap.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Web.v26.1">
+    <Reference Include="DevExpress.Web.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Web.ASPxRichEdit.v26.1">
+    <Reference Include="DevExpress.Web.ASPxRichEdit.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Web.ASPxScheduler.v26.1">
+    <Reference Include="DevExpress.Web.ASPxScheduler.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Web.ASPxHtmlEditor.v26.1">
+    <Reference Include="DevExpress.Web.ASPxHtmlEditor.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Web.ASPxSpreadsheet.v26.1">
+    <Reference Include="DevExpress.Web.ASPxSpreadsheet.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Web.ASPxThemes.v26.1">
+    <Reference Include="DevExpress.Web.ASPxThemes.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraCharts.v26.1">
+    <Reference Include="DevExpress.XtraCharts.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraCharts.v26.1.Web">
+    <Reference Include="DevExpress.XtraCharts.v26.2.Web">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Core">
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Core.Desktop">
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Core.Desktop">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraTreeMap.v26.1">
+    <Reference Include="DevExpress.XtraTreeMap.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
@@ -568,8 +568,6 @@
           <IISUrl>http://localhost:61002/</IISUrl>
           <NTLMAuthentication>False</NTLMAuthentication>
           <UseCustomServer>False</UseCustomServer>
-          <CustomServerUrl>
-          </CustomServerUrl>
           <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
         </WebProjectProperties>
       </FlavorProperties>

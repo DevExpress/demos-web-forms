@@ -1,6 +1,6 @@
 ﻿<%@ Page Title="" Language="vb" MasterPageFile="~/Shared/DemoLayout.master" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.Bootstrap.Layout_FormLayout" Codebehind="FormLayout.aspx.vb" %>
-<%@ Register Assembly="DevExpress.Web.Bootstrap.v26.1" Namespace="DevExpress.Web.Bootstrap" TagPrefix="dx" %>
-<%@ Register Assembly="DevExpress.Web.v26.1" Namespace="DevExpress.Web" TagPrefix="dx" %>
+<%@ Register Assembly="DevExpress.Web.Bootstrap.v26.2" Namespace="DevExpress.Web.Bootstrap" TagPrefix="dx" %>
+<%@ Register Assembly="DevExpress.Web.v26.2" Namespace="DevExpress.Web" TagPrefix="dx" %>
 <asp:Content ID="ContentHolder" ContentPlaceHolderID="Content" runat="server">
     <demo:BootstrapDemoItem runat="server" ID="DefaultFormLayout">
         <dx:BootstrapFormLayout runat="server" ID="FormLayoutDefault">

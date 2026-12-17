@@ -28,8 +28,9 @@ namespace DataAccess {
             TResult result = default(TResult);
             if(useCache) {
                 string key = string.Format("{0}.{1}.{2}", this.GetType().Name, func.Method.Name, keySuffix ?? "");
-                if(Cache[key] != null)
-                    result = (TResult)Cache[key];
+                object cached = Cache[key];
+                if(cached != null)
+                    result = (TResult)cached;
                 else {
                     result = func();
                     DateTime expirationDate = nonExpireCache ? DateTime.MaxValue : DateTimeHelper.GetIntervalEndDate(DateTime.Now, SelectionInterval.Day);

@@ -19,11 +19,7 @@
     </div>
 </asp:Content>
 <asp:Content ContentPlaceHolderID="ContentHolder" runat="server">
-    <div id="infoPanel" runat="server" class="info-panel">
-        Manipulating Grid Lines is limited in the <b>iOS</b>, <b>Material</b> and <b>MaterialCompact</b> themes.
-        A line can be shown or hidden regardless of the GridLines setting.
-        Switch to a different theme to view and manipulate grid line settings in this demo.
-    </div>
+    <div id="infoPanel" runat="server" class="info-panel"/>
     <br />
     <dx:ASPxGridView ID="grid" runat="server" DataSourceID="CustomersDataSource" KeyFieldName="CustomerID" Width="100%">
         <Columns>

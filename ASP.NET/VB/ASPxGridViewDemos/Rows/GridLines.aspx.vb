@@ -11,18 +11,12 @@ Namespace DevExpress.Web.Demos
 
         Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
             GridViewFeaturesHelper.SetupGlobalGridViewBehavior(grid)
-            infoPanel.Visible = Not CanChangeGridLinesVisibility
+            infoPanel.Visible = Not Utils.CanChangeGridViewGridLines()
+            infoPanel.InnerHtml = Utils.GetInfoMessageForGridViewNoGridLinesThemes()
             ddlGridLines.Theme = DemoHelper.Instance.Theme
         End Sub
         Protected Sub ddlGridLines_SelectedIndexChanged(ByVal sender As Object, ByVal e As EventArgs)
             grid.Settings.GridLines = DirectCast(System.Enum.Parse(GetType(GridLines), ddlGridLines.Text, True), GridLines)
         End Sub
-
-        Private Shared PredefinedGridLinesThemes() As String = { "iOS", "Material", "MaterialCompact" }
-        Private ReadOnly Property CanChangeGridLinesVisibility() As Boolean
-            Get
-                Return Not PredefinedGridLinesThemes.Contains(ASPxWebControl.GlobalTheme)
-            End Get
-        End Property
     End Class
 End Namespace

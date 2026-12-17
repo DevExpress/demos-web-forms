@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.Booking" MasterPageFile="~/Site.Master" Codebehind="Booking.aspx.cs" %>
+<%@ Page Language="C#" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.Booking" MasterPageFile="~/Site.Master" Codebehind="Booking.aspx.cs" %>
 <asp:Content ID="HeadContent" ContentPlaceHolderID="HeadContentPlaceHolder" runat="server">
 </asp:Content>
 <asp:Content ID="MainContent" ContentPlaceHolderID="MainContentPlaceHolder" runat="server">
@@ -455,28 +455,19 @@
     <asp:ObjectDataSource ID="CardExpiredYearsDataSource" runat="server" SelectMethod="GetCardExpiredYears" TypeName="DevExpress.Web.Demos.DataProvider"></asp:ObjectDataSource>
     <asp:ObjectDataSource ID="StatesDataSource" runat="server" SelectMethod="GetStates" TypeName="DevExpress.Web.Demos.DataProvider"></asp:ObjectDataSource>
     <dx:ASPxPopupControl runat="server" ID="ReportPopupControl" ClientInstanceName="ReportPopupControl" Width="800px" CssClass="report-popup" Modal="True" 
-        ShowHeader="false" ShowPageScrollbarWhenModal="true" PopupHorizontalAlign="WindowCenter" PopupVerticalAlign="TopSides" LoadContentViaCallback="OnFirstShow">
+        ShowHeader="false" ShowPageScrollbarWhenModal="true" PopupHorizontalAlign="WindowCenter" PopupVerticalAlign="TopSides" OnWindowCallback="ReportPopupControl_WindowCallback">
+        <ClientSideEvents PopUp="function(s, e) { s.PerformCallback(); }" />
         <ModalBackgroundStyle Opacity="80" BackColor="Black"></ModalBackgroundStyle>
         <ContentCollection>
             <dx:PopupControlContentControl>
-                <dx:ASPxButton runat="server" CssClass="report-button" AutoPostBack="false">
-                    <Image Url="~/Content/Images/r-print.png"></Image>
-                    <ClientSideEvents Click="function() { InvoiceDocumentViewer.GetViewer().Print(); }" />
-                </dx:ASPxButton>
-                <dx:ASPxButton runat="server" CssClass="report-button" AutoPostBack="false">
-                    <Image Url="~/Content/Images/r-export.png"></Image>
-                    <ClientSideEvents Click="function() { InvoiceDocumentViewer.GetViewer().SaveToDisk('pdf'); }" />
-                </dx:ASPxButton>
                 <dx:ASPxButton runat="server" CssClass="report-button button-right" AutoPostBack="false">
                     <Image Url="~/Content/Images/r-close.png"></Image>
-                    <ClientSideEvents Click="function() { ReportPopupControl.Hide(); }" />
+                    <ClientSideEvents Click="function() { InvoiceDocumentViewer.Close(); ReportPopupControl.Hide(); }" />
                 </dx:ASPxButton>
-                <dx:ASPxDocumentViewer ID="InvoiceDocumentViewer" ClientInstanceName="InvoiceDocumentViewer" runat="server" OnLoad="InvoiceDocumentViewer_Load" 
-                    CssClass="invoice-viewer" ToolbarMode="None" BackColor="Transparent">
-                    <StylesSplitter>
-                        <Pane CssClass="report-pane"></Pane>
-                    </StylesSplitter>
-                </dx:ASPxDocumentViewer>
+                <dx:ASPxWebDocumentViewer ID="InvoiceDocumentViewer" ClientInstanceName="InvoiceDocumentViewer" runat="server"
+                    CssClass="invoice-viewer" Width="923px" Height="700px" EnableViewState="false">
+                    <ClientSideEvents CustomizeElements="HideDocumentViewerRightPanel" CustomizeMenuActions="CustomizeViewerMenuActions" CustomizeExportOptions="HideExportFormatsExceptPdf"/>
+                </dx:ASPxWebDocumentViewer>
             </dx:PopupControlContentControl>
         </ContentCollection>
     </dx:ASPxPopupControl>

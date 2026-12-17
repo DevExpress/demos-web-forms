@@ -62,7 +62,7 @@ Namespace DevExpress.Web.Demos
             Dim series_Renamed As Series = TryCast(e.Object, Series)
             If series_Renamed IsNot Nothing Then
                 Dim explodedPoints As ExplodedSeriesPointCollection = CType(series_Renamed.View, PieSeriesViewBase).ExplodedPoints
-                Dim point As SeriesPoint = CType(e.AdditionalObject, SeriesPoint)
+                Dim point As SeriesPoint = DirectCast(e.AdditionalObject, SeriesPoint)
                 explodedPoints.ToggleExplodedState(point)
             End If
             e.Cancel = series_Renamed Is Nothing

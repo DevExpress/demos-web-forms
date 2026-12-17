@@ -31,19 +31,17 @@ namespace DataContext {
                     if(data == null) {
                         data = await getSeedFunc();
                         generator.AddTotalRows(data.Count);
-                        using(var context = new SalesContext()) {
-                            var table = getTable(context);
-                            context.Configuration.AutoDetectChangesEnabled = false;
-                            context.Configuration.ValidateOnSaveEnabled = false;
-                            context.Configuration.ProxyCreationEnabled = false;
-                            var batch = new List<T>();
-                            var copyData = data.ToList();
-                            while((batch = copyData.Take(BatchSize).ToList()).Any()) {
-                                table.AddRange(batch);
+                        for(int i = 0; i < data.Count; i += BatchSize) {
+                            var batch = data.GetRange(i, Math.Min(BatchSize, data.Count - i));
+                            // A new context per batch keeps the change tracker from holding every inserted entity
+                            using(var context = new SalesContext()) {
+                                context.Configuration.AutoDetectChangesEnabled = false;
+                                context.Configuration.ValidateOnSaveEnabled = false;
+                                context.Configuration.ProxyCreationEnabled = false;
+                                getTable(context).AddRange(batch);
                                 await context.SaveChangesAsync();
-                                generator.AddInsertedRows(batch.Count);
-                                copyData = copyData.Skip(batch.Count).ToList();
                             }
+                            generator.AddInsertedRows(batch.Count);
                         }
                     }
                     return data;

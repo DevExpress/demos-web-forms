@@ -16,13 +16,13 @@ namespace DevExpress.Web.Demos {
                 ColumnCountMode = RecalculateColumnCountMode.RootGroup
             });
         }
-        protected void Page_Load(object sender, EventArgs e) {
+        protected void Page_LoadComplete(object sender, EventArgs e) {
             TimelineStyleReport report = new TimelineStyleReport();
             report.SchedulerAdapter = ReportsDataSource1.SchedulerStorageAdapter;
-            DocumentViewer.Report = report;
 
             InitializeControlValues(report);
             ApplyOptions(report);
+            SchedulerReportPreview.OpenReport(DocumentViewer, report);
         }
         void InitializeControlValues(TimelineStyleReport report) {
             InitializeTimeIntervalControls();

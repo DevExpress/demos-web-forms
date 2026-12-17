@@ -85,7 +85,7 @@ namespace DevExpress.Web.Demos {
 
             report.HotelSmallImagePictureBox.ImageUrl = state.Hotel.PrimaryPicture.Url;
             report.HotelLargeImagePictureBox.ImageUrl = state.Hotel.SecondaryPicture.Url;
-
+            report.CreateDocument();
             return report;
         }
 

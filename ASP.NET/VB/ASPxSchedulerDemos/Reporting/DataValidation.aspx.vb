@@ -14,7 +14,7 @@ Namespace DevExpress.Web.Demos
             DemoHelper.Instance.ControlAreaMaxWidth = Unit.Pixel(750)
             DemoHelper.Instance.PrepareControlOptions(OptionsFormLayout, New ControlOptionsSettings With {.ColumnMinWidth = 380, .RightBlockWidth = 400, .ColumnCountMode = RecalculateColumnCountMode.RootGroup})
         End Sub
-        Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
+        Protected Sub Page_LoadComplete(ByVal sender As Object, ByVal e As EventArgs)
 
             Dim adapter_Renamed As SchedulerPrintAdapter = ReportsDataSource1.SchedulerStorageAdapter
             AddHandler adapter_Renamed.ValidateResources, AddressOf SchedulerPrintAdapter_ValidateResources
@@ -24,8 +24,7 @@ Namespace DevExpress.Web.Demos
             Dim report As New DataValidationReport()
             report.SchedulerAdapter = adapter_Renamed
             report.SchedulerAdapter.TimeInterval = New TimeInterval(SchedulerDemoUtils.BaseDate, SchedulerDemoUtils.BaseDate.AddDays(21))
-
-            DocumentViewer.Report = report
+            SchedulerReportPreview.OpenReport(DocumentViewer, report)
         End Sub
 
         Private Sub SchedulerPrintAdapter_ValidateTimeIntervals(ByVal sender As Object, ByVal e As TimeIntervalsValidationEventArgs)

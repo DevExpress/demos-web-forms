@@ -1,5 +1,5 @@
 ﻿<%@ Control Language="C#" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.UserControls_Index" Codebehind="Index.ascx.cs" %>
-<%@ Register Assembly="DevExpress.Web.v26.1" Namespace="DevExpress.Web" TagPrefix="dx" %>
+<%@ Register Assembly="DevExpress.Web.v26.2" Namespace="DevExpress.Web" TagPrefix="dx" %>
 <div class="wrapper-relative">
     <dx:ASPxImageSlider ID="BackSlider" CssClass="index-slider" ClientInstanceName="BackSlider" runat="server" ImageSourceFolder="~\Content\Background" Width="100%" Height="100%">
         <SettingsImageArea ItemTextVisibility="None" NavigationButtonVisibility="None" ImageSizeMode="FillAndCrop" EnableLoopNavigation="true" />

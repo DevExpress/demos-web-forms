@@ -1,5 +1,5 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Shared/DemoLayout.master" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.Bootstrap.CardView_ColumnTypes" Codebehind="ColumnTypes.aspx.cs" %>
-<%@ Register assembly="DevExpress.Web.Bootstrap.v26.1" namespace="DevExpress.Web.Bootstrap" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.Bootstrap.v26.2" namespace="DevExpress.Web.Bootstrap" tagprefix="dx" %>
 <asp:Content ID="ContentHolder" ContentPlaceHolderID="Content" runat="server">
     <demo:BootstrapDemoItem runat="server" ID="DataColumn">
         <dx:BootstrapCardView ID="CardViewDataColumn" runat="server" DataSourceID="TasksDataSource" KeyFieldName="ID">

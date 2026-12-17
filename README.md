@@ -53,7 +53,7 @@ Office Apps: replicates Microsoft Office 365 functionality. | **C#:** _ASP.NET\C
 
 ## Prerequisites  
 
-Refer to the following DevExpress Web Forms help topic for information on system requirements (v26.1): [Prerequisites](https://docs.devexpress.com/AspNet/8093/prerequisites).  
+Refer to the following DevExpress Web Forms help topic for information on system requirements (v26.2): [Prerequisites](https://docs.devexpress.com/AspNet/8093/prerequisites).  
 
 ## Run Demos Locally  
 

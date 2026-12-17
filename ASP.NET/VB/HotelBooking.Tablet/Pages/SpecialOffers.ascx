@@ -1,5 +1,5 @@
 ﻿<%@ Control Language="vb" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.Pages_SpecialOffers" Codebehind="SpecialOffers.ascx.vb" %>
-<%@ Register Assembly="DevExpress.Web.v26.1" Namespace="DevExpress.Web" TagPrefix="dx" %>
+<%@ Register Assembly="DevExpress.Web.v26.2" Namespace="DevExpress.Web" TagPrefix="dx" %>
 <div class="wrapper-relative special-offers-content" id="SpecialOffersContainer">
     <div class="padding-container">
         <div class="special-offer-zone-1">

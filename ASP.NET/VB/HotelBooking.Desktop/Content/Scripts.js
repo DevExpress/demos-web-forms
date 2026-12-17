@@ -1,4 +1,4 @@
-﻿/// <reference path="jquery.min.js"/>
+/// <reference path="jquery.min.js"/>
 (function() {
     window.updateRatingLabels = function(ratingControl) {
         var prefix = ratingControl.cpLabelPrefix || "";
@@ -31,6 +31,37 @@
     };
     window.onInvoiceButtonClick = function(s, e) {
         ReportPopupControl.Show();
+    };
+
+    window.HideExportFormatsExceptPdf = function(s, e) {
+        ['XLS', 'XLSX', 'Text', 'MHT', 'HTML', 'Image', 'DOCX', 'CSV', 'RTF'].forEach(function (format) { e.HideFormat(DevExpress.Reporting.Viewer.ExportFormatID[format]); });
+    }
+    window.CustomizeViewerMenuActions = function(s, e) {
+        DevExpress.Reporting.Viewer.Settings.EditablePreviewEnabled(false);
+        DevExpress.Reporting.Viewer.Settings.SearchAvailable(false);
+
+        var visibleItemsIdSet = [
+            DevExpress.Reporting.Viewer.ActionId.ExportTo,
+            DevExpress.Reporting.Viewer.ActionId.FullScreen,
+            DevExpress.Reporting.Viewer.ActionId.ZoomIn,
+            DevExpress.Reporting.Viewer.ActionId.ZoomSelector,
+            DevExpress.Reporting.Viewer.ActionId.Print,
+            DevExpress.Reporting.Viewer.ActionId.ZoomOut
+        ];
+        e.Actions.forEach(x => { if(!visibleItemsIdSet.some(i => i == x.id)) { x.visible = false; } });
+        var exportAction = e.GetById(DevExpress.Reporting.Viewer.ActionId.ExportTo);
+        if(!exportAction)
+            return;
+        exportAction.imageTemplateName = "dxrd-svg-preview-export-export-to-pdf";
+        exportAction.templateName = undefined;
+        exportAction.clickAction = function(_args) {
+            s.ExportTo('pdf');
+        }        
+    }
+    window.HideDocumentViewerRightPanel = function(s, e) {
+        var rightPanel = e.GetById(DevExpress.Reporting.Viewer.PreviewElements.RightPanel);
+        if (rightPanel)
+            e.Elements.splice(e.Elements.indexOf(rightPanel), 1);
     };
     Date.prototype.addDays = function(days) {
         var dat = new Date(this.valueOf());

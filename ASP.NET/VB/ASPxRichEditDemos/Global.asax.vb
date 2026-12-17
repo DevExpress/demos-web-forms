@@ -19,8 +19,9 @@ Namespace DevExpress.Web.Demos
         End Sub
 
         Private Sub AccessSettings_UriValidated(ByVal sender As Object, ByVal e As AccessSettings.UriValidatedEventArgs)
-            If TypeOf e.ValidationContext Is ASPxRichEditUriValidationContext Then
-                e.Valid = e.Valid OrElse New Uri(HttpContext.Current.Request.Url, "/Content/ui.png") = e.Uri
+            If TypeOf e.ValidationContext Is ASPxRichEditUriValidationContext AndAlso e.Uri IsNot Nothing Then
+                Dim contentRoot = New Uri(HttpContext.Current.Request.Url, VirtualPathUtility.ToAbsolute("~/Content/"))
+                e.Valid = e.Valid Or contentRoot.IsBaseOf(e.Uri)
             End If
         End Sub
 

@@ -274,15 +274,6 @@ Namespace DevExpress.Web.Demos
         Protected RoomFeaturesDataView As Global.DevExpress.Web.ASPxDataView
 
         ''' <summary>
-        ''' RoomFeatureIcon control.
-        ''' </summary>
-        ''' <remarks>
-        ''' Auto-generated field.
-        ''' To modify move field declaration from designer file to code-behind file.
-        ''' </remarks>
-        Protected RoomFeatureIcon As Global.DevExpress.Web.ASPxImage
-
-        ''' <summary>
         ''' PriceRepeater control.
         ''' </summary>
         ''' <remarks>
@@ -352,6 +343,6 @@ Namespace DevExpress.Web.Demos
         ''' Auto-generated field.
         ''' To modify move field declaration from designer file to code-behind file.
         ''' </remarks>
-        Protected InvoiceDocumentViewer As Global.DevExpress.XtraReports.Web.ASPxDocumentViewer
+        Protected InvoiceDocumentViewer As Global.DevExpress.XtraReports.Web.ASPxWebDocumentViewer
     End Class
 End Namespace

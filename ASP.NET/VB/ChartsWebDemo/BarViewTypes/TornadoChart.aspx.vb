@@ -106,7 +106,7 @@ Namespace DevExpress.Web.Demos
         End Sub
         Protected Sub WebChartControl1_BoundDataChanged(ByVal sender As Object, ByVal e As EventArgs)
             For Each series As Series In WebChartControl1.Series
-                If CType(series.Tag, GenderAgeInfo).Gender = "Male" Then
+                If DirectCast(series.Tag, GenderAgeInfo).Gender = "Male" Then
                     series.Legend = WebChartControl1.Legends(0)
                 End If
             Next series

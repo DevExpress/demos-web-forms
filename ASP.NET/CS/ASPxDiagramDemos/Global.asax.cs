@@ -9,7 +9,7 @@ namespace DevExpress.Web.Demos {
             Utils.EnsureRequestValidationMode();
             DevExpress.Web.ASPxWebControl.CallbackError += new EventHandler(CallbackError);
 
-            System.Net.ServicePointManager.SecurityProtocol |= System.Net.SecurityProtocolType.Tls12;
+            System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.SystemDefault;
         }
 
         void CallbackError(object sender, EventArgs e) {

@@ -1,5 +1,5 @@
 ﻿<%@ Page Language="C#" AutoEventWireup="true" MasterPageFile="~/SiteBase.master" Inherits="DevExpress.Web.Demos.Sales" Codebehind="Sales.aspx.cs" %>
-<%@ Register assembly="DevExpress.Web.v26.1" namespace="DevExpress.Data.Linq" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.v26.2" namespace="DevExpress.Data.Linq" tagprefix="dx" %>
 <asp:Content runat="server" ContentPlaceHolderID="PageTitlePartPlaceHolder">Sales</asp:Content>
 <asp:Content ID="ContentHolder" runat="server" ContentPlaceHolderID="ContentPlaceHolder">
     <h1>SALES BY DATE RANGE</h1>

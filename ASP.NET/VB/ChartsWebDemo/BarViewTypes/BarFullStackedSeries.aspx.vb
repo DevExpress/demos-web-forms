@@ -29,7 +29,7 @@ Namespace DevExpress.Web.Demos
                     cbValueAsPercent.Checked = series.Label.TextPattern.Contains("VP")
                 End If
                 spnLabelIndent.Value = label.Indent
-                cbTextOrientation.SelectedIndex = CInt((label.TextOrientation))
+                cbTextOrientation.SelectedIndex = CInt(label.TextOrientation)
                 Select Case label.Position
                     Case BarSeriesLabelPosition.TopInside
                         cbLabelPosition.Value = "Top Inside"

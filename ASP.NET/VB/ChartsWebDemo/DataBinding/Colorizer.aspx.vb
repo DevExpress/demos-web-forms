@@ -5,6 +5,7 @@ Imports System.Globalization
 Imports System.IO
 Imports System.Web
 Imports System.Xml
+Imports DevExpress.Utils
 Imports DevExpress.XtraCharts
 Imports DevExpress.XtraCharts.Web
 
@@ -13,9 +14,9 @@ Namespace DevExpress.Web.Demos
         Inherits ChartBasePage
 
         Private Function GetHPIs() As List(Of HPIStatistics)
-            Dim document As New XmlDocument()
+            Dim document As XmlDocument = Nothing
             Using xmlStream As Stream = File.OpenRead(HttpContext.Current.Server.MapPath("~/App_Data/HPI.xml"))
-                document.Load(xmlStream)
+                document = SafeXml.CreateDocument(xmlStream)
             End Using
             Dim result As New List(Of HPIStatistics)()
             If document IsNot Nothing Then

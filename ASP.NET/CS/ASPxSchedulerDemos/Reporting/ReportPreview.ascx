@@ -1,22 +1,16 @@
 <%@ Control Language="C#" AutoEventWireup="true"
     Inherits="DevExpress.Web.Demos.Reporting_ReportPreview" Codebehind="ReportPreview.ascx.cs" %>
-<div id="ClientArea" style="overflow: auto; overflow-x: hidden; padding-right: 20px;">
+<div id="ClientArea">
     <script type="text/javascript" id="dxss_s1">
         // <![CDATA[
         window.OnClientDocumentViewerLoad = function() {
-            var maxSizeRatio = 0.8;
-            var maxPCWidth = document.documentElement.clientWidth * maxSizeRatio;
-            var maxPCHeight = document.documentElement.clientHeight * maxSizeRatio;
-            scheduler.HideLoadingPanel();
-            ASPxPopupControl1.Show();
             ClientDocumentViewer.AdjustControl();
-            if(ASPxClientUtils.touchUI)
-                ASPxPopupControl1.SetSize(0, 0);
             ASPxPopupControl1.UpdatePosition();
         }
         // ]]> 
     </script>
-    <dx:ASPxDocumentViewer ID="DocumentViewer" runat="server" ClientInstanceName="ClientDocumentViewer">
-        <ClientSideEvents PageLoad="function(s, e) { window.setTimeout('OnClientDocumentViewerLoad()', 0) }" />
-    </dx:ASPxDocumentViewer>
+    <dx:ASPxWebDocumentViewer ID="DocumentViewer" runat="server" ClientInstanceName="ClientDocumentViewer" Width="100%" Height="600px">
+        <ClientSideEvents DocumentReady="function(s, e) { window.setTimeout(OnClientDocumentViewerLoad, 0); }"
+            CustomizeMenuActions="function(s, e) { DevExpress.Reporting.Viewer.Settings.EditablePreviewEnabled(false); }" />
+    </dx:ASPxWebDocumentViewer>
 </div>

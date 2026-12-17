@@ -23,9 +23,11 @@ Namespace DevExpress.Web.Demos
             If Not IsPostBack Then
                 cbShowLabels.Checked = Series.LabelsVisibility = DefaultBoolean.True
             End If
+            WebChartControl1.DataSource = XMLUtils.LoadDataTableFromXml("Countries.xml", "Countries").DefaultView
+            WebChartControl1.DataBind()
         End Sub
         Protected Sub WebChartControl1_CustomDrawSeriesPoint(ByVal sender As Object, ByVal e As CustomDrawSeriesPointEventArgs)
-            e.LegendText = CStr(CType(e.SeriesPoint.Tag, DataRowView)("OfficialName"))
+            e.LegendText = CStr(DirectCast(e.SeriesPoint.Tag, DataRowView)("OfficialName"))
         End Sub
         Protected Sub WebChartControl1_CustomCallback(ByVal sender As Object, ByVal e As CustomCallbackEventArgs)
             Series.LabelsVisibility = If(cbShowLabels.Checked, DefaultBoolean.True, DefaultBoolean.False)

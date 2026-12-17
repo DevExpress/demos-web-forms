@@ -96,7 +96,7 @@ public partial class DateTimeMeasureUnits : ChartBasePage {
         chbAutoGrid.ClientEnabled = !IsAutoScale;
     }
     DataTable GetDataTable() {
-        using (AccessDataSource dataSource = new AccessDataSource(AccessDataSource1.DataFile, selectQuery)) {
+        using (SqlDataSource dataSource = new SqlDataSource(SqlDataSource1.ConnectionString, selectQuery)) {
                 dataSource.DataSourceMode = SqlDataSourceMode.DataSet;
                 return ((DataView)dataSource.Select(DataSourceSelectArguments.Empty)).ToTable();
             }

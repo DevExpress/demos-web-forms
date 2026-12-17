@@ -16,13 +16,13 @@ namespace DevExpress.Web.Demos {
                 ColumnCountMode = RecalculateColumnCountMode.RootGroup
             });
         }
-        protected void Page_Load(object sender, EventArgs e) {
+        protected void Page_LoadComplete(object sender, EventArgs e) {
             WeeklyStyleReport report = new WeeklyStyleReport();
             report.SchedulerAdapter = ReportsDataSource1.SchedulerStorageAdapter;
 
-            DocumentViewer.Report = report;
             InitializeControlValues();
             ApplyOptions(report);
+            SchedulerReportPreview.OpenReport(DocumentViewer, report);
         }
         void InitializeControlValues() {
             if(!IsPostBack) {

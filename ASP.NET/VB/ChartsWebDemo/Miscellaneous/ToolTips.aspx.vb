@@ -13,7 +13,7 @@ Namespace DevExpress.Web.Demos
     Partial Public Class ToolTips
         Inherits ChartBasePage
 
-        Private Const selectPhotoCommand As String = "SELECT Employees.Photo FROM Employees WHERE Employees.LastName = """
+        Private Const selectPhotoCommand As String = "SELECT Employees.Photo FROM Employees WHERE Employees.LastName = @LastName"
         Private Const queryName As String = "seriesID"
         Private ReadOnly toolTipOpenModes() As String = { "On hover", "On click" }
         Private ReadOnly toolTipPositions() As String = { "Mouse", "Relative", "Free" }
@@ -65,14 +65,15 @@ Namespace DevExpress.Web.Demos
         End Function
         Private Function LoadPhoto(ByVal employeeName As String) As Byte()
             Dim dataView As DataView
-            Using dataSource As New AccessDataSource(AccessDataSource1.DataFile, selectPhotoCommand & employeeName & """")
+            Using dataSource As New SqlDataSource(SqlDataSource1.ConnectionString, selectPhotoCommand)
+                dataSource.SelectParameters.Add("LastName", TypeCode.String, employeeName)
                 dataSource.DataSourceMode = SqlDataSourceMode.DataSet
                 dataView = DirectCast(dataSource.Select(DataSourceSelectArguments.Empty), DataView)
             End Using
             Return DirectCast(dataView.Table.Rows(0).ItemArray(0), Byte())
         End Function
         Private Sub WriteBitmapToResponse(ByVal bitmap() As Byte)
-            Response.ContentType = "image/png"
+            Response.ContentType = "image/jpeg"
             Response.OutputStream.Write(bitmap, 0, bitmap.Length)
             Try
                 Response.End()

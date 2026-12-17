@@ -1,6 +1,6 @@
-Imports System
+Imports System.Configuration
 Imports System.Threading
-Imports System.Web
+Imports DevExpress.Internal
 Imports DevExpress.Xpo
 Imports DevExpress.Xpo.DB
 Imports DevExpress.Xpo.Metadata
@@ -47,7 +47,9 @@ Namespace DevExpress.Web.Demos
         End Function
 
         Private Shared Function GetConnectionString() As String
-            Return AccessConnectionProviderMultiUserThreadSafe.GetConnectionString(HttpContext.Current.Server.MapPath("~\App_Data\XPOBoundMode.mdb"), String.Empty, String.Empty)
+            Dim sqlExpressString As String = ConfigurationManager.ConnectionStrings("XpoDataSourceConnectionString").ConnectionString
+            Dim connectionString As String = If(Utils.PatchConnectionStrings, DbEngineDetector.PatchConnectionString(sqlExpressString), sqlExpressString)
+            Return connectionString & ";XpoProvider=MSSqlServer"
         End Function
     End Class
 End Namespace

@@ -2,7 +2,16 @@
     Inherits="DevExpress.Web.Demos.Reporting_WeeklyStyle" Codebehind="WeeklyStyle.aspx.cs" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentHolder" runat="server">
     <demo:ReportsDataSource runat="server" ID="ReportsDataSource1" />
-    <dx:ASPxDocumentViewer ID="DocumentViewer" runat="server" ClientInstanceName="ClientDocumentViewer"></dx:ASPxDocumentViewer>
+    <dx:ASPxCallbackPanel ID="ReportCallbackPanel" runat="server" ClientInstanceName="ClientReportCallbackPanel" Width="100%">
+        <ClientSideEvents BeginCallback="function(s, e) { if(window.ClientDocumentViewer) ClientDocumentViewer.Close(); }" />
+        <PanelCollection>
+            <dx:PanelContent runat="server">
+                <dx:ASPxWebDocumentViewer ID="DocumentViewer" runat="server" ClientInstanceName="ClientDocumentViewer" Width="100%" Height="600px">
+                    <ClientSideEvents CustomizeMenuActions="function(s, e) { DevExpress.Reporting.Viewer.Settings.EditablePreviewEnabled(false); }" />
+                </dx:ASPxWebDocumentViewer>
+            </dx:PanelContent>
+        </PanelCollection>
+    </dx:ASPxCallbackPanel>
     <script type="text/javascript">
         // <![CDATA[
         function ValidateDates() {
@@ -23,7 +32,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxDateEdit ID="edtStart" runat="server" ClientInstanceName="clientEdtStart">
-                                    <ClientSideEvents DateChanged="function(s, e) { ValidateDates(); ClientDocumentViewer.Refresh(); }"></ClientSideEvents>
+                                    <ClientSideEvents DateChanged="function(s, e) { ValidateDates(); ClientReportCallbackPanel.PerformCallback(); }"></ClientSideEvents>
                                 </dx:ASPxDateEdit>
                             </dx:LayoutItemNestedControlContainer>
                         </LayoutItemNestedControlCollection>
@@ -32,7 +41,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxDateEdit ID="edtEnd" runat="server" ClientInstanceName="clientEdtEnd">
-                                    <ClientSideEvents DateChanged="function(s, e) { ValidateDates(); ClientDocumentViewer.Refresh(); }"></ClientSideEvents>
+                                    <ClientSideEvents DateChanged="function(s, e) { ValidateDates(); ClientReportCallbackPanel.PerformCallback(); }"></ClientSideEvents>
                                 </dx:ASPxDateEdit>
                             </dx:LayoutItemNestedControlContainer>
                         </LayoutItemNestedControlCollection>
@@ -41,7 +50,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxComboBox ID="cbResourceCount" runat="server" ValueType="System.Int32" SelectedIndex="0">
-                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                     <Items>
                                         <dx:ListEditItem Text="1" Value="1"></dx:ListEditItem>
                                         <dx:ListEditItem Text="2" Value="2"></dx:ListEditItem>
@@ -56,7 +65,7 @@
                         <LayoutItemNestedControlCollection>
                             <dx:LayoutItemNestedControlContainer>
                                 <dx:ASPxComboBox ID="cbLayout" runat="server" ValueType="System.Int32" SelectedIndex="0">
-                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientDocumentViewer.Refresh(); }" />
+                                    <ClientSideEvents SelectedIndexChanged="function(s, e) { ClientReportCallbackPanel.PerformCallback(); }" />
                                     <Items>
                                         <dx:ListEditItem Text="1 page/week" Value="1"></dx:ListEditItem>
                                         <dx:ListEditItem Text="2 pages/week" Value="2"></dx:ListEditItem>

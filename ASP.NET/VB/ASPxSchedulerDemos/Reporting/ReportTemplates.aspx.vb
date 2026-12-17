@@ -26,11 +26,11 @@ Namespace DevExpress.Web.Demos
                 ASPxDateEdit1.Date = interval.Start
                 ASPxDateEdit2.Date = interval.End
             End If
-            PrepareReportPreview(PreviewPanel)
 
         End Sub
         Protected Sub ASPxCallbackPanel1_Callback(ByVal sender As Object, ByVal e As DevExpress.Web.CallbackEventArgsBase)
             PreviewPanel.Visible = True
+            PrepareReportPreview(PreviewPanel)
         End Sub
         Private Sub PrepareReportPreview(ByVal cp As Control)
             ASPxSchedulerControlPrintAdapter1.TimeInterval = GetPrintTimeInterval()

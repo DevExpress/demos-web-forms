@@ -1,6 +1,7 @@
 Imports System
 Imports System.Web.UI
 Imports System.Web.UI.WebControls
+Imports DevExpress.Internal
 Imports DevExpress.Web
 Imports DevExpress.Web.Demos
 Imports DevExpress.XtraCharts.Web
@@ -41,6 +42,11 @@ Namespace DevExpress.Web.Demos
         End Function
         Protected Overrides Sub OnInit(ByVal e As EventArgs)
             MyBase.OnInit(e)
+            Dim contentHolder As Control = GetContentHolder(ContentPlaceholderID)
+            Dim dataSource As SqlDataSource = If(contentHolder Is Nothing, Nothing, TryCast(contentHolder.FindControl("SqlDataSource1"), SqlDataSource))
+            If dataSource IsNot Nothing AndAlso Utils.PatchConnectionStrings Then
+                dataSource.ConnectionString = DbEngineDetector.PatchConnectionString(dataSource.ConnectionString)
+            End If
             If FindWebChartControl() IsNot Nothing Then
                 Dim demoToolbar As Control = LoadControl("~/UserControls/ChartDemoToolbar.ascx")
                 If demoToolbar IsNot Nothing Then

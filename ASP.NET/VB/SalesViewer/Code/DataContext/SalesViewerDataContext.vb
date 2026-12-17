@@ -34,6 +34,7 @@ Namespace DataContext
             modelBuilder.Configurations.Add(New PlantsMap())
             modelBuilder.Configurations.Add(New ProductsMap())
             modelBuilder.Configurations.Add(New RegionsMap())
+            modelBuilder.Configurations.Add(New SalesMap())
             modelBuilder.Configurations.Add(New SectorsMap())
         End Sub
     End Class
@@ -271,6 +272,7 @@ Namespace DataContext
         Public Sub New()
             Me.HasKey(Function(t) t.Id)
             Me.Property(Function(t) t.Id).IsIdentity()
+            Me.HasIndex(Function(t) t.SaleDate).HasName("IX_Sales_SaleDate")
         End Sub
     End Class
     Partial Public Class SectorsMap

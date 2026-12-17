@@ -21,10 +21,6 @@
 		<Product Text="WeekDaysEdit" Index="17" />
 		<Product Text="WeeklyRecurrenceControl" Index="18" />
 	</Group>
-	<Group Text="Reporting">
-		<Product Text="ReportToolbar" Index="21" />
-		<Product Text="ReportViewer" Index="22" />
-	</Group>
 	<Group Text="Navigation &amp; Layout">
 		<Product Text="ASPxCallbackPanel" Index="23" />
 		<Product Text="ASPxCloudControl" Index="24" />

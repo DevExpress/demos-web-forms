@@ -142,93 +142,93 @@ Namespace DevExpress.XtraCharts.Demos
         Public Shared Function GenerateSeries(ByVal viewType As ViewType) As Series()
             Dim result As List(Of Series) = Nothing
             Select Case viewType
-                Case ViewType.Area
+                Case DevExpress.XtraCharts.ViewType.Area
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.Bar
+                Case DevExpress.XtraCharts.ViewType.Bar
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 7)
-                Case ViewType.Bubble
+                Case DevExpress.XtraCharts.ViewType.Bubble
                     result = GenerateSeries(1, viewType)
                     SetUpBubbleSeriesData(result, 10)
-                Case ViewType.CandleStick
+                Case DevExpress.XtraCharts.ViewType.CandleStick
                     result = GenerateSeries(1, viewType)
                     SetUpFinancialSeriesData(result, 80)
-                Case ViewType.Doughnut
+                Case DevExpress.XtraCharts.ViewType.Doughnut
                     result = GenerateSeries(1, viewType)
                     SetUpXySeriesData(result, 7)
-                Case ViewType.FullStackedArea
+                Case DevExpress.XtraCharts.ViewType.FullStackedArea
                     result = GenerateSeries(3, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.FullStackedStepArea
+                Case DevExpress.XtraCharts.ViewType.FullStackedStepArea
                     result = GenerateSeries(3, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.FullStackedBar
+                Case DevExpress.XtraCharts.ViewType.FullStackedBar
                     result = GenerateSeries(3, viewType)
                     SetUpXySeriesData(result, 7)
-                Case ViewType.FullStackedLine
+                Case DevExpress.XtraCharts.ViewType.FullStackedLine
                     result = GenerateSeries(3, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.FullStackedSplineArea
+                Case DevExpress.XtraCharts.ViewType.FullStackedSplineArea
                     result = GenerateSeries(3, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.Funnel
+                Case DevExpress.XtraCharts.ViewType.Funnel
                     result = GenerateSeries(1, viewType)
                     SetUpFunnelSeriesData(result, 7)
-                Case ViewType.Gantt
-                    result = CreateOverlappedGanttSeries(ViewType.Gantt)
-                Case ViewType.Line
+                Case DevExpress.XtraCharts.ViewType.Gantt
+                    result = CreateOverlappedGanttSeries(DevExpress.XtraCharts.ViewType.Gantt)
+                Case DevExpress.XtraCharts.ViewType.Line
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.NestedDoughnut
+                Case DevExpress.XtraCharts.ViewType.NestedDoughnut
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 7)
-                Case ViewType.Pie
+                Case DevExpress.XtraCharts.ViewType.Pie
                     result = GenerateSeries(1, viewType)
                     SetUpXySeriesData(result, 7)
-                Case ViewType.Point
+                Case DevExpress.XtraCharts.ViewType.Point
                     result = GenerateSeries(1, viewType)
                     SetUpXySeriesData(result, 30)
-                Case ViewType.PolarArea
+                Case DevExpress.XtraCharts.ViewType.PolarArea
                     result = GenerateSeries(2, viewType)
                     SetUpPolarSeriesData(result, 7)
-                Case ViewType.PolarLine
+                Case DevExpress.XtraCharts.ViewType.PolarLine
                     result = GenerateSeries(2, viewType)
                     SetUpPolarSeriesData(result, 7)
-                Case ViewType.PolarPoint
+                Case DevExpress.XtraCharts.ViewType.PolarPoint
                     result = GenerateSeries(1, viewType)
                     SetUpPolarSeriesData(result, 20)
-                Case ViewType.PolarRangeArea
+                Case DevExpress.XtraCharts.ViewType.PolarRangeArea
                     result = GenerateSeries(1, viewType)
                     SetUpPolarRangeSeriesData(result, 20)
-                Case ViewType.RadarArea
+                Case DevExpress.XtraCharts.ViewType.RadarArea
                     result = GenerateSeries(2, viewType)
                     SetUpPolarSeriesData(result, 7)
-                Case ViewType.RadarLine
+                Case DevExpress.XtraCharts.ViewType.RadarLine
                     result = GenerateSeries(2, viewType)
                     SetUpPolarSeriesData(result, 7)
-                Case ViewType.RadarPoint
+                Case DevExpress.XtraCharts.ViewType.RadarPoint
                     result = GenerateSeries(1, viewType)
                     SetUpPolarSeriesData(result, 20)
-                Case ViewType.RadarRangeArea
+                Case DevExpress.XtraCharts.ViewType.RadarRangeArea
                     result = GenerateSeries(1, viewType)
                     SetUpPolarRangeSeriesData(result, 20)
-                Case ViewType.RangeArea
+                Case DevExpress.XtraCharts.ViewType.RangeArea
                     result = GenerateSeries(1, viewType)
                     SetUpRangeSeriesData(result, 20)
-                Case ViewType.RangeBar
+                Case DevExpress.XtraCharts.ViewType.RangeBar
                     result = GenerateSeries(1, viewType)
                     SetUpRangeSeriesData(result, 15)
-                Case ViewType.ScatterLine
+                Case DevExpress.XtraCharts.ViewType.ScatterLine
                     result = GenerateSeries(1, viewType)
                     SetUpXyScatterSeriesData(result)
-                Case ViewType.ScatterPolarLine
+                Case DevExpress.XtraCharts.ViewType.ScatterPolarLine
                     result = GenerateSeries(1, viewType)
                     SetUpPolarScatterSeriesData(result)
-                Case ViewType.ScatterRadarLine
+                Case DevExpress.XtraCharts.ViewType.ScatterRadarLine
                     result = GenerateSeries(1, viewType)
                     SetUpRadarScatterSeriesData(result)
-                Case ViewType.SideBySideFullStackedBar
+                Case DevExpress.XtraCharts.ViewType.SideBySideFullStackedBar
                     result = GenerateSeries(6, viewType)
                     SetUpXySeriesData(result, 7)
                     For i As Integer = 0 To 2
@@ -237,12 +237,12 @@ Namespace DevExpress.XtraCharts.Demos
                     For i As Integer = 2 To 5
                         CType(result(i).View, SideBySideFullStackedBarSeriesView).StackedGroup = "Group 2"
                     Next i
-                Case ViewType.SideBySideGantt
-                    result = CreateOverlappedGanttSeries(ViewType.SideBySideGantt)
-                Case ViewType.SideBySideRangeBar
+                Case DevExpress.XtraCharts.ViewType.SideBySideGantt
+                    result = CreateOverlappedGanttSeries(DevExpress.XtraCharts.ViewType.SideBySideGantt)
+                Case DevExpress.XtraCharts.ViewType.SideBySideRangeBar
                     result = GenerateSeries(2, viewType)
                     SetUpRangeSeriesData(result, 15)
-                Case ViewType.SideBySideStackedBar
+                Case DevExpress.XtraCharts.ViewType.SideBySideStackedBar
                     result = GenerateSeries(5, viewType)
                     SetUpRangeSeriesData(result, 15)
                     For i As Integer = 0 To 2
@@ -251,37 +251,37 @@ Namespace DevExpress.XtraCharts.Demos
                     For i As Integer = 2 To 4
                         CType(result(i).View, SideBySideStackedBarSeriesView).StackedGroup = "Group 2"
                     Next i
-                Case ViewType.Spline
+                Case DevExpress.XtraCharts.ViewType.Spline
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.SplineArea
+                Case DevExpress.XtraCharts.ViewType.SplineArea
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.StackedArea
+                Case DevExpress.XtraCharts.ViewType.StackedArea
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.StackedStepArea
+                Case DevExpress.XtraCharts.ViewType.StackedStepArea
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.StackedBar
+                Case DevExpress.XtraCharts.ViewType.StackedBar
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.StackedLine
+                Case DevExpress.XtraCharts.ViewType.StackedLine
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.StackedSplineArea
+                Case DevExpress.XtraCharts.ViewType.StackedSplineArea
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.StepArea
+                Case DevExpress.XtraCharts.ViewType.StepArea
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.StepLine
+                Case DevExpress.XtraCharts.ViewType.StepLine
                     result = GenerateSeries(2, viewType)
                     SetUpXySeriesData(result, 15)
-                Case ViewType.Stock
+                Case DevExpress.XtraCharts.ViewType.Stock
                     result = GenerateSeries(1, viewType)
                     SetUpFinancialSeriesData(result, 80)
-                Case ViewType.SwiftPlot
+                Case DevExpress.XtraCharts.ViewType.SwiftPlot
 
             End Select
             Return If(result Is Nothing, Nothing, result.ToArray())

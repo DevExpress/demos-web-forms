@@ -16,7 +16,7 @@ namespace DevExpress.Web.Demos {
                 ColumnCountMode = RecalculateColumnCountMode.RootGroup
             });
         }
-        protected void Page_Load(object sender, EventArgs e) {
+        protected void Page_LoadComplete(object sender, EventArgs e) {
             SchedulerPrintAdapter adapter = ReportsDataSource1.SchedulerStorageAdapter;
             adapter.ValidateResources += new ResourcesValidationEventHandler(SchedulerPrintAdapter_ValidateResources);
             adapter.ValidateAppointments += new AppointmentsValidationEventHandler(SchedulerPrintAdapter_ValidateAppointments);
@@ -25,8 +25,7 @@ namespace DevExpress.Web.Demos {
             DataValidationReport report = new DataValidationReport();
             report.SchedulerAdapter = adapter;
             report.SchedulerAdapter.TimeInterval = new TimeInterval(SchedulerDemoUtils.BaseDate, SchedulerDemoUtils.BaseDate.AddDays(21));
-
-            DocumentViewer.Report = report;
+            SchedulerReportPreview.OpenReport(DocumentViewer, report);
         }
 
         void SchedulerPrintAdapter_ValidateTimeIntervals(object sender, TimeIntervalsValidationEventArgs e) {

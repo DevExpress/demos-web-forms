@@ -11,13 +11,13 @@ Namespace DevExpress.Web.Demos
             DemoHelper.Instance.ControlAreaMaxWidth = Unit.Pixel(750)
             DemoHelper.Instance.PrepareControlOptions(OptionsFormLayout, New ControlOptionsSettings With {.ColumnMinWidth = 440, .RightBlockWidth = 460, .ColumnCountMode = RecalculateColumnCountMode.RootGroup})
         End Sub
-        Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs)
+        Protected Sub Page_LoadComplete(ByVal sender As Object, ByVal e As EventArgs)
             Dim report As New MonthlyStyleReport()
             report.SchedulerAdapter = ReportsDataSource1.SchedulerStorageAdapter
             report.SchedulerAdapter.TimeInterval = New TimeInterval(SchedulerDemoUtils.BaseDate, SchedulerDemoUtils.BaseDate.AddMonths(1))
 
-            DocumentViewer.Report = report
             ApplyOptions(report)
+            SchedulerReportPreview.OpenReport(DocumentViewer, report)
         End Sub
 
         Private Sub ApplyOptions(ByVal report As MonthlyStyleReport)

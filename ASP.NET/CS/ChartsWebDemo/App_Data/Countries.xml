@@ -1,0 +1,1110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CountriesData>
+  <xs:schema id="CountriesData" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="CountriesData" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Countries">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Country" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficialName" type="xs:string" minOccurs="0" />
+                <xs:element name="Area" type="xs:float" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Countries>
+    <Country>Afghanistan</Country>
+    <OfficialName>Islamic State of Afghanistan</OfficialName>
+    <Area>652.1</Area>
+  </Countries>
+  <Countries>
+    <Country>Albania</Country>
+    <OfficialName>Republic of Albania</OfficialName>
+    <Area>27.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Algeria</Country>
+    <OfficialName>Democratic &amp; Popular Republic of Algiers</OfficialName>
+    <Area>2382</Area>
+  </Countries>
+  <Countries>
+    <Country>American Samoa</Country>
+    <OfficialName>American Samoa</OfficialName>
+    <Area>0.19</Area>
+  </Countries>
+  <Countries>
+    <Country>Andorra</Country>
+    <OfficialName>Principality of Andorra</OfficialName>
+    <Area>0.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Angola</Country>
+    <OfficialName>Republic of Angola </OfficialName>
+    <Area>1246.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Antigua and Barbuda</Country>
+    <OfficialName>Antigua and Barbuda</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Argentina</Country>
+    <OfficialName>Argentine Republic</OfficialName>
+    <Area>2780.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Armenia</Country>
+    <OfficialName>Republic of Armenia</OfficialName>
+    <Area>28.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Aruba</Country>
+    <OfficialName>Aruba</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Australia</Country>
+    <OfficialName>Commonwealth of Australia</OfficialName>
+    <Area>7741.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Austria</Country>
+    <OfficialName>Republic of Austria</OfficialName>
+    <Area>83.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Azerbaijan</Country>
+    <OfficialName>epublic of Azerbaijan</OfficialName>
+    <Area>86.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Bahamas</Country>
+    <OfficialName>Commonwealth of the Bahamas</OfficialName>
+    <Area>10</Area>
+  </Countries>
+  <Countries>
+    <Country>Bahrain</Country>
+    <OfficialName>State of Bahrian</OfficialName>
+    <Area>0.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Bangladesh</Country>
+    <OfficialName>People's Republic of Bangladesh</OfficialName>
+    <Area>130.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Barbados</Country>
+    <OfficialName>Barbados</OfficialName>
+    <Area>0.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Belarus</Country>
+    <OfficialName>Republic of Belarus</OfficialName>
+    <Area>207.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Belgium</Country>
+    <OfficialName>Kingdom of Belgium</OfficialName>
+    <Area>32.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Belize</Country>
+    <OfficialName>Belize</OfficialName>
+    <Area>22.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Benin</Country>
+    <OfficialName>Republic of Benin</OfficialName>
+    <Area>110.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Bermuda</Country>
+    <OfficialName>Bermuda</OfficialName>
+    <Area>0.005</Area>
+  </Countries>
+  <Countries>
+    <Country>Bhutan</Country>
+    <OfficialName>Kingdom of Bhutan</OfficialName>
+    <Area>47</Area>
+  </Countries>
+  <Countries>
+    <Country>Bolivia</Country>
+    <OfficialName>Republic of Bolivia</OfficialName>
+    <Area>1084</Area>
+  </Countries>
+  <Countries>
+    <Country>Bosnia and Herzegovina</Country>
+    <OfficialName>Republic of Bosnia and Herzegovina</OfficialName>
+    <Area>51</Area>
+  </Countries>
+  <Countries>
+    <Country>Botswana</Country>
+    <OfficialName>Republic of Botswana </OfficialName>
+    <Area>566.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Brazil</Country>
+    <OfficialName>Federative Republic of Brazil</OfficialName>
+    <Area>8514.9</Area>
+  </Countries>
+  <Countries>
+    <Country>British Virgin Islands</Country>
+    <OfficialName>British Virgin Islands</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Brunei Darussalam</Country>
+    <OfficialName>The Sultanate of Brunei</OfficialName>
+    <Area>5.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Bulgaria</Country>
+    <OfficialName>Republic of Bulgaria</OfficialName>
+    <Area>110.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Burkina Faso</Country>
+    <OfficialName>Burkina </OfficialName>
+    <Area>273.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Burundi</Country>
+    <OfficialName>Republic of Burundi </OfficialName>
+    <Area>25.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Cambodia</Country>
+    <OfficialName>State of Cambodia</OfficialName>
+    <Area>176.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Cameroon</Country>
+    <OfficialName>Republic of Cameroon </OfficialName>
+    <Area>465.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Canada</Country>
+    <OfficialName>Canada</OfficialName>
+    <Area>9970.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Cape Verde</Country>
+    <OfficialName>Republic of Cape Verde </OfficialName>
+    <Area>4</Area>
+  </Countries>
+  <Countries>
+    <Country>Central African Republic</Country>
+    <OfficialName>Central African Republic </OfficialName>
+    <Area>623</Area>
+  </Countries>
+  <Countries>
+    <Country>Chad</Country>
+    <OfficialName>Republic of Chad</OfficialName>
+    <Area>1284</Area>
+  </Countries>
+  <Countries>
+    <Country>Chile</Country>
+    <OfficialName>Republic of Chile</OfficialName>
+    <Area>748.8</Area>
+  </Countries>
+  <Countries>
+    <Country>China</Country>
+    <OfficialName>People's Republic of China</OfficialName>
+    <Area>9598.1</Area>
+  </Countries>
+  <Countries>
+    <Country>Colombia</Country>
+    <OfficialName>Republic of Colombia</OfficialName>
+    <Area>1039</Area>
+  </Countries>
+  <Countries>
+    <Country>Comoros</Country>
+    <OfficialName>Federal Islamic Republic of the Comoros</OfficialName>
+    <Area>2.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Congo</Country>
+    <OfficialName>Republic of the Congo</OfficialName>
+    <Area>341.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Cook Islands</Country>
+    <OfficialName>Cook Islands</OfficialName>
+    <Area>0.24</Area>
+  </Countries>
+  <Countries>
+    <Country>Costa Rica</Country>
+    <OfficialName>The Republic of Costa Rica</OfficialName>
+    <Area>51</Area>
+  </Countries>
+  <Countries>
+    <Country>Cote d'Ivoire</Country>
+    <OfficialName>Republic of Cote d'Ivoire</OfficialName>
+    <Area>318</Area>
+  </Countries>
+  <Countries>
+    <Country>Croatia</Country>
+    <OfficialName>Republic of Croatia</OfficialName>
+    <Area>56.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Cuba</Country>
+    <OfficialName>Cuba</OfficialName>
+    <Area>109.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Cyprus</Country>
+    <OfficialName>Republic of Cyprus</OfficialName>
+    <Area>9.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Czech Republic</Country>
+    <OfficialName>Czech Republic</OfficialName>
+    <Area>79</Area>
+  </Countries>
+  <Countries>
+    <Country>Democratic People's Republic of Korea</Country>
+    <OfficialName>Democratic People's Republic of Korea</OfficialName>
+    <Area>120.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Democratic Republic of the Congo</Country>
+    <OfficialName>Democratic Republic of Congo</OfficialName>
+    <Area>2344.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Denmark</Country>
+    <OfficialName>Kingdom of Denmark</OfficialName>
+    <Area>43.1</Area>
+  </Countries>
+  <Countries>
+    <Country>Djibouti</Country>
+    <OfficialName>Republic of Djibouti</OfficialName>
+    <Area>23.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Dominica</Country>
+    <OfficialName>Commonwealth of Dominica</OfficialName>
+    <Area>0.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Dominican Republic</Country>
+    <OfficialName>Dominican Republic</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Ecuador</Country>
+    <OfficialName>Republic of Ecuador</OfficialName>
+    <Area>276.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Egypt</Country>
+    <OfficialName>Arab Republic of Egypt</OfficialName>
+    <Area>995.5</Area>
+  </Countries>
+  <Countries>
+    <Country>El Salvador</Country>
+    <OfficialName>Republic of El Salvador</OfficialName>
+    <Area>21</Area>
+  </Countries>
+  <Countries>
+    <Country>Equatorial Guinea</Country>
+    <OfficialName>Republic of Equatorial Guinea</OfficialName>
+    <Area>28</Area>
+  </Countries>
+  <Countries>
+    <Country>Eritrea</Country>
+    <OfficialName>State of Eritrea</OfficialName>
+    <Area>93.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Estonia</Country>
+    <OfficialName>Republic of Estonia</OfficialName>
+    <Area>45.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Ethiopia</Country>
+    <OfficialName>Ethiopia</OfficialName>
+    <Area>1101</Area>
+  </Countries>
+  <Countries>
+    <Country>Falkland Islands (Malvinas)</Country>
+    <OfficialName>Falkland Islands</OfficialName>
+    <Area>12.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Fiji</Country>
+    <OfficialName>Republic of Fiji</OfficialName>
+    <Area>18.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Finland</Country>
+    <OfficialName>Republic of Finland</OfficialName>
+    <Area>304.6</Area>
+  </Countries>
+  <Countries>
+    <Country>France</Country>
+    <OfficialName>The French Republic</OfficialName>
+    <Area>550.1</Area>
+  </Countries>
+  <Countries>
+    <Country>French Polynesia</Country>
+    <OfficialName>French Polynesia</OfficialName>
+    <Area>243.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Gabon</Country>
+    <OfficialName>The Gabonese Republic</OfficialName>
+    <Area>257.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Gambia</Country>
+    <OfficialName>Republic of The Gambia</OfficialName>
+    <Area>10</Area>
+  </Countries>
+  <Countries>
+    <Country>Georgia</Country>
+    <OfficialName>Republic of Georgia</OfficialName>
+    <Area>69.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Germany</Country>
+    <OfficialName>Federal Republic of Germany</OfficialName>
+    <Area>349.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Ghana</Country>
+    <OfficialName>Republic of Ghana</OfficialName>
+    <Area>227.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Gibraltar</Country>
+    <OfficialName>Gibraltar</OfficialName>
+    <Area>0.006</Area>
+  </Countries>
+  <Countries>
+    <Country>Greece</Country>
+    <OfficialName>Hellenic Republic</OfficialName>
+    <Area>128.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Greenland</Country>
+    <OfficialName>Greenland, a self-governing territory of Denmark, claimed in 1380.</OfficialName>
+    <Area>2175.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Grenada</Country>
+    <OfficialName>Grenada</OfficialName>
+    <Area>0.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Guadeloupe</Country>
+    <OfficialName>Guadeloupe, a French overseas</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Guatemala</Country>
+    <OfficialName>Republic of Guatemala</OfficialName>
+    <Area>108.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Guinea</Country>
+    <OfficialName>Republic of Guinea</OfficialName>
+    <Area>245.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Guinea-Bissau</Country>
+    <OfficialName>Republic of Guinea-Bissau</OfficialName>
+    <Area>28.1</Area>
+  </Countries>
+  <Countries>
+    <Country>Guyana</Country>
+    <OfficialName>Co-operative Republic of Guyana</OfficialName>
+    <Area>196.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Haiti</Country>
+    <OfficialName>Republic of Haiti</OfficialName>
+    <Area>27.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Honduras</Country>
+    <OfficialName>Republic of Honduras</OfficialName>
+    <Area>111.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Hong Kong Special Administrative</Country>
+    <OfficialName>Hong Kong, special administrative</OfficialName>
+    <Area>1</Area>
+  </Countries>
+  <Countries>
+    <Country>Hungary</Country>
+    <OfficialName>Republic of Hungary</OfficialName>
+    <Area>92.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Iceland</Country>
+    <OfficialName>Republic of Iceland</OfficialName>
+    <Area>100.3</Area>
+  </Countries>
+  <Countries>
+    <Country>India</Country>
+    <OfficialName>Republic of India</OfficialName>
+    <Area>3166.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Indonesia</Country>
+    <OfficialName>Republic of Indonesia</OfficialName>
+    <Area>1904.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Iran (Islamic Republic of)</Country>
+    <OfficialName>Islamic Republic of Iran</OfficialName>
+    <Area>1636</Area>
+  </Countries>
+  <Countries>
+    <Country>Iraq</Country>
+    <OfficialName>Republic of Iraq</OfficialName>
+    <Area>437.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Ireland</Country>
+    <OfficialName>Republic of Ireland</OfficialName>
+    <Area>68.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Israel</Country>
+    <OfficialName>State of Israel</OfficialName>
+    <Area>20.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Italy</Country>
+    <OfficialName>Italian Republic</OfficialName>
+    <Area>294</Area>
+  </Countries>
+  <Countries>
+    <Country>Jamaica</Country>
+    <OfficialName>Jamaica</OfficialName>
+    <Area>10.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Japan</Country>
+    <OfficialName>Japan</OfficialName>
+    <Area>376.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Jordan</Country>
+    <OfficialName>Kingdom of Jordan</OfficialName>
+    <Area>88.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Kazakhstan</Country>
+    <OfficialName>Republic of Kazakhstan</OfficialName>
+    <Area>2724.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Kenya</Country>
+    <OfficialName>Republic of Kenya</OfficialName>
+    <Area>569.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Kiribati</Country>
+    <OfficialName>Republic of Kiribati</OfficialName>
+    <Area>0.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Kuwait</Country>
+    <OfficialName>State of Kuwait</OfficialName>
+    <Area>17.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Kyrgyzstan</Country>
+    <OfficialName>Kyrgyz Republic</OfficialName>
+    <Area>198.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Lao People's Democratic Republic</Country>
+    <OfficialName>Lao People's Democratic Republic</OfficialName>
+    <Area>230.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Latvia</Country>
+    <OfficialName>Republic of Latvia</OfficialName>
+    <Area>64.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Lebanon</Country>
+    <OfficialName>Republic of Lebanon</OfficialName>
+    <Area>10.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Lesotho</Country>
+    <OfficialName>Kingdom of Lesotho</OfficialName>
+    <Area>30.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Liberia</Country>
+    <OfficialName>The Republic of Liberia</OfficialName>
+    <Area>96.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Libyan Arab Jamahiriya</Country>
+    <OfficialName>The Great Socialist People's Libyan Arab Jamahiriya</OfficialName>
+    <Area>1759.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Liechtenstein</Country>
+    <OfficialName>Principality of Liechtenstein</OfficialName>
+    <Area>0.16</Area>
+  </Countries>
+  <Countries>
+    <Country>Lithuania</Country>
+    <OfficialName>Republic of Lithuania</OfficialName>
+    <Area>65.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Luxembourg</Country>
+    <OfficialName>Grand Duchy of Luxembourg</OfficialName>
+    <Area>2.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Macau</Country>
+    <OfficialName>Macau, special administrative region</OfficialName>
+    <Area>0.002</Area>
+  </Countries>
+  <Countries>
+    <Country>Madagascar</Country>
+    <OfficialName>Republic of Madagascar</OfficialName>
+    <Area>581.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Malawi</Country>
+    <OfficialName>Republic of Malawi</OfficialName>
+    <Area>94.1</Area>
+  </Countries>
+  <Countries>
+    <Country>Malaysia</Country>
+    <OfficialName>Malaysia</OfficialName>
+    <Area>328.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Maldives</Country>
+    <OfficialName>Republic of Maldives</OfficialName>
+    <Area>0.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Mali</Country>
+    <OfficialName>Republic of Mali</OfficialName>
+    <Area>1220.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Malta</Country>
+    <OfficialName>Republic of Malta</OfficialName>
+    <Area>0.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Marshall Islands</Country>
+    <OfficialName>Republic of the Marshall Islands</OfficialName>
+    <Area>0.18</Area>
+  </Countries>
+  <Countries>
+    <Country>Martinique</Country>
+    <OfficialName>Martinique, a French overseas</OfficialName>
+    <Area>1.1</Area>
+  </Countries>
+  <Countries>
+    <Country>Mauritania</Country>
+    <OfficialName>Islamic Republic of Mauritania</OfficialName>
+    <Area>1025.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Mauritius</Country>
+    <OfficialName>Mauritius</OfficialName>
+    <Area>2</Area>
+  </Countries>
+  <Countries>
+    <Country>Mexico</Country>
+    <OfficialName>United States of Mexico</OfficialName>
+    <Area>1958.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Micronesia, Federated States of</Country>
+    <OfficialName>Federated States of Micronesia</OfficialName>
+    <Area>0.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Monaco</Country>
+    <OfficialName>Principality of Monaco</OfficialName>
+    <Area>0.002</Area>
+  </Countries>
+  <Countries>
+    <Country>Mongolia</Country>
+    <OfficialName>Mongolia</OfficialName>
+    <Area>1566.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Montserrat</Country>
+    <OfficialName>Montserrat</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Morocco</Country>
+    <OfficialName>Kingdom of Morocco</OfficialName>
+    <Area>446.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Mozambique</Country>
+    <OfficialName>Republic of Mozambique</OfficialName>
+    <Area>784.1</Area>
+  </Countries>
+  <Countries>
+    <Country>Myanmar</Country>
+    <OfficialName>Union of Myanmar</OfficialName>
+    <Area>657.54</Area>
+  </Countries>
+  <Countries>
+    <Country>Namibia</Country>
+    <OfficialName>The Republic of Namibia</OfficialName>
+    <Area>823.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Nauru</Country>
+    <OfficialName>The Republic of Nauru</OfficialName>
+    <Area>0.02</Area>
+  </Countries>
+  <Countries>
+    <Country>Nepal</Country>
+    <OfficialName>Kingdom of Nepal</OfficialName>
+    <Area>136.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Netherlands</Country>
+    <OfficialName>Kingdom of the Netherlands</OfficialName>
+    <Area>33.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Netherlands Antilles</Country>
+    <OfficialName>Netherlands Antilles</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>New Caledonia</Country>
+    <OfficialName>New Caledonia, a French overseas</OfficialName>
+    <Area>18.5</Area>
+  </Countries>
+  <Countries>
+    <Country>New Zealand</Country>
+    <OfficialName>The Dominion of New Zealand</OfficialName>
+    <Area>268</Area>
+  </Countries>
+  <Countries>
+    <Country>Nicaragua</Country>
+    <OfficialName>Republic of Nicaragua</OfficialName>
+    <Area>118.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Niger</Country>
+    <OfficialName>Republic of Niger</OfficialName>
+    <Area>1266.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Nigeria</Country>
+    <OfficialName>Federal Republic of Nigeria</OfficialName>
+    <Area>910.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Niue</Country>
+    <OfficialName>Niue</OfficialName>
+    <Area>0.02</Area>
+  </Countries>
+  <Countries>
+    <Country>Norfolk Island</Country>
+    <OfficialName>Norfolk Islands</OfficialName>
+    <Area>0.034</Area>
+  </Countries>
+  <Countries>
+    <Country>Northern Mariana Islands</Country>
+    <OfficialName>Northern Mariana Islands, a commonwealth territory of the United States, claimed 1947</OfficialName>
+    <Area>0.44</Area>
+  </Countries>
+  <Countries>
+    <Country>Norway</Country>
+    <OfficialName>Kingdom of Norway</OfficialName>
+    <Area>306.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Oman</Country>
+    <OfficialName>Sultanate of Oman</OfficialName>
+    <Area>212.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Pakistan</Country>
+    <OfficialName>Islamic Republic of Pakistan</OfficialName>
+    <Area>770.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Palau</Country>
+    <OfficialName>Palau</OfficialName>
+    <Area>0.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Panama</Country>
+    <OfficialName>Republic of Panama</OfficialName>
+    <Area>76</Area>
+  </Countries>
+  <Countries>
+    <Country>Papua New Guinea</Country>
+    <OfficialName>Independent State of Papua New Guinea</OfficialName>
+    <Area>452.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Paraguay</Country>
+    <OfficialName>Republic of Paraguay</OfficialName>
+    <Area>397.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Peru</Country>
+    <OfficialName>Republic of Peru</OfficialName>
+    <Area>1280</Area>
+  </Countries>
+  <Countries>
+    <Country>Philippines</Country>
+    <OfficialName>Republic of the Philippines</OfficialName>
+    <Area>298.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Pitcairn</Country>
+    <OfficialName>Pitcairn Islands</OfficialName>
+    <Area>0.04</Area>
+  </Countries>
+  <Countries>
+    <Country>Poland</Country>
+    <OfficialName>Republic of Poland</OfficialName>
+    <Area>304.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Portugal</Country>
+    <OfficialName>Republic of Portugal</OfficialName>
+    <Area>92</Area>
+  </Countries>
+  <Countries>
+    <Country>Puerto Rico</Country>
+    <OfficialName>Puerto Rico, Commonwealth territory</OfficialName>
+    <Area>8.9</Area>
+  </Countries>
+  <Countries>
+    <Country>Qatar</Country>
+    <OfficialName>State of Qatar</OfficialName>
+    <Area>11</Area>
+  </Countries>
+  <Countries>
+    <Country>Republic of Korea</Country>
+    <OfficialName>Republic of Korea</OfficialName>
+    <Area>98.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Republic of Moldova</Country>
+    <OfficialName>Republic of Moldova</OfficialName>
+    <Area>33.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Romania</Country>
+    <OfficialName>Romania</OfficialName>
+    <Area>230.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Russian Federation</Country>
+    <OfficialName>Russian Federation</OfficialName>
+    <Area>17075.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Rwanda</Country>
+    <OfficialName>Republic of Rwanda</OfficialName>
+    <Area>24.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Saint Kitts and Nevis</Country>
+    <OfficialName>Federation of Saint Kitts and Nevis</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Saint Lucia</Country>
+    <OfficialName>Saint Lucia</OfficialName>
+    <Area>0.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Saint Pierre and Miquelon</Country>
+    <OfficialName>St. Martin, a subprefecture of Guadaloupe</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Saint Vincent and the Grenadines</Country>
+    <OfficialName>Saint Vincent and the Grenadines</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Samoa</Country>
+    <OfficialName>Independent State of Samoa</OfficialName>
+    <Area>2.83</Area>
+  </Countries>
+  <Countries>
+    <Country>San Marino</Country>
+    <OfficialName>Republic of San Marino</OfficialName>
+    <Area>0.061</Area>
+  </Countries>
+  <Countries>
+    <Country>Sao Tome and Principe</Country>
+    <OfficialName>Republic of Sao Tome and Principe</OfficialName>
+    <Area>1</Area>
+  </Countries>
+  <Countries>
+    <Country>Saudi Arabia</Country>
+    <OfficialName>Kingdom of Saudi Arabia</OfficialName>
+    <Area>2149.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Senegal</Country>
+    <OfficialName>Republic of Senegal</OfficialName>
+    <Area>192.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Seychelles</Country>
+    <OfficialName>Republic of the Seychelles</OfficialName>
+    <Area>0.3</Area>
+  </Countries>
+  <Countries>
+    <Country>Sierra Leone</Country>
+    <OfficialName>Republic of Sierra Leone</OfficialName>
+    <Area>71.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Singapore</Country>
+    <OfficialName>Republic of Singapore</OfficialName>
+    <Area>0.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Slovakia</Country>
+    <OfficialName>Slovak Republic</OfficialName>
+    <Area>48.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Slovenia</Country>
+    <OfficialName>Republic of Slovenia</OfficialName>
+    <Area>20</Area>
+  </Countries>
+  <Countries>
+    <Country>Solomon Islands</Country>
+    <OfficialName>Solomon Islands</OfficialName>
+    <Area>28</Area>
+  </Countries>
+  <Countries>
+    <Country>Somalia</Country>
+    <OfficialName>Somali Democratic Republic</OfficialName>
+    <Area>672.3</Area>
+  </Countries>
+  <Countries>
+    <Country>South Africa</Country>
+    <OfficialName>Republic of South Africa</OfficialName>
+    <Area>1221</Area>
+  </Countries>
+  <Countries>
+    <Country>Spain</Country>
+    <OfficialName>Kingdom of Spain</OfficialName>
+    <Area>499.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Sri Lanka</Country>
+    <OfficialName>Democratic Socialist Republic of Sri Lanka</OfficialName>
+    <Area>64.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Sudan</Country>
+    <OfficialName>Republic of Sudan</OfficialName>
+    <Area>2505.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Suriname</Country>
+    <OfficialName>Republic of Suriname</OfficialName>
+    <Area>156</Area>
+  </Countries>
+  <Countries>
+    <Country>Swaziland</Country>
+    <OfficialName>Kingdom of Swaziland</OfficialName>
+    <Area>17.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Sweden</Country>
+    <OfficialName>Kingdom of Sweden</OfficialName>
+    <Area>411.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Switzerland</Country>
+    <OfficialName>Swiss Confederation</OfficialName>
+    <Area>39.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Syrian Arab Republic</Country>
+    <OfficialName>Syrian Arab Republic</OfficialName>
+    <Area>184</Area>
+  </Countries>
+  <Countries>
+    <Country>Taiwan Province of China</Country>
+    <OfficialName>Republic of China (Taiwan)</OfficialName>
+    <Area>32.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Tajikistan</Country>
+    <OfficialName>Republic of Tajikistan</OfficialName>
+    <Area>143.1</Area>
+  </Countries>
+  <Countries>
+    <Country>Thailand</Country>
+    <OfficialName>Kingdom of Thailand</OfficialName>
+    <Area>510.9</Area>
+  </Countries>
+  <Countries>
+    <Country>The former Yugoslav Republic of Maced</Country>
+    <OfficialName>Former Yogoslav Republic of Macedonia</OfficialName>
+    <Area>25.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Togo</Country>
+    <OfficialName>Togolese Republic</OfficialName>
+    <Area>54.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Tokelau</Country>
+    <OfficialName>Tokelau</OfficialName>
+    <Area>0.01</Area>
+  </Countries>
+  <Countries>
+    <Country>Tonga</Country>
+    <OfficialName>Kingdom of Tonga</OfficialName>
+    <Area>0.72</Area>
+  </Countries>
+  <Countries>
+    <Country>Trinidad and Tobago</Country>
+    <OfficialName>Republic of Trinidad and Tobago</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Tunisia</Country>
+    <OfficialName>Republic of Tunisia</OfficialName>
+    <Area>155.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Turkey</Country>
+    <OfficialName>Republic of Turkey</OfficialName>
+    <Area>769.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Turkmenistan</Country>
+    <OfficialName>Republic of Turkmenistan</OfficialName>
+    <Area>488.1</Area>
+  </Countries>
+  <Countries>
+    <Country>Turks and Caicos Islands</Country>
+    <OfficialName>Turks &amp; Caicos Islands</OfficialName>
+    <Area>0</Area>
+  </Countries>
+  <Countries>
+    <Country>Tuvalu</Country>
+    <OfficialName>Tuvalu</OfficialName>
+    <Area>0.02</Area>
+  </Countries>
+  <Countries>
+    <Country>Uganda</Country>
+    <OfficialName>Republic of Uganda</OfficialName>
+    <Area>199.6</Area>
+  </Countries>
+  <Countries>
+    <Country>Ukraine</Country>
+    <OfficialName>Ukriane</OfficialName>
+    <Area>603.7</Area>
+  </Countries>
+  <Countries>
+    <Country>United Arab Emirates</Country>
+    <OfficialName>United Arab Emirates</OfficialName>
+    <Area>83.6</Area>
+  </Countries>
+  <Countries>
+    <Country>United Kingdom</Country>
+    <OfficialName>United Kingdom of Great Britain</OfficialName>
+    <Area>241.6</Area>
+  </Countries>
+  <Countries>
+    <Country>United Republic of Tanzania</Country>
+    <OfficialName>United Republic of Tanzania</OfficialName>
+    <Area>886</Area>
+  </Countries>
+  <Countries>
+    <Country>United States</Country>
+    <OfficialName>United States of America</OfficialName>
+    <Area>9629.1</Area>
+  </Countries>
+  <Countries>
+    <Country>United States Virgin Islands</Country>
+    <OfficialName>US Virgin Islands, unincorporated territory </OfficialName>
+    <Area>0.352</Area>
+  </Countries>
+  <Countries>
+    <Country>Uruguay</Country>
+    <OfficialName>Republic of Uruguay</OfficialName>
+    <Area>174.8</Area>
+  </Countries>
+  <Countries>
+    <Country>Uzbekistan</Country>
+    <OfficialName>Republic of Uzbekistan</OfficialName>
+    <Area>447.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Vanuatu</Country>
+    <OfficialName>Republic of Vanuatu</OfficialName>
+    <Area>12.2</Area>
+  </Countries>
+  <Countries>
+    <Country>Venezuela</Country>
+    <OfficialName>Republic of Venezuela</OfficialName>
+    <Area>882.1</Area>
+  </Countries>
+  <Countries>
+    <Country>Viet Nam</Country>
+    <OfficialName>Socialist Republic of Viet-Nam</OfficialName>
+    <Area>325.5</Area>
+  </Countries>
+  <Countries>
+    <Country>Wallis and Futuna Islands</Country>
+    <OfficialName>Wallis and Futuna, a French overseas</OfficialName>
+    <Area>0.27</Area>
+  </Countries>
+  <Countries>
+    <Country>Yemen</Country>
+    <OfficialName>Republic of Yemen</OfficialName>
+    <Area>528</Area>
+  </Countries>
+  <Countries>
+    <Country>Yugoslavia</Country>
+    <OfficialName>Yugoslavia</OfficialName>
+    <Area>102</Area>
+  </Countries>
+  <Countries>
+    <Country>Zambia</Country>
+    <OfficialName>Republic of Zambia</OfficialName>
+    <Area>743.4</Area>
+  </Countries>
+  <Countries>
+    <Country>Zimbabwe</Country>
+    <OfficialName>Republic of Zimbabwe</OfficialName>
+    <Area>386.7</Area>
+  </Countries>
+  <Countries>
+    <Country>Holy See</Country>
+    <OfficialName>State of the Vatican City (Holy See)</OfficialName>
+    <Area>0</Area>
+  </Countries>
+</CountriesData>

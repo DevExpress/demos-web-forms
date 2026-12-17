@@ -11,7 +11,7 @@ using DevExpress.XtraCharts.Web;
 
 namespace DevExpress.Web.Demos {
     public partial class ToolTips : ChartBasePage {
-        const string selectPhotoCommand = "SELECT Employees.Photo FROM Employees WHERE Employees.LastName = \"";
+        const string selectPhotoCommand = "SELECT Employees.Photo FROM Employees WHERE Employees.LastName = @LastName";
         const string queryName = "seriesID";
         readonly string[] toolTipOpenModes = new string[] { "On hover", "On click" };
         readonly string[] toolTipPositions = new string[] { "Mouse", "Relative", "Free" };
@@ -67,14 +67,15 @@ namespace DevExpress.Web.Demos {
         }
         byte[] LoadPhoto(string employeeName) {
             DataView dataView;
-            using(AccessDataSource dataSource = new AccessDataSource(AccessDataSource1.DataFile, selectPhotoCommand + employeeName + "\"")) {
+            using(SqlDataSource dataSource = new SqlDataSource(SqlDataSource1.ConnectionString, selectPhotoCommand)) {
+                dataSource.SelectParameters.Add("LastName", TypeCode.String, employeeName);
                 dataSource.DataSourceMode = SqlDataSourceMode.DataSet;
                 dataView = (DataView)dataSource.Select(DataSourceSelectArguments.Empty);
             }
             return (byte[])dataView.Table.Rows[0].ItemArray[0];
         }
         void WriteBitmapToResponse(byte[] bitmap) {
-            Response.ContentType = "image/png";
+            Response.ContentType = "image/jpeg";
             Response.OutputStream.Write(bitmap, 0, bitmap.Length);
             try {
                 Response.End();

@@ -47,8 +47,9 @@ Namespace DataAccess
             Dim result As TResult = Nothing
             If useCache Then
                 Dim key As String = String.Format("{0}.{1}.{2}", Me.GetType().Name, func.Method.Name, If(keySuffix, ""))
-                If Cache(key) IsNot Nothing Then
-                    result = DirectCast(Cache(key), TResult)
+                Dim cached As Object = Cache(key)
+                If cached IsNot Nothing Then
+                    result = DirectCast(cached, TResult)
                 Else
                     result = func()
                     Dim expirationDate As Date = If(nonExpireCache, Date.MaxValue, DateTimeHelper.GetIntervalEndDate(Date.Now, SelectionInterval.Day))

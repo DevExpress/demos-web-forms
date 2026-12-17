@@ -7,10 +7,26 @@ Imports System.Globalization
 Imports System.IO
 Imports System.Linq
 Imports System.Web
+Imports DevExpress.Security
 Imports DevExpress.Web
 Imports DevExpress.XtraCharts
 
 Namespace DevExpress.Web.Demos
+    Friend NotInheritable Class AppDataHelper
+
+        Private Sub New()
+        End Sub
+
+        Public Shared Function GetFilePath(ByVal fileName As String) As String
+            Dim root As String = HttpContext.Current.Server.MapPath("~/App_Data")
+            Dim path As String = System.IO.Path.GetFullPath(System.IO.Path.Combine(root, fileName))
+            If Not SafePath.IsRooted(root, path, SafePath.PathContainmentOptions.ExcludeRoot) Then
+                Throw New UnauthorizedAccessException("Access to the specified path is denied.")
+            End If
+            Return path
+        End Function
+    End Class
+
     Public NotInheritable Class XMLUtils
 
         Private Sub New()
@@ -18,7 +34,7 @@ Namespace DevExpress.Web.Demos
 
         Public Shared Function LoadDataTableFromXml(ByVal fileName As String, ByVal tableName As String) As DataTable
             Dim xmlDataSet As New DataSet()
-            Using xmlStream As Stream = File.OpenRead(HttpContext.Current.Server.MapPath("~/App_Data/" & fileName))
+            Using xmlStream As Stream = File.OpenRead(AppDataHelper.GetFilePath(fileName))
                 xmlDataSet.ReadXml(xmlStream)
                 xmlStream.Close()
             End Using
@@ -35,7 +51,7 @@ Namespace DevExpress.Web.Demos
             Dim longFileName As String = String.Empty
             Dim reader As StreamReader
             Dim dataSource = New List(Of FinancialPoint)()
-            Using stream As Stream = File.OpenRead(HttpContext.Current.Server.MapPath("~/App_Data/" & fileName))
+            Using stream As Stream = File.OpenRead(AppDataHelper.GetFilePath(fileName))
                 Try
                     reader = New StreamReader(stream)
                     Do While Not reader.EndOfStream
@@ -159,7 +175,7 @@ Namespace DevExpress.Web.Demos
         End Sub
         Public Shared Sub PrepareDashStyleCombobox(ByVal comboBox As ASPxComboBox, ByVal defaultDashStyle As DashStyle)
             For Each dashStyle As DashStyle In System.Enum.GetValues(defaultDashStyle.GetType())
-                If Not dashStyle.Equals(DashStyle.Empty) Then
+                If Not dashStyle.Equals(DevExpress.XtraCharts.DashStyle.Empty) Then
                     comboBox.Items.Add(dashStyle.ToString())
                 End If
             Next dashStyle

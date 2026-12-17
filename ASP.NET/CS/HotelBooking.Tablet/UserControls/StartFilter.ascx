@@ -1,5 +1,5 @@
 ﻿<%@ Control Language="C#" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.UserControls_StartFilter" Codebehind="StartFilter.ascx.cs" %>
-<%@ Register Assembly="DevExpress.Web.v26.1" Namespace="DevExpress.Web" TagPrefix="dx" %>
+<%@ Register Assembly="DevExpress.Web.v26.2" Namespace="DevExpress.Web" TagPrefix="dx" %>
 <dx:ASPxPopupControl ID="StartFilterPopupControl" ClientInstanceName="StartFilterPopupControl" CssClass="start-filter-popup popup" runat="server" Modal="true"
         PopupVerticalAlign="Middle" PopupHorizontalAlign="Center" ShowHeader="False" Width="658px" Height="358px" PopupAnimationType="Fade">
     <ModalBackgroundStyle CssClass="modal-bg" />

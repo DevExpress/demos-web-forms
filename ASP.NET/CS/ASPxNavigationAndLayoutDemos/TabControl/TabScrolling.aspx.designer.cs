@@ -40,24 +40,6 @@ namespace DevExpress.Web.Demos {
         protected global::System.Web.UI.UserControl ComponentView1;
 
         /// <summary>
-        /// ContentControl2 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::DevExpress.Web.ContentControl ContentControl2;
-
-        /// <summary>
-        /// ComponentView2 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.UserControl ComponentView2;
-
-        /// <summary>
         /// ContentControl3 control.
         /// </summary>
         /// <remarks>

@@ -22,13 +22,22 @@ Namespace DevExpress.Web.Demos
         Protected ReportsDataSource1 As Global.DevExpress.Web.Demos.ReportsDataSource
 
         ''' <summary>
+        ''' ReportCallbackPanel control.
+        ''' </summary>
+        ''' <remarks>
+        ''' Auto-generated field.
+        ''' To modify move field declaration from designer file to code-behind file.
+        ''' </remarks>
+        Protected ReportCallbackPanel As Global.DevExpress.Web.ASPxCallbackPanel
+
+        ''' <summary>
         ''' DocumentViewer control.
         ''' </summary>
         ''' <remarks>
         ''' Auto-generated field.
         ''' To modify move field declaration from designer file to code-behind file.
         ''' </remarks>
-        Protected DocumentViewer As Global.DevExpress.XtraReports.Web.ASPxDocumentViewer
+        Protected DocumentViewer As Global.DevExpress.XtraReports.Web.ASPxWebDocumentViewer
 
         ''' <summary>
         ''' OptionsFormLayout control.

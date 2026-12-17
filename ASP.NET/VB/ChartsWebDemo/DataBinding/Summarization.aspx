@@ -1,7 +1,7 @@
 ﻿<%@ Page Language="vb" MasterPageFile="~/Site.master" AutoEventWireup="true" Inherits="DevExpress.Web.Demos.Summarization" Codebehind="Summarization.aspx.vb" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentHolder" runat="Server">
     <dx:WebChartControl ID="WebChartControl1" runat="server" Height="400px" Width="700px" RenderFormat="Svg"
-        DataSourceID="AccessDataSource1" ClientInstanceName="chart" OnCustomCallback="WebChartControl1_CustomCallback" OnCallbackStateLoad="WebChartControl1_CallbackStateLoad">
+        DataSourceID="SqlDataSource1" ClientInstanceName="chart" OnCustomCallback="WebChartControl1_CustomCallback" OnCallbackStateLoad="WebChartControl1_CallbackStateLoad">
         <SeriesSerializable>
             <dx:Series Name="Quantity" ArgumentDataMember="CategoryName" LegendTextPattern="{A:F2}">
                 <qualitativesummaryoptions summaryfunction="SUM([Sum])" />
@@ -28,9 +28,9 @@
             </dx:XYDiagram>
         </DiagramSerializable>
     </dx:WebChartControl>
-    <asp:AccessDataSource ID="AccessDataSource1" runat="server" DataFile="~/App_Data/nwind.mdb"
-        SelectCommand="SELECT  Categories.CategoryName, [Order Details].Quantity, [Order Details].UnitPrice, [Order Details].Quantity * [Order Details].UnitPrice AS [Sum]&#13;&#10;FROM  ((Categories INNER JOIN&#13;&#10; Products ON Categories.CategoryID = Products.CategoryID) INNER JOIN&#13;&#10;  [Order Details] ON Products.ProductID = [Order Details].ProductID)">
-    </asp:AccessDataSource>
+    <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:NorthwindConnectionString %>"
+        SelectCommand="SELECT  Categories.CategoryName, [Order Details].Quantity, [Order Details].UnitPrice, [Order Details].Quantity * [Order Details].UnitPrice AS [Sum]&#13;&#10;FROM Categories INNER JOIN&#13;&#10; Products ON Categories.CategoryID = Products.CategoryID INNER JOIN&#13;&#10; [Order Details] ON Products.ProductID = [Order Details].ProductID">
+    </asp:SqlDataSource>
 </asp:Content>
 <asp:Content ID="ControlOptions" ContentPlaceHolderID="ControlOptionsHolder" runat="server">
     <dx:ASPxFormLayout runat="server" ID="OptionsFormLayout">

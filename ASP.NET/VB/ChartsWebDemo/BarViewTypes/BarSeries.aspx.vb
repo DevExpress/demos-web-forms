@@ -21,7 +21,7 @@ Namespace DevExpress.Web.Demos
                 ComboBoxHelper.PrepareComboBox(cbLabelPosition, New String() { "Top", "Top Inside", "Center", "Bottom Inside" })
                 chbShowLabels.Checked = WebChartControl1.SeriesTemplate.LabelsVisibility = DefaultBoolean.True
                 spnLabelIndent.Value = label.Indent
-                cbTextOrientation.SelectedIndex = CInt((label.TextOrientation))
+                cbTextOrientation.SelectedIndex = CInt(label.TextOrientation)
                 Select Case label.Position
                     Case BarSeriesLabelPosition.Top
                         cbLabelPosition.Value = "Top"
